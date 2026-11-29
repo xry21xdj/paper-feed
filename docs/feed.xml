@@ -5,6 +5,14 @@
   <link>https://xry21xdj.github.io/paper-feed/</link>
   <description>Daily papers on electric-bus operations, traffic simulation, agentic AI, AI for optimisation and grid integration</description>
   <item>
+    <title>[6] A mixed-integer linear programming-based structural surrogate model for simulation-based traffic signal coordination</title>
+    <link>https://doi.org/10.1016/j.trc.2026.106174</link>
+    <guid isPermaLink="false">doi:10.1016/j.trc.2026.106174</guid>
+    <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+    <category>Traffic simulation &amp; calibration</category>
+    <description>Transportation Research Part C · Zhixian Tang, Jiarong Yao, Weihua Gu, Edward Chung — Uses a MILP-based structural surrogate for simulation-based traffic signal coordination, touching simulation surrogates and MILP methods adjacent to the researcher&#39;s interests.</description>
+  </item>
+  <item>
     <title>[9] A Large Language Model-Driven Framework for Automated Reward Discovery in Electric Vehicle Fleet Scheduling for Grid-Integrated Energy Systems</title>
     <link>https://doi.org/10.1109/tsg.2026.3757966</link>
     <guid isPermaLink="false">doi:10.1109/tsg.2026.3757966</guid>
@@ -587,38 +595,6 @@
     <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
     <category>LLM &amp; agentic AI</category>
     <description>ACL 2026 · Taolin Zhang, Pukun Zhao, Qizhou Chen, Jiuheng Wan et al. — Multi-agent LLM collaboration with state-aware agent scheduling and edge pruning; agentic and resource-aware, relevant to multi-agent decision making.</description>
-  </item>
-  <item>
-    <title>[6] CAPO: Constraint-Aware Prompt Optimization for LLM Agents</title>
-    <link>https://openreview.net/forum?id=nS6hVWW0JO</link>
-    <guid isPermaLink="false">neurips:2026:f32fe8b226a4303632d2c749bb9304cc</guid>
-    <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-    <category>LLM &amp; agentic AI</category>
-    <description>NeurIPS 2026 · Victor Ye Dong, Reid Pryzant, Yi Liu, Jian Jiao — Constraint-aware prompt optimisation for LLM agents touches agent reliability and constrained optimisation, which fits the agentic AI interest somewhat.</description>
-  </item>
-  <item>
-    <title>[6] Inland shipping battery swapping station planning and operation optimization considering multiple factors</title>
-    <link>https://doi.org/10.1016/j.trd.2026.105753</link>
-    <guid isPermaLink="false">doi:10.1016/j.trd.2026.105753</guid>
-    <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-    <category>E-bus scheduling &amp; charging</category>
-    <description>Transportation Research Part D · Yubing Wang, Siqing Guo, Mingyuan Yue, Lei Dai et al. — Battery swapping station planning and operation optimisation for inland ships is close electrified-fleet charging optimisation, though for shipping rather than buses.</description>
-  </item>
-  <item>
-    <title>[6] Physics-Informed KAN Autoencoder for Anomaly Detection in EV Aggregation with Coordinated Economic and Frequency Services</title>
-    <link>https://doi.org/10.1109/tte.2026.3756012</link>
-    <guid isPermaLink="false">doi:10.1109/tte.2026.3756012</guid>
-    <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-    <category>Transport-grid integration</category>
-    <description>IEEE Trans. Transportation Electrification · Dongze Li, Kalpesh Chaudhari, Song Ke, Xusheng Wang et al. — Anomaly detection for aggregated EVs providing economic and frequency services; touches EV aggregators and grid flexibility, though method is ML-based and not optimisation-focused.</description>
-  </item>
-  <item>
-    <title>[6] Shepherd: Enabling Programmable Meta-Agents via Reversible Agentic Execution Traces</title>
-    <link>https://openreview.net/forum?id=OZ3EtBIrwP</link>
-    <guid isPermaLink="false">neurips:2026:cb2934ae5683eff802277d627c0ed3d3</guid>
-    <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-    <category>LLM &amp; agentic AI</category>
-    <description>NeurIPS 2026 · Simon Yu, Derek Chong, Ananjan Nandi, Dilara Soylu et al. — Programmable meta-agents with reversible execution traces address agent planning and tool use, a close match to agentic AI interests.</description>
   </item>
 </channel>
 </rss>
