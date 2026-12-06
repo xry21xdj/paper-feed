@@ -92,13 +92,13 @@ try { const t = localStorage.getItem("theme"); if (t) document.documentElement.d
 </header>
 
 <div class="daybar">
-  <h2>Today · 2026-12-05</h2>
-  <span class="meta">18 relevant of 120 screened · 25873 new papers fetched</span>
+  <h2>Today · 2026-12-06</h2>
+  <span class="meta">1 relevant of 3 screened · 25700 new papers fetched</span>
 </div>
 
 <div class="controls" role="group" aria-label="Filters">
-  <button class="chip" type="button" data-topic="" aria-pressed="true">All<span class="n">18</span></button>
-<button class="chip" type="button" data-topic="ebus" aria-pressed="false">E-bus scheduling &amp; charging<span class="n">3</span></button><button class="chip" type="button" data-topic="llm" aria-pressed="false">LLM &amp; agentic AI<span class="n">5</span></button><button class="chip" type="button" data-topic="ai4opt" aria-pressed="false">AI for optimisation<span class="n">5</span></button><button class="chip" type="button" data-topic="grid" aria-pressed="false">Transport-grid integration<span class="n">5</span></button>  <input id="q" type="search" placeholder="Search title, author, venue…" aria-label="Search">
+  <button class="chip" type="button" data-topic="" aria-pressed="true">All<span class="n">1</span></button>
+<button class="chip" type="button" data-topic="grid" aria-pressed="false">Transport-grid integration<span class="n">1</span></button>  <input id="q" type="search" placeholder="Search title, author, venue…" aria-label="Search">
   <select id="sort" aria-label="Sort">
     <option value="score">By relevance</option>
     <option value="date">By date</option>
@@ -107,232 +107,16 @@ try { const t = localStorage.getItem("theme"); if (t) document.documentElement.d
 </div>
 
 <main id="list">
-  <article class="card" data-topic="grid" data-score="8" data-date="2026-12-04" data-venue="IEEE Trans. Transportation Electrification"
-           data-text="mobility-aware dual-time-scale coordination of ev aggregators for multi-market scheduling and communication-aware v2g regulation lei xu chunxia dou dong yue gerhard p. hancke bo zhang xiande bu yan chen pengjie ding ieee trans. transportation electrification">
-    <div class="score s-hi" title="Relevance 8/10">8</div>
-    <div>
-      <h3><a href="https://doi.org/10.1109/tte.2026.3760548" target="_blank" rel="noopener">Mobility-Aware Dual-Time-Scale Coordination of EV Aggregators for Multi-Market Scheduling and Communication-Aware V2G Regulation</a></h3>
-<div class="by">Lei Xu, Chunxia Dou, Dong Yue, Gerhard P. Hancke et al.</div>      <div class="venue">
-        <span class="pub ieee">IEEE</span>
-        <span>IEEE Trans. Transportation Electrification</span><span class="by">2026-12-04</span>
-<span class="tag">Transport-grid integration</span><span class="tag" title="No abstract in open metadata; scored from the title">title only</span>      </div>
-      <p class="reason">EV aggregator scheduling across multiple markets with V2G regulation directly matches transport-grid integration and electricity market interests, though no abstract is available.</p>
-    </div>
-  </article>
-  <article class="card" data-topic="grid" data-score="8" data-date="2026-12-04" data-venue="IEEE Trans. Transportation Electrification"
-           data-text="tsdo: a two-stage operation approach for electric vehicle charging stations under demand response considerations jiapeng you ziqing wei hongwei jiang zhiyang chen yida shi xinguo ming poly z.h. sun ieee trans. transportation electrification">
-    <div class="score s-hi" title="Relevance 8/10">8</div>
-    <div>
-      <h3><a href="https://doi.org/10.1109/tte.2026.3760479" target="_blank" rel="noopener">TSDO: A Two-stage Operation Approach for Electric Vehicle Charging Stations Under Demand Response Considerations</a></h3>
-<div class="by">Jiapeng You, Ziqing Wei, Hongwei Jiang, Zhiyang Chen et al.</div>      <div class="venue">
-        <span class="pub ieee">IEEE</span>
-        <span>IEEE Trans. Transportation Electrification</span><span class="by">2026-12-04</span>
-<span class="tag">Transport-grid integration</span><span class="tag" title="No abstract in open metadata; scored from the title">title only</span>      </div>
-      <p class="reason">Two-stage operation of EV charging stations under demand response; directly tied to charging scheduling and grid-side electricity price flexibility, though title only.</p>
-    </div>
-  </article>
-  <article class="card" data-topic="ai4opt" data-score="8" data-date="2026-12-03" data-venue="arXiv cs.AI"
-           data-text="learning a unified policy for flexible job-shop scheduling with composable timing rules ziheng zhang wei zhang xin lou hao zhang arxiv cs.ai">
-    <div class="score s-hi" title="Relevance 8/10">8</div>
-    <div>
-      <h3><a href="https://arxiv.org/abs/2612.05285" target="_blank" rel="noopener">Learning a Unified Policy for Flexible Job-Shop Scheduling With Composable Timing Rules</a></h3>
-<div class="by">Ziheng Zhang, Wei Zhang, Xin Lou, Hao Zhang</div>      <div class="venue">
-        <span class="pub arxiv">arXiv</span>
-        <span>arXiv cs.AI</span><span class="by">2026-12-03</span>
-<span class="tag">AI for optimisation</span>      </div>
-      <p class="reason">Unified RL policy for flexible job-shop scheduling with composable timing constraints including setups and unavailability; close to scheduling-RL interests.</p>
-      <details><summary>Abstract</summary><p>Deep reinforcement learning (DRL) policies for flexible job-shop scheduling are typically trained under fixed timing constraints, limiting their reuse when industrial requirements change. This paper proposes Policy Across Composable Timing Rules (PACT), a unified framework accommodating four timing constraints: minimum time lags, attached sequence-dependent setup times, machine unavailability windows, and job release dates. By exploiting their shared property of delaying operation starts, PACT uses a constraint descriptor to configure a common state transition, action mask, and makespan estimator across all 16 combinations. The estimator is proven to lower-bound the makespan of every feasible completion of a partial schedule and to be exact at termination, supporting an aligned undiscounted stepwise reward with action-independent initialization. In a simulated modular construction factory, a single policy trained on 12 combinations achieves makespan equivalence to combination-specific specialists within a 1% margin on 14 of the 16 combinations, including all four unseen during training. For 80-module production batches, its makespans are on average 3.18% and 4.01% lower than those of the specialists and the best of four dispatching rules, respectively. A separately trained PACT policy achieves equivalence or non-inferiority to its specialists in pooled analyses of six public test sets. These findings demonstrate the potential of a single reusable policy to accommodate changing industrial timing constraints within the studied rule types and parameter ranges.</p></details>
-    </div>
-  </article>
-  <article class="card" data-topic="grid" data-score="7" data-date="2026-12-04" data-venue="IEEE Trans. Smart Grid"
-           data-text="coordinated operation of a coupled power-transportation network with electric vehicle traveling and charging flexibility hongzhang sheng zhao shi yan xu zhao yang dong ieee trans. smart grid">
-    <div class="score s-mid" title="Relevance 7/10">7</div>
-    <div>
-      <h3><a href="https://doi.org/10.1109/tsg.2026.3759991" target="_blank" rel="noopener">Coordinated Operation of a Coupled Power-Transportation Network with Electric Vehicle Traveling and Charging Flexibility</a></h3>
-<div class="by">Hongzhang Sheng, Zhao Shi, Yan Xu, Zhao Yang Dong</div>      <div class="venue">
-        <span class="pub ieee">IEEE</span>
-        <span>IEEE Trans. Smart Grid</span><span class="by">2026-12-04</span>
-<span class="tag">Transport-grid integration</span><span class="tag" title="No abstract in open metadata; scored from the title">title only</span>      </div>
-      <p class="reason">Coordinated power-transportation network with EV travel and charging flexibility; directly tied to the researcher&#39;s transport-grid integration interests, though no abstract is available.</p>
-    </div>
-  </article>
-  <article class="card" data-topic="ai4opt" data-score="7" data-date="2026-12-03" data-venue="arXiv cs.AI"
-           data-text="a two-stage llm-driven generalized framework for joint order-rack optimization in rmfs hao chen jiayuan li jiyu yao xiang shi fang deng arxiv cs.ai">
-    <div class="score s-mid" title="Relevance 7/10">7</div>
-    <div>
-      <h3><a href="https://arxiv.org/abs/2612.06025" target="_blank" rel="noopener">A Two-Stage LLM-Driven Generalized Framework for Joint Order-Rack Optimization in RMFS</a></h3>
-<div class="by">Hao Chen, Jiayuan Li, Jiyu Yao, Xiang Shi et al.</div>      <div class="venue">
-        <span class="pub arxiv">arXiv</span>
-        <span>arXiv cs.AI</span><span class="by">2026-12-03</span>
-<span class="tag">AI for optimisation</span>      </div>
-      <p class="reason">LLM-driven agentic framework for order assignment and rack selection in robotic warehouses is a clear LLM-plus-optimisation method for dispatching-type problems.</p>
-      <details><summary>Abstract</summary><p>In Robotic Mobile Fulfillment Systems (RMFS), joint optimization of order assignment and rack selection (JOARS) is critical to picking efficiency. However, dynamic order volumes and workstation capacities give rise to distinct picking demand scenarios, while most existing methods are designed for a specific scenario and lack generalizability. To address this limitation, this paper proposes a two-stage LLM-driven generalized framework for JOARS. The first stage adaptively generates initial assignment solutions for both full-orders and partial-orders assignment scenarios through an agentic reasoning process. The second stage deterministically verifies candidate solutions, attempts LLM-based repair when violations are detected, and improves only verified solutions. Experiments on 50 test cases grouped into 10 configurations across two scenarios show that every final output passed deterministic verification.</p></details>
-    </div>
-  </article>
-  <article class="card" data-topic="llm" data-score="7" data-date="2026-12-03" data-venue="arXiv cs.RO"
-           data-text="adlib: agentic motion adaptation on demand for humanoid loco-manipulation with improvised behaviors wontaek kim daesol cho jeongeun park minjung kim chan lee jennifer g. kim sehoon ha arxiv cs.ro">
-    <div class="score s-mid" title="Relevance 7/10">7</div>
-    <div>
-      <h3><a href="https://arxiv.org/abs/2612.05833" target="_blank" rel="noopener">ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors</a></h3>
-<div class="by">Wontaek Kim, Daesol Cho, Jeongeun Park, Minjung Kim et al.</div>      <div class="venue">
-        <span class="pub arxiv">arXiv</span>
-        <span>arXiv cs.RO</span><span class="by">2026-12-03</span>
-<span class="tag">LLM &amp; agentic AI</span>      </div>
-      <p class="reason">A language agent chooses motions and a fast model edits them on demand, an agentic decision-making design relevant to operational LLM agents.</p>
-      <details><summary>Abstract</summary><p>A humanoid working among people must adjust its motion as the scene changes and reconsider what to do only when adjustment fails. Language models reason slowly, so agentic robot policies either follow a program written in advance or consult the model at every step. Neither decides when to reason: whether a change requires a new decision or only an adjustment of the running motion. We present ADLIB, a humanoid loco-manipulation system with on-demand reasoning. A language agent (LA) decides what by choosing a motion from a library. A fast decision model (DM), a non-generative vision-language model, decides how and when: it edits the motion to fit the scene, silently re-edits it as the scene changes, and asks the LA to rethink only when no fit remains. ADLIB needs only onboard RGB-D perception and no task-specific training. On 15 simulated tasks with moving targets, multi-step strategies, and fast dynamics, ADLIB succeeds in 80.7% of the episodes, whereas two recent agentic policies reach at most 36.7%. Ablations show that silent re-editing accounts for most of this advantage and that rethinking is still required when no edit suffices. On a real humanoid, ADLIB snatches a banana off a swinging string, crawls under a table to fetch a toy, and sets a bottle on a plate that a person holds out.</p></details>
-    </div>
-  </article>
-  <article class="card" data-topic="ai4opt" data-score="7" data-date="2026-12-02" data-venue="arXiv cs.AI"
-           data-text="deeper in the tropics: transferable neural scheduling on switched max-plus models boussad addad arxiv cs.ai">
-    <div class="score s-mid" title="Relevance 7/10">7</div>
-    <div>
-      <h3><a href="https://arxiv.org/abs/2612.04583" target="_blank" rel="noopener">Deeper in the Tropics: Transferable Neural Scheduling on Switched Max-Plus Models</a></h3>
-<div class="by">Boussad Addad</div>      <div class="venue">
-        <span class="pub arxiv">arXiv</span>
-        <span>arXiv cs.AI</span><span class="by">2026-12-02</span>
-<span class="tag">AI for optimisation</span>      </div>
-      <p class="reason">Neural RL scheduling policy on max-plus models that beats MPC without search and transfers to larger shops; strong learned dispatching relevance.</p>
-      <details><summary>Abstract</summary><p>Discrete event systems governed by synchronization and delays are linear in the max-plus algebra, and switched max-plus linear once resource conflicts are resolved. Prior work used this recursion as a reinforcement learning (RL) environment for repetitive job shops with due-date tracking. Its linear dispatching policy beat classical rules, but it trailed a one-round model-predictive controller (MPC-1+) by 13-37% on larger shops unless it sampled and evaluated a hundred schedules per round at decision time. We ask whether a richer policy removes the need for this search. In the same Giffler-Thompson scheme, a neural network with 19 features replaces the linear score, which used 7. A second network learns state-dependent release dates. Both are trained jointly with a PPO update adapted to this hybrid action. Features are normalized per period and scores are computed per operation, so one network runs on shops of any size. We test six settings, from 3x3 to 10x5 shops with exact and noisy durations. With no test-time search, the greedy policy has a lower mean cost than MPC-1+ in all six, by 6.0-52.3%, and decides 37-91 times faster. It also beats the earlier search-augmented controller in four settings. On two shops, the learned release dates beat the best constant offset by 8-15%. Policies also transfer to larger shops. A policy trained on 20x10 shops and run zero-shot on 50x20 shops reaches a cost ratio of 0.31 against the best tuned rule, and beats that rule on all 40 test instances.</p></details>
-    </div>
-  </article>
-  <article class="card" data-topic="ai4opt" data-score="7" data-date="2026-12-03" data-venue="arXiv cs.AI"
-           data-text="exab-opt: reducing exact-payload exposure in llm-based optimization through executable abstraction zezhen ding tianlong chen jiheng zhang arxiv cs.ai">
-    <div class="score s-mid" title="Relevance 7/10">7</div>
-    <div>
-      <h3><a href="https://arxiv.org/abs/2612.05290" target="_blank" rel="noopener">ExAb-OPT: Reducing Exact-Payload Exposure in LLM-Based Optimization through Executable Abstraction</a></h3>
-<div class="by">Zezhen Ding, Tianlong Chen, Jiheng Zhang</div>      <div class="venue">
-        <span class="pub arxiv">arXiv</span>
-        <span>arXiv cs.AI</span><span class="by">2026-12-03</span>
-<span class="tag">AI for optimisation</span>      </div>
-      <p class="reason">LLMs writing solver code for OR optimisation problems over abstracted parameters is a clear LLM-formulates-optimisation method the researcher would read.</p>
-      <details><summary>Abstract</summary><p>Automating the translation of operational requirements into executable optimization programs can reduce the expert effort required to deploy decision models across supply chains, production, and resource allocation. Frontier LLMs provide strong formulation and code-generation capability, but self-hosting them can impose substantial serving and maintenance costs, while sending raw problems to hosted services exposes exact costs, capacities, demands, and entity names. We introduce ExAb-OPT, a model-adaptation-free inference-time framework that splits these responsibilities. A locally deployable model performs the narrower task of factoring numeric and entity payloads into modality-distinct symbolic references while keeping their concrete mappings local. An external frontier LLM writes solver code over the abstracted representation, and the client binds the required numeric values only during local execution. We evaluate ExAb-OPT on operations research (OR) problems using six hosted models. In a controlled comparison with one hosted model, replacing direct prompts with ExAb-OPT prompts reduces objective accuracy by only 2.78 percentage points, from 81.60% to 78.82%. Under the same change, a fixed attacker recovers 24.03% of exact numeric targets, down from 77.38% with direct prompts. At similar numeric recovery rates, programs generated with ExAb-OPT reach the benchmark objective more often than those generated with generic or rule-based masking. These results suggest that a hosted model can write optimization code using the roles and relationships of parameters, even when the client supplies their exact values only at execution time.</p></details>
-    </div>
-  </article>
-  <article class="card" data-topic="ai4opt" data-score="7" data-date="2026-12-03" data-venue="arXiv math.OC"
-           data-text="service commitments in dial-a-ride problems with stochastic demand julian golak arne schulz arxiv math.oc">
-    <div class="score s-mid" title="Relevance 7/10">7</div>
-    <div>
-      <h3><a href="https://arxiv.org/abs/2612.05624" target="_blank" rel="noopener">Service Commitments in Dial-a-Ride Problems with Stochastic Demand</a></h3>
-<div class="by">Julian Golak, Arne Schulz</div>      <div class="venue">
-        <span class="pub arxiv">arXiv</span>
-        <span>arXiv math.OC</span><span class="by">2026-12-03</span>
-<span class="tag">AI for optimisation</span>      </div>
-      <p class="reason">Dial-a-ride with stochastic demand and service commitments, solved by MILP and sample average approximation; close to stochastic routing optimisation.</p>
-      <details><summary>Abstract</summary><p>In ridepooling, customers with different origins and destinations share a vehicle, so the arrival time of a customer depends on which other customers book. Providers nevertheless announce an arrival time to each customer, the service commitment, before the customer decides whether to book. A tight commitment attracts demand but leaves little room for pooling, whereas a generous one eases the routing at the price of lost demand. We formalise this trade-off for a fleet of capacitated vehicles as the Dial-a-Ride Problem with Service Commitments (DARP-SC). Every customer accepts the announced commitment with a probability that decreases in the committed time, and the provider then serves a revenue-maximising subset of the accepting customers within their commitments. We prove that already evaluating the expected revenue of a commitment vector is #P-hard. We develop an exact mixed-integer formulation, an a-priori formulation, and a sample average approximation. On Manhattan taxi instances with up to 50 requests, five vehicles and a linear acceptance probability, the exact formulation proves optimality for up to five requests within five hours, the sample average approximation stays on average within 0.5% of the best known revenue for up to 20 requests, which is within 1.2% of the optimum with 95% confidence, and the a-priori formulation solves every instance in seconds at a loss of 1-6%. There, revenue-maximising commitments serve only 52-77% of the accepting customers, serving all of them costs up to 6% of revenue, and the best uniform detour allowance forgoes 10-15% of the revenue of optimised commitments.</p></details>
-    </div>
-  </article>
-  <article class="card" data-topic="ebus" data-score="6" data-date="2026-12-04" data-venue="Transportation Research Part D"
-           data-text="carbon and cost comparison of battery swapping and charging for electric vehicles zhenyu ye chenlei liao canbo mu quan yuan xiqun (michael) chen transportation research part d">
+  <article class="card" data-topic="grid" data-score="6" data-date="2026-12-03" data-venue="IEEE Trans. Smart Grid"
+           data-text="statistically feasible robust aggregation and equitable scheduling of electric vehicles with optimal uncertainty set learning kaizhe zhang yinliang xu wenchuan wu hongbin sun ieee trans. smart grid">
     <div class="score s-mid" title="Relevance 6/10">6</div>
     <div>
-      <h3><a href="https://doi.org/10.1016/j.trd.2026.105776" target="_blank" rel="noopener">Carbon and cost comparison of battery swapping and charging for electric vehicles</a></h3>
-<div class="by">Zhenyu Ye, Chenlei Liao, Canbo Mu, Quan Yuan et al.</div>      <div class="venue">
-        <span class="pub elsevier">Elsevier</span>
-        <span>Transportation Research Part D</span><span class="by">2026-12-04</span>
-<span class="tag">E-bus scheduling &amp; charging</span><span class="tag" title="No abstract in open metadata; scored from the title">title only</span>      </div>
-      <p class="reason">Compares battery swapping and charging for EVs on carbon and cost; relevant to charging strategy economics, though not bus-specific.</p>
-    </div>
-  </article>
-  <article class="card" data-topic="grid" data-score="6" data-date="2026-12-03" data-venue="IEEE Trans. Transportation Electrification"
-           data-text="leveraging location-unconstrained vehicle to grid to reduce energy community costs alvaro menendez agudin nikolaos damianakis gautham ram chandra mouli pavol bauer ieee trans. transportation electrification">
-    <div class="score s-mid" title="Relevance 6/10">6</div>
-    <div>
-      <h3><a href="https://doi.org/10.1109/tte.2026.3760334" target="_blank" rel="noopener">Leveraging Location-Unconstrained Vehicle to Grid to Reduce Energy Community Costs</a></h3>
-<div class="by">Alvaro Menendez Agudin, Nikolaos Damianakis, Gautham Ram Chandra Mouli, Pavol Bauer</div>      <div class="venue">
+      <h3><a href="https://doi.org/10.1109/tsg.2026.3760101" target="_blank" rel="noopener">Statistically Feasible Robust Aggregation and Equitable Scheduling of Electric Vehicles with Optimal Uncertainty Set Learning</a></h3>
+<div class="by">Kaizhe Zhang, Yinliang Xu, Wenchuan Wu, Hongbin Sun</div>      <div class="venue">
         <span class="pub ieee">IEEE</span>
-        <span>IEEE Trans. Transportation Electrification</span><span class="by">2026-12-03</span>
+        <span>IEEE Trans. Smart Grid</span><span class="by">2026-12-03</span>
 <span class="tag">Transport-grid integration</span>      </div>
-      <p class="reason">Uses EVs as mobile V2G storage with MILP charging optimisation and battery ageing, adjacent to the user&#39;s grid integration and charging scheduling interests.</p>
-    </div>
-  </article>
-  <article class="card" data-topic="ebus" data-score="6" data-date="2026-12-04" data-venue="eTransportation"
-           data-text="mapping and profiling road-level energy-consumption heterogeneity using large-scale real-world bev data wenpeng fang zhaosheng zhang ruiyang wang haixu yang zixu wang jingkai huang jieming wang etransportation">
-    <div class="score s-mid" title="Relevance 6/10">6</div>
-    <div>
-      <h3><a href="https://doi.org/10.1016/j.etran.2026.100665" target="_blank" rel="noopener">Mapping and profiling road-level energy-consumption heterogeneity using large-scale real-world BEV data</a></h3>
-<div class="by">Wenpeng Fang, Zhaosheng Zhang, Ruiyang Wang, Haixu Yang et al.</div>      <div class="venue">
-        <span class="pub elsevier">Elsevier</span>
-        <span>eTransportation</span><span class="by">2026-12-04</span>
-<span class="tag">E-bus scheduling &amp; charging</span><span class="tag" title="No abstract in open metadata; scored from the title">title only</span>      </div>
-      <p class="reason">Road-level energy consumption heterogeneity from real BEV data; useful for energy modelling of electric vehicles, including buses.</p>
-    </div>
-  </article>
-  <article class="card" data-topic="llm" data-score="6" data-date="2026-12-03" data-venue="arXiv cs.CV"
-           data-text="agentic geometric perception seokju cho chan hee song abhishek badki hang su bowen wen ryo hachiuma byung-kwan lee siyi chen valts blukis chiao-an yang sifei liu stan birchfield jan kautz seungryong kim yu-chiang frank wang min-hung chen arxiv cs.cv">
-    <div class="score s-mid" title="Relevance 6/10">6</div>
-    <div>
-      <h3><a href="https://arxiv.org/abs/2612.06322" target="_blank" rel="noopener">Agentic Geometric Perception</a></h3>
-<div class="by">Seokju Cho, Chan Hee Song, Abhishek Badki, Hang Su et al.</div>      <div class="venue">
-        <span class="pub arxiv">arXiv</span>
-        <span>arXiv cs.CV</span><span class="by">2026-12-03</span>
-<span class="tag">LLM &amp; agentic AI</span>      </div>
-      <p class="reason">Coding agent that composes tools and writes programs per sample is agentic, but applied to 3D geometric perception rather than planning or optimisation.</p>
-      <details><summary>Abstract</summary><p>AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning strategies. Existing methods, whether feed-forward, optimization-based, or their combination, follow inference procedures designed in advance, limiting their ability to handle unexpected inputs and to correct errors. We introduce Agentic Geometric Perception, a formulation in which an agent uses test-time computation to search over the inference procedure itself. We instantiate this formulation with an off-the-shelf coding agent that, given images or video, a natural language task description, and existing methods as tools, writes and executes a program tailored to each sample without task-specific training. Across 12 tasks spanning camera and object pose estimation, point tracking, and view synthesis, this minimal instantiation outperforms the strongest existing method in 15 of 16 benchmark settings, with accuracy improvements of up to 5.8x. Beyond improving accuracy, the programs constructed by the agent reveal useful combinations of information and geometric reasoning, suggesting directions for future geometric perception methods.</p></details>
-    </div>
-  </article>
-  <article class="card" data-topic="llm" data-score="6" data-date="2026-12-03" data-venue="arXiv cs.AI"
-           data-text="pandaprobe: agents that learn from mistakes by revising their own rules sina tayebati arxiv cs.ai">
-    <div class="score s-mid" title="Relevance 6/10">6</div>
-    <div>
-      <h3><a href="https://arxiv.org/abs/2612.05227" target="_blank" rel="noopener">PandaProbe: Agents That Learn from Mistakes by Revising Their Own Rules</a></h3>
-<div class="by">Sina Tayebati</div>      <div class="venue">
-        <span class="pub arxiv">arXiv</span>
-        <span>arXiv cs.AI</span><span class="by">2026-12-03</span>
-<span class="tag">LLM &amp; agentic AI</span>      </div>
-      <p class="reason">Agents revising their own operating rules from evaluation feedback is a relevant agentic learning approach, though not tied to optimisation or transport.</p>
-      <details><summary>Abstract</summary><p>As frontier models grow more capable, AI agents carry out longer workflows, use a wider range of tools, and read or modify critical data. In settings such as health care, defense, and finance, a single wrong action can be costly, and interactions across steps can produce failures that developers did not anticipate. We present PandaProbe, an open-source platform that combines tracing, evaluation, and reflection to help agents learn from such failures. When an evaluation flags a failure, the PandaProbe SDK returns the evidence to the same agent, which can examine its actions and propose a revision to its operating rules. The agent cannot approve its own revisions. A revision reaches later executions only after validation, which compares verified outcomes from matched executions with and without the change or, through forward validation, how often subsequent sessions are flagged. Accepted rules remain available for retrieval and can themselves be revised when new failures expose their limits, so the agent refines its guidance across sessions without retraining the model. We compare a baseline agent with the same agent using PandaProbe across four open-weight models, all three $τ^2$-bench domains, and a 10-task Terminal-Bench sample, with four trials per task, relying primarily on forward validation to preserve each benchmark&#39;s original setup. In all 16 paired comparisons, PandaProbe achieved a higher mean benchmark score than the baseline and solved a larger fraction of tasks on all four trials ($\mathrm{pass}^4$). First-trial success improved in eight comparisons. On $τ^2$-bench retail, Kimi K2.5&#39;s $\mathrm{pass}^4$ rose from 7.9% to 21.1%. On the Terminal-Bench sample, GPT-OSS 20B&#39;s mean score rose from 0.2360 to 0.3148, a 33.4% relative gain. These gains came with 2.81x the baseline&#39;s reported model spend and a median 7.22x increase in time per trial.</p></details>
-    </div>
-  </article>
-  <article class="card" data-topic="llm" data-score="6" data-date="2026-12-03" data-venue="arXiv cs.AI"
-           data-text="predict the product, not the observation: product-level world models for coding agents qingyao li xinyi dai di yin xing sun weiwen liu weinan zhang yong yu arxiv cs.ai">
-    <div class="score s-mid" title="Relevance 6/10">6</div>
-    <div>
-      <h3><a href="https://arxiv.org/abs/2612.04946" target="_blank" rel="noopener">Predict the Product, Not the Observation: Product-Level World Models for Coding Agents</a></h3>
-<div class="by">Qingyao Li, Xinyi Dai, Di Yin, Xing Sun et al.</div>      <div class="venue">
-        <span class="pub arxiv">arXiv</span>
-        <span>arXiv cs.AI</span><span class="by">2026-12-03</span>
-<span class="tag">LLM &amp; agentic AI</span>      </div>
-      <p class="reason">Product-level world models for coding agents that forecast outcomes to guide action selection; agentic and relevant to planning, though not transport-specific.</p>
-      <details><summary>Abstract</summary><p>World models predict how an environment changes in response to actions, helping LLM agents plan and learn. Existing agent world models mostly predict the next observation. For coding agents, however, observations often fail to reflect meaningful changes in program behavior: an edit returns the same confirmation whether or not it fixes a bug, and local tests can disagree with official outcomes. We argue that world models for coding agents should forecast the state of the product these agents build: whether the code passes official tests and how the rendered program behaves. We propose PreVision, a training approach that internalizes product-level world modeling to guide action selection. By writing verified product forecasts into the agent&#39;s reasoning at key decision points during training, PreVision teaches the agent to anticipate outcomes and act on its own predictions. On ProWM-Bench, which evaluates agent and world-model ability on the same real repository tasks, PreVision improves trial-level task success over agent-only training by 10.4 percentage points on SWE-MM and 7.7 points on SWE-rebench V2 + ScaleSWE, while also improving product-level prediction. These results show that learning to forecast product outcomes within the agent&#39;s reasoning translates world-model capability into better task completion.</p></details>
-    </div>
-  </article>
-  <article class="card" data-topic="llm" data-score="6" data-date="2026-12-03" data-venue="arXiv cs.AI"
-           data-text="rlvr makes agents win more, but not necessarily reason more reliably wenhao lu josua spisak jae hee lee stefan wermter arxiv cs.ai">
-    <div class="score s-mid" title="Relevance 6/10">6</div>
-    <div>
-      <h3><a href="https://arxiv.org/abs/2612.06002" target="_blank" rel="noopener">RLVR Makes Agents Win More, but Not Necessarily Reason More Reliably</a></h3>
-<div class="by">Wenhao Lu, Josua Spisak, Jae Hee Lee, Stefan Wermter</div>      <div class="venue">
-        <span class="pub arxiv">arXiv</span>
-        <span>arXiv cs.AI</span><span class="by">2026-12-03</span>
-<span class="tag">LLM &amp; agentic AI</span>      </div>
-      <p class="reason">Analyses reasoning-trace reliability of RLVR-trained interactive agents across turns; relevant to agent reliability evaluation.</p>
-      <details><summary>Abstract</summary><p>Reinforcement learning from verifiable rewards (RLVR) can substantially improve the task performance of language and vision-language agents. Yet outcome gains do not reveal the quality of an agent&#39;s visible reasoning. In interactive settings, this concern extends across turns as observations and action outcomes accumulate, making it important to assess how reliably an agent maintains a running account of the ongoing interaction, especially when its traces are used for human understanding or auditor oversight. To address this need, we systematically evaluate reasoning traces from interactive agents throughout RLVR, with reasoning trace reliability as a multidimensional target operationalized by three rubrics: grounding in the current observation, coherence between reasoning and the selected action, and temporal consistency with interaction history. Empirical results show that task performance and trace reliability may improve together across training, yet within a fixed checkpoint, traces from higher-performing trajectories are often not materially more reliable. Reliability also tends to decline toward later interaction turns, even in trajectories that ultimately succeed. Qualitative trace audits further show that agents often carry stale or unsupported task-state beliefs into later-turn reasoning after failed actions. Together, these analyses clarify the limits of RLVR in producing reasoning that remains reliable throughout an interaction, even when it appears plausible, and identify where multi-turn oversight and efforts to recover trace reliability should focus.</p></details>
-    </div>
-  </article>
-  <article class="card" data-topic="grid" data-score="6" data-date="2026-12-03" data-venue="arXiv math.OC"
-           data-text="rare chance-constrained freeway traffic control via large deviation approximations rui xu shanyin tong xuan di arxiv math.oc">
-    <div class="score s-mid" title="Relevance 6/10">6</div>
-    <div>
-      <h3><a href="https://arxiv.org/abs/2612.05969" target="_blank" rel="noopener">Rare Chance-Constrained Freeway Traffic Control via Large Deviation Approximations</a></h3>
-<div class="by">Rui Xu, Shanyin Tong, Xuan Di</div>      <div class="venue">
-        <span class="pub arxiv">arXiv</span>
-        <span>arXiv math.OC</span><span class="by">2026-12-03</span>
-<span class="tag">Transport-grid integration</span>      </div>
-      <p class="reason">Chance-constrained optimal control of freeway traffic with ramp metering; a relevant robust optimisation method, though applied to traffic flow rather than buses.</p>
-      <details><summary>Abstract</summary><p>We develop a rare chance-constrained optimal control framework for freeway traffic modeled by a second-order partial differential equation coupled with a ramp queue. The framework maximizes traffic efficiency under uncertain mainline inflow and ramp demand, while joint or individual chance constraints limit the probabilities of excessive mainline density, ramp queue spillover, and large speed differences. To enforce them without sampling, we approximate these probabilities by large deviation theory with first- and second-order reliability methods (FORM and SORM). These approximations convert the chance-constrained problem into a tractable deterministic nonlinear optimization problem, whose size is independent of the risk threshold. We establish sufficient conditions under which its solution is feasible for the original problem. Experiments cover ramp metering in human-driven traffic and its combination with autonomous vehicle velocity control in mixed traffic. In human-driven traffic, our method satisfies the chance constraint for risk thresholds of 0.5% and 5% on every seed without weight tuning, unlike conditional value-at-risk (CVaR) and scenario-based min-max control. In mixed traffic, it has higher throughput and smaller ramp delay than CVaR and feedback ramp metering.</p></details>
-    </div>
-  </article>
-  <article class="card" data-topic="ebus" data-score="6" data-date="2026-12-03" data-venue="arXiv physics.soc-ph"
-           data-text="variable platooning for modular autonomous vehicles in last-mile logistics rongchao yang peng sun w. y. szeto junfang tian rui jiang arxiv physics.soc-ph">
-    <div class="score s-mid" title="Relevance 6/10">6</div>
-    <div>
-      <h3><a href="https://arxiv.org/abs/2612.05018" target="_blank" rel="noopener">Variable Platooning for Modular Autonomous Vehicles in Last-Mile Logistics</a></h3>
-<div class="by">Rongchao Yang, Peng Sun, W. Y. Szeto, Junfang Tian et al.</div>      <div class="venue">
-        <span class="pub arxiv">arXiv</span>
-        <span>arXiv physics.soc-ph</span><span class="by">2026-12-03</span>
-<span class="tag">E-bus scheduling &amp; charging</span>      </div>
-      <p class="reason">MILP with enhanced Benders and ALNS for modular autonomous vehicle platooning energy cost; a useful adjacent optimisation method for fleet routing.</p>
-      <details><summary>Abstract</summary><p>Modular autonomous vehicles (MAVs), characterized by their flexible platooning capabilities, offer a promising solution for improving operational efficiency in urban last-mile logistics. This study investigates the modular autonomous vehicle variable platooning problem (MAVVPP). A mixed-integer linear programming (MILP) model is formulated to minimize the total energy cost. To solve this problem, an enhanced Benders decomposition algorithm is proposed, incorporating several problem-specific inequalities and strengthened feasibility cuts to accelerate convergence. For large-scale instances, a platooning-enhanced adaptive large neighborhood search (ALNS) algorithm is designed, with tailored initial solution generation and platoon-oriented destroy and repair operators. Numerical experiments demonstrate that the enhanced Benders algorithm obtains feasible solutions for all 84 tested small- and medium-scale instances and solves 70 of them to optimality. The ALNS provides solutions close to the Benders benchmarks at substantially shorter computation times and exhibits consistent solution quality on instances with up to 160 customers. A sensitivity analysis reveals that platooning benefits depend on both the energy-saving coefficient and the spatial distribution of customers. At a platooning saving coefficient of 0.2, reductions in total energy cost relative to the solo-driving baseline range from 5.63% to 17.09% across the 18 instances. Relative savings are greatest for clustered instances and do not increase consistently with the number of customers. These findings support the energy-saving potential of MAV platooning and highlight the importance of considering customer spatial characteristics when evaluating its operational value.</p></details>
+      <p class="reason">Robust EV aggregation and DSO-EV coordination with V2G and battery degradation is adjacent to the researcher&#39;s grid-integration and charging flexibility interests, though not bus-specific.</p>
     </div>
   </article>
 </main>
@@ -341,7 +125,8 @@ try { const t = localStorage.getItem("theme"); if (t) document.documentElement.d
 <nav class="archive" aria-label="Previous days">
   <h2>Previous days</h2>
   <ul>
-    <li><a href="archive/2026-12-05.html" class="cur" aria-current="page">2026-12-05 · 18</a></li>
+    <li><a href="archive/2026-12-06.html" class="cur" aria-current="page">2026-12-06 · 1</a></li>
+    <li><a href="archive/2026-12-05.html">2026-12-05 · 18</a></li>
     <li><a href="archive/2026-12-04.html">2026-12-04 · 14</a></li>
     <li><a href="archive/2026-12-03.html">2026-12-03 · 17</a></li>
     <li><a href="archive/2026-12-01.html">2026-12-01 · 20</a></li>
@@ -380,7 +165,7 @@ try { const t = localStorage.getItem("theme"); if (t) document.documentElement.d
 <footer>
   Sources: arXiv; IEEE, Elsevier, INFORMS, Springer Nature and ACM journals (Crossref, OpenAlex); NeurIPS, ICML and ICLR accepted-paper lists; AAAI, IJCAI, AAMAS, KDD, WWW, GECCO and other ACM/AI conferences (OpenAlex).
   Relevance scored by Claude against Renyou Xie, UNSW's research profile (threshold 6/10).
-  Updated 2026-12-05 02:24 UTC · <a href="feed.xml">RSS</a></footer>
+  Updated 2026-12-06 01:34 UTC · <a href="feed.xml">RSS</a></footer>
 </div>
 
 <script>

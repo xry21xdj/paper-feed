@@ -5,6 +5,14 @@
   <link>https://xry21xdj.github.io/paper-feed/</link>
   <description>Daily papers on electric-bus operations, traffic simulation, agentic AI, AI for optimisation and grid integration</description>
   <item>
+    <title>[6] Statistically Feasible Robust Aggregation and Equitable Scheduling of Electric Vehicles with Optimal Uncertainty Set Learning</title>
+    <link>https://doi.org/10.1109/tsg.2026.3760101</link>
+    <guid isPermaLink="false">doi:10.1109/tsg.2026.3760101</guid>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Transport-grid integration</category>
+    <description>IEEE Trans. Smart Grid · Kaizhe Zhang, Yinliang Xu, Wenchuan Wu, Hongbin Sun — Robust EV aggregation and DSO-EV coordination with V2G and battery degradation is adjacent to the researcher&#39;s grid-integration and charging flexibility interests, though not bus-specific.</description>
+  </item>
+  <item>
     <title>[8] Mobility-Aware Dual-Time-Scale Coordination of EV Aggregators for Multi-Market Scheduling and Communication-Aware V2G Regulation</title>
     <link>https://doi.org/10.1109/tte.2026.3760548</link>
     <guid isPermaLink="false">doi:10.1109/tte.2026.3760548</guid>
@@ -563,86 +571,6 @@
     <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
     <category>Traffic simulation &amp; calibration</category>
     <description>Transportation Research Part C · Zhixian Tang, Jiarong Yao, Weihua Gu, Edward Chung — Uses a MILP-based structural surrogate for simulation-based traffic signal coordination, touching simulation surrogates and MILP methods adjacent to the researcher&#39;s interests.</description>
-  </item>
-  <item>
-    <title>[9] A Large Language Model-Driven Framework for Automated Reward Discovery in Electric Vehicle Fleet Scheduling for Grid-Integrated Energy Systems</title>
-    <link>https://doi.org/10.1109/tsg.2026.3757966</link>
-    <guid isPermaLink="false">doi:10.1109/tsg.2026.3757966</guid>
-    <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-    <category>E-bus scheduling &amp; charging</category>
-    <description>IEEE Trans. Smart Grid · Xiyang Chu, Meiting Tu, Tongtong Shi, Dominique Gruyer et al. — LLM-driven automated reward discovery for EV fleet scheduling integrated with the grid; directly targets the researcher&#39;s e-fleet scheduling and grid problems.</description>
-  </item>
-  <item>
-    <title>[8] Joint operational coordination of electric vehicle fleets and battery swapping stations for reliable battery swapping services</title>
-    <link>https://doi.org/10.1016/j.trc.2026.106178</link>
-    <guid isPermaLink="false">doi:10.1016/j.trc.2026.106178</guid>
-    <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-    <category>E-bus scheduling &amp; charging</category>
-    <description>Transportation Research Part C · Bo Zhang, Yanchao Zhang, Zhihua Chen, Tao Wang et al. — Coordinating electric vehicle fleets with battery swapping stations under reliability constraints; directly on EV fleet operations and charging scheduling.</description>
-  </item>
-  <item>
-    <title>[7] Decision-Focused Learning for Multistage Stochastic Programs, with Application to Power Network Repair Scheduling</title>
-    <link>https://arxiv.org/abs/2611.34419</link>
-    <guid isPermaLink="false">arxiv:2611.34419</guid>
-    <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-    <category>AI for optimisation</category>
-    <description>arXiv math.OC · David Krame Kadurha, Alessandro Zocca, Sandjai Bhulai — Decision-focused learning with Fenchel-Young loss for multistage stochastic programs with discrete decisions, applied to power repair scheduling; a clear learning-to-optimise method of interest.</description>
-  </item>
-  <item>
-    <title>[7] MeterRouter: Budget-Aware Dynamic Routing for Multi-Agent Systems</title>
-    <link>https://arxiv.org/abs/2611.34327</link>
-    <guid isPermaLink="false">arxiv:2611.34327</guid>
-    <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-    <category>LLM &amp; agentic AI</category>
-    <description>arXiv cs.AI · Yue Xu, Leikun Yin, Ruiming Min, Yufeng Lai et al. — Budget-aware dynamic routing of multi-agent LLM systems trained with GRPO; directly on agent orchestration and cost optimisation the researcher would want to read.</description>
-  </item>
-  <item>
-    <title>[6] Air Service Hub Network Design for Express Delivery Operations</title>
-    <link>https://doi.org/10.1287/trsc.2025.0528</link>
-    <guid isPermaLink="false">doi:10.1287/trsc.2025.0528</guid>
-    <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-    <category>E-bus scheduling &amp; charging</category>
-    <description>Transportation Science · Kaixiang Tang, Ling Zhu, Lingxiao Wu, Jean-François Cordeau et al. — Exact Benders plus column generation for network design with fleet management is methodologically close to the researcher&#39;s decomposition work, though it is air express delivery, not electrified buses.</description>
-  </item>
-  <item>
-    <title>[6] PortAgent: Large Language Model-Driven Vehicle Dispatching Agent for Port Terminals</title>
-    <link>https://doi.org/10.1109/tits.2026.3740627</link>
-    <guid isPermaLink="false">doi:10.1109/tits.2026.3740627</guid>
-    <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-    <category>LLM &amp; agentic AI</category>
-    <description>IEEE Trans. Intelligent Transportation Systems · Jia Hu, Junqi Li, Weimeng Lin, Peng Jia et al. — LLM-driven vehicle dispatching agent for port terminals; agentic operational decisions in a transport setting, though without abstract details.</description>
-  </item>
-  <item>
-    <title>[6] Virtual heat plants as flexibility providers: A multi-energy aggregation framework for decarbonising residential heating</title>
-    <link>https://doi.org/10.1016/j.apenergy.2026.129341</link>
-    <guid isPermaLink="false">doi:10.1016/j.apenergy.2026.129341</guid>
-    <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-    <category>Transport-grid integration</category>
-    <description>Applied Energy · Mousa Zerai, Mohammed Qais, Desen Kirli, Andrew Lyden — Aggregates hybrid heat pumps with coupled electricity-gas network constraints via MCTS; relevant to flexibility aggregation and distribution network stress.</description>
-  </item>
-  <item>
-    <title>[6] AutoRSP: An AI Agent for Radar Sensing Pipeline Design</title>
-    <link>https://arxiv.org/abs/2611.34754</link>
-    <guid isPermaLink="false">arxiv:2611.34754</guid>
-    <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-    <category>LLM &amp; agentic AI</category>
-    <description>arXiv cs.NI · Zhi Zheng, Xincheng Xie, Avery Gump, Sacha Jungerman et al. — An LLM agent that automatically designs radar sensing pipelines using simulation and hardware feedback in place of an LLM judge; agentic design loops are adjacent to the researcher&#39;s interests.</description>
-  </item>
-  <item>
-    <title>[6] Crucible: Evaluating LLM Agents in Executable Chemistry Research Environments</title>
-    <link>https://arxiv.org/abs/2611.34254</link>
-    <guid isPermaLink="false">arxiv:2611.34254</guid>
-    <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-    <category>LLM &amp; agentic AI</category>
-    <description>arXiv cs.AI · Yinjun Liu, Xinye Li, Ruisen Peng, Lang Gao et al. — Benchmark of LLM agents using tools in executable chemistry environments; relevant agent evaluation with simulators, though domain is chemistry.</description>
-  </item>
-  <item>
-    <title>[6] Do We Still Need Reinforcement Learning When We Can Read the World Model?</title>
-    <link>https://arxiv.org/abs/2611.34656</link>
-    <guid isPermaLink="false">arxiv:2611.34656</guid>
-    <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-    <category>LLM &amp; agentic AI</category>
-    <description>arXiv cs.LG · Mingchao Zhang, Miduo Cui, Kangze He, Yuanjun Li et al. — LLM coding agents synthesize control policies from readable world models instead of RL; agentic decision-making close to the researcher&#39;s interests.</description>
   </item>
 </channel>
 </rss>
