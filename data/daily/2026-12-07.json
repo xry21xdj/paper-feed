@@ -1,0 +1,189 @@
+{
+ "date": "2026-12-07",
+ "fetched": 25422,
+ "sources": {
+  "arXiv": 0,
+  "Transportation Research Part B": 1,
+  "Transportation Research Part C": 2,
+  "Transportation Research Part D": 5,
+  "Transportation Research Part E": 2,
+  "Applied Energy": 22,
+  "European Journal of Operational Research": 4,
+  "Computers & Operations Research": 5,
+  "eTransportation": 4,
+  "IEEE Trans. Intelligent Transportation Systems": 1,
+  "IEEE Trans. Smart Grid": 6,
+  "IEEE Trans. Transportation Electrification": 3,
+  "IEEE Trans. Power Systems": 0,
+  "Transportation Science": 0,
+  "Operations Research": 0,
+  "INFORMS Journal on Computing": 1,
+  "Nature Energy": 0,
+  "Nature Communications": 86,
+  "Public Transport": 0,
+  "OR Spectrum": 0,
+  "Transportation": 0,
+  "ACM Trans. Intelligent Systems and Technology": 0,
+  "ACM Trans. Evolutionary Learning and Optimization": 0,
+  "ACM Trans. Knowledge Discovery from Data": 2,
+  "ACM Trans. Spatial Algorithms and Systems": 0,
+  "ACM Trans. Cyber-Physical Systems": 0,
+  "ACM Trans. Autonomous and Adaptive Systems": 0,
+  "ACM Trans. Modeling and Computer Simulation": 0,
+  "ACM Journal on Autonomous Transportation Systems": 0,
+  "ACM Computing Surveys": 2,
+  "NeurIPS (paper list)": 9275,
+  "ICML (paper list)": 6797,
+  "ICLR (paper list)": 5691,
+  "NeurIPS": 0,
+  "AAAI": 783,
+  "IJCAI": 153,
+  "AAMAS": 326,
+  "ICAPS": 29,
+  "ACM GECCO": 32,
+  "ACL": 678,
+  "EMNLP": 816,
+  "ACM KDD": 323,
+  "ACM WWW": 163,
+  "ACM CIKM": 166,
+  "ACM SIGSPATIAL": 0,
+  "IEEE ITSC": 0,
+  "ACM e-Energy": 18,
+  "ACM BuildSys": 16,
+  "ACM/IEEE ICCPS": 10
+ },
+ "papers": [
+  {
+   "id": "doi:10.1109/tsg.2026.3760696",
+   "title": "Curbing PSPS: Proactive Drone Water Dispensing for Wildfire-Aware Distribution Grid Operation",
+   "url": "https://doi.org/10.1109/tsg.2026.3760696",
+   "venue": "IEEE Trans. Smart Grid",
+   "publisher": "IEEE",
+   "date": "2026-12-04",
+   "authors": [
+    "Eihab E.E. Ahmed",
+    "Saeed Manshadi"
+   ],
+   "abstract": "Electric utilities serving wildfire-prone regions face a difficult operational trade-off during high-risk weather. Maintaining service can elevate ignition risk, while preemptive deenergization, known as Public Safety Power Shutoffs (PSPS), imposes substantial customer disruption. This paper introduces a Wildfire Risk-Aware Drone Deployment (WRADD) framework that jointly optimizes electricity dispatch, network switching, and the routing and scheduling of water-dispensing drones. WRADD schedules targeted pre-wetting of vegetation beneath energized line corridors to reduce fault-triggered ignition likelihood and lessen dependence on PSPS. WRADD is designed as a day-ahead or hours-ahead operational planning tool and formulated as a mixed-integer optimization problem that captures drone flight logistics, time-sensitive moisture effectiveness, and power-flow feasibility. Uncertainty in load and wildfire risk is handled by a two-stage mean–robust optimization (MRO) scheme that clusters historical data and hedges against worst-case perturbations within each cluster, trading a little conservatism for tractability. Case studies on the IEEE 33-bus and the modified 123-bus distribution feeders show that, even with a single drone, WRADD lowers the moisture-adjusted residual hazard over all line-hours by 35.5% and 12.0%, respectively. On the geographically embedded 123-bus feeder it also cuts energized-line ignition exposure by 29.2%, while on the 33-bus benchmark that exposure rises 5.1% above the optimized-PSPS level as unserved load falls from 6.55% to 0.44%. Targeted pre-wetting therefore substantially reduces service disruption rather than eliminating it. WRADD is a practical complement to existing wildfire-mitigation measures, not a replacement.",
+   "topics": [
+    "ai4opt"
+   ],
+   "keyword_hits": 2,
+   "score": 4,
+   "topic": "grid",
+   "reason": "Drone water-dispensing scheduled jointly with distribution-grid dispatch and switching for wildfire-aware operation; touches grid operations and MILP, but off the electrified-transport focus.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "doi:10.1016/j.trb.2026.103648",
+   "title": "Towards green ride-hailing: equilibrium, pricing, and demand allocation",
+   "url": "https://doi.org/10.1016/j.trb.2026.103648",
+   "venue": "Transportation Research Part B",
+   "publisher": "Elsevier",
+   "date": "2026-12-06",
+   "authors": [
+    "Hao Wang",
+    "Hai-Jun Huang"
+   ],
+   "abstract": "",
+   "topics": [],
+   "keyword_hits": 0,
+   "score": 3,
+   "topic": "ai4opt",
+   "reason": "Equilibrium and pricing for green ride-hailing; a transport economics model with little overlap with e-bus scheduling or optimisation methods.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "doi:10.1016/j.ejor.2026.12.003",
+   "title": "Vehicle routing problem with collective drones in post‑disaster relief logistics",
+   "url": "https://doi.org/10.1016/j.ejor.2026.12.003",
+   "venue": "European Journal of Operational Research",
+   "publisher": "Elsevier",
+   "date": "2026-12-06",
+   "authors": [
+    "Wenhao Peng",
+    "Hengfei Yang"
+   ],
+   "abstract": "",
+   "topics": [
+    "ai4opt"
+   ],
+   "keyword_hits": 1,
+   "score": 3,
+   "topic": "ai4opt",
+   "reason": "Vehicle routing with drones for disaster logistics; a routing optimisation paper with no electrification or agentic angle, so only loosely relevant.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "doi:10.1016/j.tre.2026.105428",
+   "title": "Clicks, bricks, and drones: sales and fulfillment strategies in omnichannel retailing",
+   "url": "https://doi.org/10.1016/j.tre.2026.105428",
+   "venue": "Transportation Research Part E",
+   "publisher": "Elsevier",
+   "date": "2026-12-06",
+   "authors": [
+    "Hua Tang",
+    "Shulei Li",
+    "Mi Gan",
+    "Jing Chen",
+    "Xiaobo Liu"
+   ],
+   "abstract": "",
+   "topics": [],
+   "keyword_hits": 0,
+   "score": 2,
+   "topic": "ai4opt",
+   "reason": "Omnichannel sales and drone fulfillment strategy modelling; logistics with drones but no electrification or optimisation-method focus.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "doi:10.1109/tsg.2026.3760482",
+   "title": "Transformer-Based Resilient Federated Learning with Committee Consensus for False Data Injection Attacks Detection in Smart Grids",
+   "url": "https://doi.org/10.1109/tsg.2026.3760482",
+   "venue": "IEEE Trans. Smart Grid",
+   "publisher": "IEEE",
+   "date": "2026-12-04",
+   "authors": [
+    "Mostafa Shabanian-Poodeh",
+    "Miadreza Shafie-khah",
+    "Reza Kia",
+    "Yahya Kabiri-Renani",
+    "Rahmat-Allah Hooshmand",
+    "Mahmud Fotuhi-Firuzabad",
+    "Mohammad Shahidehpour"
+   ],
+   "abstract": "With the shift toward participatory energy optimization, smart grids are being reshaped by energy communities (ECs). While this enhances flexibility, it complicates state estimation and heightens vulnerability to false data injection attacks (FDIAs) due to pseudo-measurements and trust concerns. Additionally, ECs must protect data privacy, limiting the use of centralized bad data detection (BDD) methods. To address these challenges, a Transformer-based Resilient Federated learning with Committee Consensus (TRFedCC) framework is proposed in which ECs are considered as committee members. Leveraging transformers for ECs, the model employs multi-head self-attention (MHSA) to capture intricate dependencies among measurement signals for reliable FDIA detection. The proposed framework is designed to be resilient against Byzantine attacks (BA) where some ECs might upload malicious gradient updates. Two federation strategies are proposed, each tailored for deployment in either more trustworthy or less trusted EC-driven smart grids. The proposed model is examined on IEEE 33-bus distribution and a real-world large-scale distribution system located in Khuzestan province, Iran. The results indicate that the TRFedCC addresses key issues in traditional federated learning and centralized models by improving robustness against multiple types of BA, where ECs may attempt to sabotage the learning process.",
+   "topics": [
+    "grid"
+   ],
+   "keyword_hits": 1,
+   "score": 2,
+   "topic": "grid",
+   "reason": "Federated transformer for false data injection detection in smart grids; security and ML on grid data, not optimisation or transport.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "doi:10.1016/j.trd.2026.105780",
+   "title": "Multimodal car use over time: A longitudinal event–process analysis in the Netherlands",
+   "url": "https://doi.org/10.1016/j.trd.2026.105780",
+   "venue": "Transportation Research Part D",
+   "publisher": "Elsevier",
+   "date": "2026-12-06",
+   "authors": [
+    "Yinhua Tao",
+    "Yongyi Zhang",
+    "Jinjing Li",
+    "Kunbo Shi",
+    "Long Cheng",
+    "Junyi Zhang"
+   ],
+   "abstract": "",
+   "topics": [],
+   "keyword_hits": 0,
+   "score": 1,
+   "topic": "grid",
+   "reason": "Longitudinal analysis of private car use in the Netherlands; consumer behaviour survey work the researcher considers less relevant.",
+   "scored_by": "llm"
+  }
+ ]
+}

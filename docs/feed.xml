@@ -564,13 +564,5 @@
     <category>LLM &amp; agentic AI</category>
     <description>arXiv cs.AI · Yalun Zhu, Xuanzhang Liu, Cheng Wei, Zhiling Ye et al. — Multi-turn tool-use LLM agent benchmark for clinical consultations; relevant to agent evaluation and reliability but in a medical domain.</description>
   </item>
-  <item>
-    <title>[6] A mixed-integer linear programming-based structural surrogate model for simulation-based traffic signal coordination</title>
-    <link>https://doi.org/10.1016/j.trc.2026.106174</link>
-    <guid isPermaLink="false">doi:10.1016/j.trc.2026.106174</guid>
-    <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-    <category>Traffic simulation &amp; calibration</category>
-    <description>Transportation Research Part C · Zhixian Tang, Jiarong Yao, Weihua Gu, Edward Chung — Uses a MILP-based structural surrogate for simulation-based traffic signal coordination, touching simulation surrogates and MILP methods adjacent to the researcher&#39;s interests.</description>
-  </item>
 </channel>
 </rss>
