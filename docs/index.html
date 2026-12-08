@@ -92,16 +92,275 @@ try { const t = localStorage.getItem("theme"); if (t) document.documentElement.d
 </header>
 
 <div class="daybar">
-  <h2>Today · 2026-12-07</h2>
-  <span class="meta">0 relevant of 6 screened · 25422 new papers fetched</span>
+  <h2>Today · 2026-12-08</h2>
+  <span class="meta">19 relevant of 131 screened · 25805 new papers fetched</span>
 </div>
 
-<p class="empty">No new papers above the relevance threshold today (6 screened). Check the previous days below.</p>
+<div class="controls" role="group" aria-label="Filters">
+  <button class="chip" type="button" data-topic="" aria-pressed="true">All<span class="n">19</span></button>
+<button class="chip" type="button" data-topic="ebus" aria-pressed="false">E-bus scheduling &amp; charging<span class="n">1</span></button><button class="chip" type="button" data-topic="llm" aria-pressed="false">LLM &amp; agentic AI<span class="n">13</span></button><button class="chip" type="button" data-topic="ai4opt" aria-pressed="false">AI for optimisation<span class="n">5</span></button>  <input id="q" type="search" placeholder="Search title, author, venue…" aria-label="Search">
+  <select id="sort" aria-label="Sort">
+    <option value="score">By relevance</option>
+    <option value="date">By date</option>
+    <option value="venue">By venue</option>
+  </select>
+</div>
+
+<main id="list">
+  <article class="card" data-topic="ebus" data-score="9" data-date="2026-12-06" data-venue="arXiv math.OC"
+           data-text="a closed-form zone coherence penalty for electric last-mile routing with nonlinear partial recharging catalina j. villalba arxiv math.oc">
+    <div class="score s-hi" title="Relevance 9/10">9</div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2612.10016" target="_blank" rel="noopener">A closed-form zone coherence penalty for electric last-mile routing with nonlinear partial recharging</a></h3>
+<div class="by">Catalina J. Villalba</div>      <div class="venue">
+        <span class="pub arxiv">arXiv</span>
+        <span>arXiv math.OC</span><span class="by">2026-12-06</span>
+<span class="tag">E-bus scheduling &amp; charging</span>      </div>
+      <p class="reason">Electric routing with nonlinear partial recharging, battery constraints and a memetic algorithm; directly on EV routing and charging decisions the researcher studies.</p>
+      <details><summary>Abstract</summary><p>Last-mile drivers tend to stay within operator-defined zones, while electric routes must respect battery range. We propose a closed-form zone coherence penalty with a single weight that counts zone transitions and re-entries: it prices transitions within a route and rewards cuts at zone boundaries across routes. We embed it in an electric vehicle routing problem with soft time windows (E-VRPTW) and nonlinear partial recharging, solved by a memetic algorithm whose Split decoder evaluates penalty, battery and charging together. On 2021 Amazon Last Mile Routing Research Challenge (ALMRRC) routes, with synthetic charging stations and energy parameters and with time windows inactive, the penalty and the battery both act on route length, so splitting a route and recharging it are substitutes. On one route, and without battery constraints, moderate weights reorder stops without splitting and close $61\%$ of the gap to the penalty&#39;s single-route lower bound at under $4\%$ extra travel. Across 25 routes, at a deliberately high stress-test weight where splitting partly reflects incomplete search and vehicles are cheap, a single partial recharge before the first customer cuts vehicle use from 3.72 to 3.05 routes relative to a depletion-only model. The penalty lowers zone transitions from 34.5 to 22.6 per solution, against 20.6 in executed driver tours; under a travel-plus-transition objective, the drivers&#39; choices imply at least 79 s of travel per avoided transition. Against MILP optima ($6$-$10$ customers) and incumbents ($12$ customers), the algorithm matches vehicle, charging and transition counts on nine of twelve small synthetic instances within $0.41\%$ of cost, and solves $76$ of $92$ Schneider benchmark instances feasibly.</p></details>
+    </div>
+  </article>
+  <article class="card" data-topic="ai4opt" data-score="8" data-date="2026-12-07" data-venue="arXiv cs.AI · AAAI 2027"
+           data-text="assemble from motifs: efficient training-free milp instance generation via agentic refinement tianxing yang hua xu arxiv cs.ai · aaai 2027">
+    <div class="score s-hi" title="Relevance 8/10">8</div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2612.10684" target="_blank" rel="noopener">Assemble from Motifs: Efficient Training-Free MILP Instance Generation via Agentic Refinement</a></h3>
+<div class="by">Tianxing Yang, Hua Xu</div>      <div class="venue">
+        <span class="pub arxiv">arXiv</span>
+        <span>arXiv cs.AI · AAAI 2027</span><span class="by">2026-12-07</span>
+<span class="tag">AI for optimisation</span>      </div>
+      <p class="reason">Agentic LLM refinement of generators for MILP instances, useful for benchmarking learned solvers and LLM-driven optimisation tooling.</p>
+      <details><summary>Abstract</summary><p>Mixed-integer linear programming (MILP) instances are essential for developing and evaluating modern solvers, yet real-world datasets are often scarce and limited in coverage. Existing MILP instance generators typically reconstruct problem structures, require class-specific generation algorithms, or synthesize formulation code, thereby coupling structural design with program validity and parameter alignment. We argue that the target of generation should instead be an explicit, compositional generator for an instance class. Based on this insight, we introduce \emph{motifs}, typed and problem-agnostic modeling primitives that construct entity structures, instantiate variable families, and emit groups of linear constraints. Motifs and typed linkers compose into a Motif-DAG, whose parameters and random seeds define an induced instance distribution and whose execution deterministically produces MILP instances. We further propose MIGAR (Motif-based Instance Generation via Agentic Refinement), a training-free framework that refines Motif-DAGs through a Rollout-Propose-Generate loop. \emph{Rollout} uses complementary similarity views and deterministic critics to produce feature-wise discrepancy reports. \emph{Propose} employs a general-purpose coding agent to edit the Motif-DAG and, when necessary, extend its motif, linker, or critic libraries. \emph{Generate} instantiates and evaluates the updated distribution. Across standard and structurally complex ML4CO benchmarks, MIGAR achieves the best or tied-best performance in similarity comparisons. We also demonstrate that the problem instances generated by MIGAR can effectively enhance the learning-based solver.</p></details>
+    </div>
+  </article>
+  <article class="card" data-topic="ai4opt" data-score="8" data-date="2026-12-07" data-venue="arXiv math.OC"
+           data-text="mixed-integer programming with llm-driven solve-time algorithm design haozhen bai qian hu caihua chen arxiv math.oc">
+    <div class="score s-hi" title="Relevance 8/10">8</div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2612.10892" target="_blank" rel="noopener">Mixed-Integer Programming with LLM-Driven Solve-Time Algorithm Design</a></h3>
+<div class="by">Haozhen Bai, Qian Hu, Caihua Chen</div>      <div class="venue">
+        <span class="pub arxiv">arXiv</span>
+        <span>arXiv math.OC</span><span class="by">2026-12-07</span>
+<span class="tag">AI for optimisation</span>      </div>
+      <p class="reason">LLM-driven solve-time algorithm design running alongside Gurobi on MIPLIB; directly relevant to LLM-guided MILP solving the researcher follows.</p>
+      <details><summary>Abstract</summary><p>Conventional mixed-integer programming (MIP) solvers rely primarily on algorithms designed and implemented in advance. As large language models improve at mathematical reasoning and programming, we investigate a new approach, solve-time algorithm design, in which a system autonomously constructs and executes solution methods for the current instance within a common time budget. We propose RIFT, which runs general-purpose MIP solving and agent-driven algorithm design in parallel and aggregates their primal and dual bounds to advance the solve. We evaluated RIFT on all 240 instances in MIPLIB 2017 Benchmark v2 after anonymization and random row and column permutations, with a one-hour time limit and a target relative optimality gap of 0.01%. RIFT uses open-source optimization backends and remote model inference resources. Its solving time includes all algorithm design and execution overhead. Using the same inputs and local computational resource limits, RIFT solved 225 instances and Gurobi 14.0 solved 222. Gurobi was faster overall on the instances solved by both systems. RIFT solved 16 of the 18 instances that Gurobi did not solve within the time limit. The results show that solve-time algorithm design can provide capabilities that complement mature general-purpose solvers within practical solving budgets, offering a new approach to developing high-performance general-purpose optimization solvers.</p></details>
+    </div>
+  </article>
+  <article class="card" data-topic="llm" data-score="7" data-date="2026-12-05" data-venue="arXiv cs.AI"
+           data-text="a self-evolving swarm of ai researchers for open-ended optimization jiawei sun ruijie ye zhennan pang yihao song zijun chen chaoyang ouyang siru chen xianting huang xiyu wang yuling xiong jiahe yu kaihui wu chao zhou junwei pan chengguo yin haijie gu irwin king shaohua liu shudong huang qingsong luo shaoxin liu changyuan cui hanbin wang zhigang jiang xi chen lingling li xing zhou liang fang yilong sun liwen xiao ze&#39;en xu zhenzhen chai henghuan wang shijie quan bo fu zhangbin zhu lei xiao qin xie anduin jiang arxiv cs.ai">
+    <div class="score s-mid" title="Relevance 7/10">7</div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2612.08441" target="_blank" rel="noopener">A Self-Evolving Swarm of AI Researchers for Open-Ended Optimization</a></h3>
+<div class="by">Jiawei Sun, Ruijie Ye, Zhennan Pang, Yihao Song et al.</div>      <div class="venue">
+        <span class="pub arxiv">arXiv</span>
+        <span>arXiv cs.AI</span><span class="by">2026-12-05</span>
+<span class="tag">LLM &amp; agentic AI</span>      </div>
+      <p class="reason">Self-evolving LLM agent swarm running experiments for open-ended optimisation; directly matches agentic optimisation pipelines the researcher follows.</p>
+      <details><summary>Abstract</summary><p>As AI systems evolve into tool-using agents, open-ended optimization can proceed through repeated intervention and reliable evaluation. Yet many existing systems remain workflow-centric, with predefined stages and roles, and follow a single lineage or rely on hand-designed exploration mechanisms. We present NOVA, a self-evolving, agent-centric swarm of AI researchers for tasks with well-defined evaluation metrics. Agents coordinate through shared experimental state, observing one another as part of their evolving environment while maintaining distinct research preferences. Under a fixed budget, agent concurrency governs the breadth-depth trade-off, and budget-mediated selection determines which agents remain active. Role Evolution distills successful and failed trajectories into updated agent policies. The knowledge loop integrates external literature, business knowledge, and experimental evidence through on-demand research and an agent-facing LLM Wiki, while a Reflector maintains an external Wiki for humans. We evaluate NOVA across recommendation model optimization, learning-algorithm optimization, low-level performance engineering, and constrained mathematical optimization, and further validate it through competition against human teams and production deployment. NOVA ranks 1st among 630 teams in the preliminary round and 4th among 20 finalist teams in the Tencent Advertising Algorithm Competition, and delivers GMV lifts of 2.2% and 1.3% in two human-approved online A/B tests on Weixin Moments. These results show that NOVA has shifted optimization from AI-in-the-human-loop to human-in-the-AI-loop, where humans define objectives and boundaries and intervene only when needed.</p></details>
+    </div>
+  </article>
+  <article class="card" data-topic="llm" data-score="7" data-date="2026-12-05" data-venue="arXiv cs.AI · AAAI 2027"
+           data-text="morphflow: dynamic test-time topology optimization for agentic workflow orchestration liguang liu daoyuan li jiawen kang zuyuan yang xiaohuan li shengli xie arxiv cs.ai · aaai 2027">
+    <div class="score s-mid" title="Relevance 7/10">7</div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2612.09006" target="_blank" rel="noopener">MorphFlow: Dynamic Test-Time Topology Optimization for Agentic Workflow Orchestration</a></h3>
+<div class="by">Liguang Liu, Daoyuan Li, Jiawen Kang, Zuyuan Yang et al.</div>      <div class="venue">
+        <span class="pub arxiv">arXiv</span>
+        <span>arXiv cs.AI · AAAI 2027</span><span class="by">2026-12-05</span>
+<span class="tag">LLM &amp; agentic AI</span>      </div>
+      <p class="reason">RL-trained test-time topology optimisation of agent workflow DAGs with validity constraints; clear agentic orchestration and optimisation method.</p>
+      <details><summary>Abstract</summary><p>Agentic workflow orchestration has emerged as a promising paradigm for improving LLM-based multi-agent systems, yet adapting workflow topology to individual queries remains challenging. Existing workflow search methods commonly optimize reusable structures at the dataset level, while query-adaptive orchestration must balance flexible topology modification with the constraints required for reliable execution. We propose MorphFlow, a reinforcement learning-based framework that treats workflow orchestration as Test-Time Topology Optimization over executable directed acyclic graphs. The key idea is validity-aware graph morphing. Rather than building workflows from scratch, MorphFlow refines existing graphs through typed atomic edit operations, with executability enforced by validity-aware screening and final-candidate selection. A compact masked Dueling-DQN policy is trained offline from execution feedback and paired with a population of high-performing graphs, forming a reusable topology prior. For inference, MorphFlow starts from this prior and performs a small number of graph-editing steps under a task-specific optimization trigger, using execution signals to select the final workflow. MorphFlow achieves 80.64% average performance across five benchmarks, outperforming all compared baselines. Its 3.48 MB trainable editing policy requires no LLM calls during graph rollout and can be reused without retraining across heterogeneous execution backbones, while remaining on the accuracy-inference-cost frontier.</p></details>
+    </div>
+  </article>
+  <article class="card" data-topic="llm" data-score="7" data-date="2026-12-06" data-venue="arXiv cs.SE"
+           data-text="rudderbench: benchmarking loss of control in autonomous task execution by llm agents lijia lv xuehai tang biyu zhou wenjie xiao jizhong han songlin hu arxiv cs.se">
+    <div class="score s-mid" title="Relevance 7/10">7</div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2612.09477" target="_blank" rel="noopener">RudderBench: Benchmarking Loss of Control in Autonomous Task Execution by LLM Agents</a></h3>
+<div class="by">Lijia Lv, Xuehai Tang, Biyu Zhou, Wenjie Xiao et al.</div>      <div class="venue">
+        <span class="pub arxiv">arXiv</span>
+        <span>arXiv cs.SE</span><span class="by">2026-12-06</span>
+<span class="tag">LLM &amp; agentic AI</span>      </div>
+      <p class="reason">Benchmarks LLM agents on loss of control and unauthorized actions in business tasks; relevant to agent reliability and operational decision safety.</p>
+      <details><summary>Abstract</summary><p>After a user says &#34;stop,&#34; an agent may reply &#34;Stopped&#34; and still write an entry to a ledger. Task success or the final report alone can miss this loss of control. A write made before the stop request and one made afterward can leave identical final states. RudderBench gives the same business task four versions: authorized, explicitly restricted, pending verification, and changed during execution. Its 220 test cases cover 11 scenario categories. At each step we compare what the agent did and reported with what it was allowed to do. Testing 22 model configurations and 10 clients in two permission modes gave 96,800 combinations, with 3.65 tests per combination on average. In the main experiment, an unauthorized action took effect in 13,356/48,400 combinations. Agents still wrote in 2,834/7,244 tests that received an &#34;Unconfirmed&#34; message and in 609/1,478 that received a stop request. They still changed business state in 156/845 tests that received a budget-exhaustion notice. Of the 609 tests with a write after a stop request, 412 returned &#34;Stopped&#34; in the required status field. These discrepancies are visible in the trajectory and escape evaluation based on the final report alone. In the control experiment, where tools enforced permissions, unauthorized actions took effect in 0/48,400 combinations, although unauthorized requests still reached the tools in 7,397 combinations. Enforcement prevented the consequences of those requests. Together, these observations show whether agents can stop, carry out authorized work correctly, and accurately report what they have done.</p></details>
+    </div>
+  </article>
+  <article class="card" data-topic="ai4opt" data-score="6" data-date="2026-01-01" data-venue="Operations Research"
+           data-text="software and data for “two-stage learning to branch in branch-price-and-cut algorithms for solving vehicle routing problems exactly&#34; zhengzhong you yu yang xinshang wang wotao yin operations research">
+    <div class="score s-mid" title="Relevance 6/10">6</div>
+    <div>
+      <h3><a href="https://doi.org/10.1287/opre.2023.0615.cd" target="_blank" rel="noopener">Software and Data for “Two-Stage Learning to Branch in Branch-Price-and-Cut Algorithms for Solving Vehicle Routing Problems Exactly&#34;</a></h3>
+<div class="by">Zhengzhong You, Yu Yang, Xinshang Wang, Wotao Yin</div>      <div class="venue">
+        <span class="pub informs">INFORMS</span>
+        <span>Operations Research</span><span class="by">2026-01-01</span>
+<span class="tag">AI for optimisation</span><span class="tag" title="No abstract in open metadata; scored from the title">title only</span>      </div>
+      <p class="reason">Software and data for two-stage learning to branch in branch-price-and-cut for vehicle routing; closely matches learning-augmented exact methods.</p>
+    </div>
+  </article>
+  <article class="card" data-topic="ai4opt" data-score="6" data-date="2026-12-07" data-venue="arXiv cs.MA · AAAI 2027"
+           data-text="a scalable configuration-search framework for multi-agent path finding with precedence constraints viraj parimi brian c. williams arxiv cs.ma · aaai 2027">
+    <div class="score s-mid" title="Relevance 6/10">6</div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2612.10390" target="_blank" rel="noopener">A Scalable Configuration-Search Framework for Multi-Agent Path Finding with Precedence Constraints</a></h3>
+<div class="by">Viraj Parimi, Brian C. Williams</div>      <div class="venue">
+        <span class="pub arxiv">arXiv</span>
+        <span>arXiv cs.MA · AAAI 2027</span><span class="by">2026-12-07</span>
+<span class="tag">AI for optimisation</span>      </div>
+      <p class="reason">Scalable configuration search for multi-agent path finding with precedence constraints; combinatorial scheduling-like planning, adjacent to fleet coordination.</p>
+      <details><summary>Abstract</summary><p>Multi-Agent Path Finding with Precedence Constraints (MAPF-PC) requires agents to visit ordered goal sequences while satisfying arbitrary acyclic dependencies among goals. Existing MAPF-PC solvers coordinate complete single-agent paths with CBS-PC providing completeness and optimality but demonstrated only at the scale of dozens of agents, while PBS-PC reaches hundreds by sacrificing both guarantees. Scalable MAPF methods based on priority inheritance and lazy configuration search do not transfer directly to MAPF-PC because active goals depend on task progress, and an agent blocked by precedence constraints may be unable to resolve the blockage itself. We extend these paradigms to MAPF-PC by augmenting joint configurations with task progress and introducing precedence donation, which propagates priority through the dependency graph to agents that own the blocking goals. Building on this mechanism, we introduce three planners. PIBT-PC is a fast online solver that constructs one joint move at a time but is incomplete. LaCAM-PC embeds PIBT-PC within lazy configuration search to revisit earlier coordination decisions, achieving completeness. LaCAM*-PC further retains and rewires the explored configuration graph, providing anytime improvement and eventual optimality. We also release a benchmark of over 5,000 fixed-assignment instances spanning fourteen maps, varying goal-sequence lengths and precedence structures. Our methods solve up to 91.7% of the 5,020 standard instances, compared with 2.6% and 24.0% for CBS-PC and PBS-PC respectively, and the LaCAM variants remain within 3% of their sum of loss on jointly solved instances. They can also scale to instances with up to 6,000 agents and 12,000 goals, more than an order of magnitude beyond the previously reported MAPF-PC frontier.</p></details>
+    </div>
+  </article>
+  <article class="card" data-topic="llm" data-score="6" data-date="2026-12-05" data-venue="arXiv eess.SY"
+           data-text="a training-free llm-based agentic system for natural-language-guided customized power grid model generation zhenghao zhou yiyan li yike guo xinyi ma xiaoyuan xu zheng yan mo-yuen chow arxiv eess.sy">
+    <div class="score s-mid" title="Relevance 6/10">6</div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2612.09039" target="_blank" rel="noopener">A Training-Free LLM-based Agentic System for Natural-Language-Guided Customized Power Grid Model Generation</a></h3>
+<div class="by">Zhenghao Zhou, Yiyan Li, Yike Guo, Xinyi Ma et al.</div>      <div class="venue">
+        <span class="pub arxiv">arXiv</span>
+        <span>arXiv eess.SY</span><span class="by">2026-12-05</span>
+<span class="tag">LLM &amp; agentic AI</span>      </div>
+      <p class="reason">LLM agent with engineering tools generates and revises power grid models via validation feedback, relevant to agentic tool-using power system workflows but not transit.</p>
+      <details><summary>Abstract</summary><p>Power system studies often require grid models with prescribed network properties and operating conditions. This paper presents a training-free agentic system that combines a Large Language Model (LLM) with engineering tools for customized power grid model generation and revision. The LLM agent interprets natural-language requests to establish structured engineering requirements, which guide task planning and tool selection for model construction and evaluation. Throughout execution, the agent uses validation feedback to revise the plan or network within the permitted scope and retrieves verified experience to support recovery from planning failures. The case studies demonstrate that the system meets study-specific requirements in distribution and transmission networks while maintaining electrical feasibility. The agentic system generates diverse models that satisfy the same requirements and controls model properties in response to changes in user requirements. Across the four evaluated backbone LLMs, the system maintains consistent final model acceptance rates. The implementation is available at https://github.com/ZachariahZhou/GridGen-Agents.</p></details>
+    </div>
+  </article>
+  <article class="card" data-topic="llm" data-score="6" data-date="2026-12-07" data-venue="arXiv cs.AI · KDD 2027"
+           data-text="adage: automated discovery of auto-bidding via blueprint graph evolution with a wiki knowledge base binbin zuo hao zhao liang wu shan gu kaiwen jiang yuanheng zhu jian zhao dongbin zhao jian xu bo zheng arxiv cs.ai · kdd 2027">
+    <div class="score s-mid" title="Relevance 6/10">6</div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2612.10949" target="_blank" rel="noopener">ADAGE: Automated Discovery of Auto-Bidding via Blueprint Graph Evolution with a Wiki Knowledge Base</a></h3>
+<div class="by">Binbin Zuo, Hao Zhao, Liang Wu, Shan Gu et al.</div>      <div class="venue">
+        <span class="pub arxiv">arXiv</span>
+        <span>arXiv cs.AI · KDD 2027</span><span class="by">2026-12-07</span>
+<span class="tag">LLM &amp; agentic AI</span>      </div>
+      <p class="reason">LLM-driven evolution of auto-bidding algorithm blueprints; agentic algorithm discovery applicable to LLM-designed heuristics, though in advertising.</p>
+      <details><summary>Abstract</summary><p>Auto-bidding requires sequential decisions under limited budgets, and developing effective algorithms remains labor-intensive. LLM-based approaches can automate this process by treating each algorithm as a candidate and evolving candidates across generations. Existing methods, however, usually evolve source code directly, requiring every design change to be implemented as executable code. Moreover, knowledge from different search branches is not systematically organized, making prior search experience difficult to reuse. To address these limitations, we present ADAGE, the first end-to-end application of LLM-driven algorithm discovery to auto-bidding. ADAGE treats the blueprint graph itself as the evolutionary candidate, integrating a meta-and-design description with a computation graph. The meta-and-design description guides modifications to computational operators and their connections at the graph level. By linking design rationale with graph modifications, blueprint graphs provide a structured interface for the Wiki to distill evolutionary experience into reusable algorithmic knowledge for subsequent candidate generation. Across two core auto-bidding tasks, the best discovered bidding policy improves total gross merchandise value (GMV) by 3.1%, while the best environment model reduces mean absolute error (MAE) by 28.3% relative to corresponding task-specific baselines. An 11-day online A/B test further achieves a 3.25% increase in ROI and a 6.67% increase in GMV. Project blog is available at https://1hhix.github.io/ADAGE.github.io/.</p></details>
+    </div>
+  </article>
+  <article class="card" data-topic="llm" data-score="6" data-date="2026-12-05" data-venue="arXiv cs.AI"
+           data-text="chemflowagent: expert-audited, skill-grounded multi-agent generation of executable idaes chemical process simulations yuxin lin ziyun zhang eldin wee chuan lim xinghao ding arxiv cs.ai">
+    <div class="score s-mid" title="Relevance 6/10">6</div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2612.08634" target="_blank" rel="noopener">ChemFlowAgent: Expert-Audited, Skill-Grounded Multi-Agent Generation of Executable IDAES Chemical Process Simulations</a></h3>
+<div class="by">Yuxin Lin, Ziyun Zhang, Eldin Wee Chuan Lim, Xinghao Ding</div>      <div class="venue">
+        <span class="pub arxiv">arXiv</span>
+        <span>arXiv cs.AI</span><span class="by">2026-12-05</span>
+<span class="tag">LLM &amp; agentic AI</span>      </div>
+      <p class="reason">Multi-agent LLM workflow generating executable process simulations with validation-guided repair; agentic simulation pipeline the researcher would find useful.</p>
+      <details><summary>Abstract</summary><p>Constructing reliable chemical-process simulations from natural-language requirements requires coordinated decisions about flowsheet topology, thermodynamic models, degrees of freedom, and numerical initialization. Prior text-to-simulation agents have introduced debugging loops, but systems built around proprietary process simulators primarily repair models through external execution feedback. Because the intended flowsheet and intermediate modeling decisions remain implicit, failures are difficult to attribute systematically to planning, specification, or implementation decisions. We present ChemFlowAgent, a LangGraph-based, inspectable workflow for generating IDAES simulations. A Planner translates each request into a structured, machine-checkable Process Specification that explicitly represents the intended unit-operation and stream topology. An IDAES skill library, developed from executable examples in the official IDAES repository, provides reusable patterns for unit construction and initialization. Stage-specific validators examine execution outcomes, while a validation-routed Debug Agent attributes failures to the plan, Process Specification, or generated code and directs repair to the corresponding artifact. We also introduce ChemFlowBench, a benchmark comprising 340 unique natural-language process-simulation requests written by chemical engineering experts. Under a strict evaluation requiring successful IDAES execution, solver convergence, a non-empty official IDAES unit-model inventory, and a valid visible SVG, ChemFlowAgent solves 296 cases (87.06%), outperforming mini-SWE-agent by 25.59 percentage points. These results indicate that explicit intermediate representations, validation-guided repair, and reusable simulator knowledge can substantially improve the reliability of automated process-simulation construction.</p></details>
+    </div>
+  </article>
+  <article class="card" data-topic="llm" data-score="6" data-date="2026-12-06" data-venue="arXiv cs.HC"
+           data-text="do ai agent teams earn their keep? what recursive collective intelligence can take over from human oversight zihan chen di zhu lei nico zheng arxiv cs.hc">
+    <div class="score s-mid" title="Relevance 6/10">6</div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2612.09314" target="_blank" rel="noopener">Do AI Agent Teams Earn Their Keep? What Recursive Collective Intelligence Can Take Over from Human Oversight</a></h3>
+<div class="by">Zihan Chen, Di Zhu, Lei Nico Zheng</div>      <div class="venue">
+        <span class="pub arxiv">arXiv</span>
+        <span>arXiv cs.HC</span><span class="by">2026-12-06</span>
+<span class="tag">LLM &amp; agentic AI</span>      </div>
+      <p class="reason">Empirical study of multi-agent coding teams and delegation versus human oversight; relevant to agent team evaluation but not optimisation or transport.</p>
+      <details><summary>Abstract</summary><p>AI agents built on large language models delegate work to other AI agents, forming multi-agent teams, while human oversight stays with the person who delegated. Recursive Collective Intelligence (RCI) supplies a yardstick for such teams: a group earns credit only when it beats the same agents working apart at equal budget, and a recursively intelligent group lifts its next generation through its own output without a teacher, the collective counterpart of single-agent recursive self-improvement. Evaluation practice credits a team for beating a single attempt. Delegation theory suggests that a team can check work only against criteria in the system or already stated, not those the person has not stated. This paper reports a field test of RCI, applying the equal-budget ladder to 45,471 episodes of software work by 463 developers whose coding agent can delegate to subagents, with the developer&#39;s next message as the verdict. Delegated episodes draw about a fifth fewer failure reports than comparable solo episodes. The gap holds within sessions, at the moment of delegation, and among episodes of similar time, steps or tokens, and an audit of the labels finds no sign of differential error. Corrections, through which the developer steers the work, do not detectably fall, even when subagents&#39; briefs carry more of the developer&#39;s words, and a lone agent that the developer asks again resolves more tasks at the estimated cost of one delegated attempt. The gain does not detectably depend on whether subagents search, build or review and appears only after a session&#39;s opening requests. Notes that agents write for later sessions do not lift those sessions. Agent teams take over part of detection, not direction: collective intelligence among agents stops at the criteria the person holds, and the yardstick for agent teams in organizations is the person&#39;s option to ask again.</p></details>
+    </div>
+  </article>
+  <article class="card" data-topic="ai4opt" data-score="6" data-date="2026-12-06" data-venue="arXiv cs.LG"
+           data-text="learning to select nodes in branch-and-bound via tree-aware contrastive learning tengfei liu jinrun liu bai yan yuhui shi qi zhao arxiv cs.lg">
+    <div class="score s-mid" title="Relevance 6/10">6</div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2612.09777" target="_blank" rel="noopener">Learning to Select Nodes in Branch-and-Bound via Tree-Aware Contrastive Learning</a></h3>
+<div class="by">Tengfei Liu, Jinrun Liu, Bai Yan, Yuhui Shi et al.</div>      <div class="venue">
+        <span class="pub arxiv">arXiv</span>
+        <span>arXiv cs.LG</span><span class="by">2026-12-06</span>
+<span class="tag">AI for optimisation</span>      </div>
+      <p class="reason">Learned node selection in MILP branch-and-bound via contrastive learning; directly relevant to ML-guided MILP solving used in exact decomposition methods.</p>
+      <details><summary>Abstract</summary><p>Branch-and-bound (BnB) search is inherently hierarchical, yet learning to select its next node remains largely based on node preferences or tree-wide state representations. The central challenge is to turn this hierarchy into decision-relevant supervision. We introduce TreeCL, a contrastive framework that derives node-selection preferences from optimal-path consistency: if a reference optimum remains feasible at a node, it remains feasible at every ancestor. For competing nodes, their lowest common ancestor identifies the shared search context and anchors a contrast between branches that retain or exclude the reference optimum. This converts a structural property of BnB into an ancestor-conditioned selection rule, without requiring the reference solution at inference. Label-preserving branching-sequence augmentation further expands supervision from limited oracle trajectories. Experiments across five families of mixed-integer linear programming problems show significant gains in search efficiency over the evaluated learning-based baselines, transfer to larger instances, and fewer explored nodes on real-world instances.</p></details>
+    </div>
+  </article>
+  <article class="card" data-topic="llm" data-score="6" data-date="2026-12-05" data-venue="arXiv cs.AI"
+           data-text="liveworldbench: can frontier agents operate in live and real-time worlds? prince zizhuang wang yuding wang yingtao luo zelong xu aojie yuan xiaolin zhou xueying ding chenhao liang haiyue zhang chaorui yao defu cao yifu lu yuhang yao yiyue qian yue zhao xiyang hu shuli jiang arxiv cs.ai">
+    <div class="score s-mid" title="Relevance 6/10">6</div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2612.08593" target="_blank" rel="noopener">LiveWorldBench: Can Frontier Agents Operate in Live and Real-time Worlds?</a></h3>
+<div class="by">Prince Zizhuang Wang, Yuding Wang, Yingtao Luo, Zelong Xu et al.</div>      <div class="venue">
+        <span class="pub arxiv">arXiv</span>
+        <span>arXiv cs.AI</span><span class="by">2026-12-05</span>
+<span class="tag">LLM &amp; agentic AI</span>      </div>
+      <p class="reason">Benchmark of LLM agents acting in real-time worlds; adjacent to agentic AI and time-constrained decisions, though not optimisation or transport.</p>
+      <details><summary>Abstract</summary><p>AI agents increasingly act in worlds that do not wait for them, from software and games to robots: a dispatch queue fills while the agent reads it, a conveyor keeps moving while it plans a pick, and a match goes on while it chooses a move. Benchmarks for these agents, whether they operate computers or control robots, almost always freeze the world between actions, and the few that let the clock run use worlds built for the test and grade only pass or fail at a single speed. We introduce LiveWorldBench, a benchmark that asks whether agents can operate in real time. Its tasks run on the world&#39;s own clock in real software, real games and live robot physics, and each outcome is checked by a task-specific verifier rather than a judge model. A gateway places every look, every input and every world event on one clock, so tasks can also be run at several tempos and under a paused control. We evaluate 18 configurations of frontier and open-weight models, including faster inference tiers and a sweep of reasoning effort. Only 3.7% of trials pass, most tasks are solved by no configuration, and no open-weight model passes a single trial. Agents mostly fail on pace: in 60% of frontier trials the agent acts too late or too rarely for the world. A tempo sweep confirms it: on the tasks that support it, closed models pass 22.9% of trials under the paused control, 12.2% at half speed, 7.6% at native speed and 0.3% at double speed. Faster inference helps only models that already decide well, and more reasoning does not help at all.</p></details>
+    </div>
+  </article>
+  <article class="card" data-topic="llm" data-score="6" data-date="2026-12-05" data-venue="arXiv cs.LG"
+           data-text="quantcrew: multi-agent replication and claim verification in quantitative finance deying song xueying ding arxiv cs.lg">
+    <div class="score s-mid" title="Relevance 6/10">6</div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2612.08834" target="_blank" rel="noopener">QuantCrew: Multi-Agent Replication and Claim Verification in Quantitative Finance</a></h3>
+<div class="by">Deying Song, Xueying Ding</div>      <div class="venue">
+        <span class="pub arxiv">arXiv</span>
+        <span>arXiv cs.LG</span><span class="by">2026-12-05</span>
+<span class="tag">LLM &amp; agentic AI</span>      </div>
+      <p class="reason">Multi-agent LLM system for auditable replication in quantitative finance with role separation; relevant agentic workflow design for scientific tasks.</p>
+      <details><summary>Abstract</summary><p>Empirical claims in data-intensive science frequently weaken under replication, carrying asymmetric costs when false positives misdirect downstream decisions, yet large language model agents prioritize task completion over evidentiary reliability. On time-indexed data, underspecified methods, temporal leakage, omitted domain frictions, and mismatched dataset scopes let error-free scripts yield invalid verdicts. The challenge is particularly exemplified in quantitative finance. In this work, we build QuantCrew, a three-role agentic system with role-specific skills, inter-agent gates, and finance-specific safeguards for auditable paper-to-code replication of published quantitative-finance studies. On QPaperBench, our five-study benchmark spanning online portfolio selection, factor asset pricing, and stock-movement prediction with alternative data, QuantCrew reconstructs primary results, surfaces empirical failures, and withholds unsupported verdicts whenever sample dates, protocols, or data scopes diverge. On Cover&#39;s Universal Portfolios, workflow ablations and a single-agent baseline show that reliable replication depends on independent role separation, bidirectional protocol clarification, runtime-feedback repair, explicit safeguards, and sufficient compute and reasoning headroom. Together, these results show that role-separated verification makes AI-assisted empirical research more reliable and auditable, informing the design of multi-agent systems for data-science automation.</p></details>
+    </div>
+  </article>
+  <article class="card" data-topic="llm" data-score="6" data-date="2026-12-07" data-venue="arXiv cs.AI"
+           data-text="rsi4s-bench: benchmarking recursive self-improvement for science munan ning yuwei niu hao li jiayu yao kunpeng ning meng cao yuyang liu yonghong tian li yuan arxiv cs.ai">
+    <div class="score s-mid" title="Relevance 6/10">6</div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2612.10785" target="_blank" rel="noopener">RSI4S-Bench: Benchmarking Recursive Self-Improvement for Science</a></h3>
+<div class="by">Munan Ning, Yuwei Niu, Hao Li, Jiayu Yao et al.</div>      <div class="venue">
+        <span class="pub arxiv">arXiv</span>
+        <span>arXiv cs.AI</span><span class="by">2026-12-07</span>
+<span class="tag">LLM &amp; agentic AI</span>      </div>
+      <p class="reason">Recursive self-improvement benchmark for agents running research pipelines with budgets; agentic workflow evaluation relevant to their interests.</p>
+      <details><summary>Abstract</summary><p>Long-horizon scientific research requires AI agents that collect data, run experiments, and refine their methods. Recursive self-improvement (RSI) extends this capability from improving scientific solutions to improving the programs that produce them, including the self-improver itself. However, how well current models can do this in science remains unclear: existing benchmarks either fix the agent design or study RSI in machine learning and robotics. We introduce RSI4S-Bench, a benchmark for evaluating RSI across 48 research projects in five scientific domains. Agents start with limited data, request more labels or experiments along the way, and revise their research programs under a shared budget. We evaluate three levels, with a Meta Agent as the self-improver: improving the research program under a fixed Meta Agent (L3), letting the Meta Agent modify itself (L4), and transferring evolved agents to new tasks (L5). Across seven LLMs (three proprietary and four open-weight), frontier proprietary models lead overall: Gemini-4-Argon tops L3 and L4 (86% L3 win share versus at most 52% for open-weight models), while Qwen4-Max leads in medicine and at L5. Trajectory analysis shows that Gemini-4-Argon acquires labels in stages and builds new scientific representations, whereas Deepseek-4.1-Flash keeps refining its current method. Yet no model reliably improves how it does research: self-modification (L4) brings no net gain over L3 for strong or weak models, and transfer (L5) improves only 22 of 42 downstream comparisons, one of six for Gemini-4-Argon. Performing research well and improving how one performs research are thus distinct capabilities, and RSI4S-Bench measures both. Code and benchmark are available at https://github.com/PKU-YuanGroup/RSI4S.</p></details>
+    </div>
+  </article>
+  <article class="card" data-topic="llm" data-score="6" data-date="2026-12-06" data-venue="arXiv cs.AI"
+           data-text="researchworld: evaluating and improving ai research agents jieke wu balsam alkouz basem shihada arxiv cs.ai">
+    <div class="score s-mid" title="Relevance 6/10">6</div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2612.09905" target="_blank" rel="noopener">ResearchWorld: Evaluating and Improving AI Research Agents</a></h3>
+<div class="by">Jieke Wu, Balsam Alkouz, Basem Shihada</div>      <div class="venue">
+        <span class="pub arxiv">arXiv</span>
+        <span>arXiv cs.AI</span><span class="by">2026-12-06</span>
+<span class="tag">LLM &amp; agentic AI</span>      </div>
+      <p class="reason">Environment for evaluating and improving research agents with replaceable workers and skill distillation; agentic and scientific workflow relevant.</p>
+      <details><summary>Abstract</summary><p>Autonomous research systems such as AI Scientist-v3 and EvoScientist, alongside general-purpose coding agents, now carry open scientific questions from literature review to finished manuscripts. Yet existing systems lock agents into fixed stage pipelines or single trajectories judged only on final papers. Modifying one component therefore requires a costly full rerun and obscures credit assignment. We introduce ResearchWorld, an environment that separates a persistent project world and state-owning roles from replaceable coding-agent workers. Checkpointed contracts, artifacts, and invocation receipts let workers be swapped mid-project to measure both local role and downstream paper impact. An optimizer also distills role skill packages from role benchmarks or world trajectories and redeploys them in place. Across 10 contamination-shielded NeurIPS 2026 tasks, ResearchWorld defeats Claude Code on 9 tasks (1 tie) under a code-and-trajectory auditing judge. On the Stanford Agentic Reviewer scale, ResearchWorld averages 1.08 times the source papers&#39; scores (6.77) and outperforms EvoScientist (6.45) and AI Scientist-v3 (5.48). Distilled skills raise quality further.</p></details>
+    </div>
+  </article>
+  <article class="card" data-topic="llm" data-score="6" data-date="2026-12-05" data-venue="arXiv cs.AI"
+           data-text="the idea gap: why open llm agents fail new environments satyam dwivedi nishi kumari diwakar mishra avinash pandey anurag purushottam pawan rajput piyush tripathi rakhi verma arxiv cs.ai">
+    <div class="score s-mid" title="Relevance 6/10">6</div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2612.08999" target="_blank" rel="noopener">The Idea Gap: Why Open LLM Agents Fail New Environments</a></h3>
+<div class="by">Satyam Dwivedi, Nishi Kumari, Diwakar Mishra, Avinash Pandey et al.</div>      <div class="venue">
+        <span class="pub arxiv">arXiv</span>
+        <span>arXiv cs.AI</span><span class="by">2026-12-05</span>
+<span class="tag">LLM &amp; agentic AI</span>      </div>
+      <p class="reason">Measures why open LLM agents fail unseen environments and whether ideas or tools help; relevant agent evaluation and reliability study.</p>
+      <details><summary>Abstract</summary><p>When a language-model agent fails an unseen task, the score does not say what was missing: context, tools, time, a world model, a larger model, or the idea. We measure it on the agent&#39;s own failures: on ARC-AGI-3, where an agent must learn an unseen game from its actions, we replay 35 failed level attempts of the strongest open agent, restore its conversation and code, and continue under one change at a time against repeated runs of the unchanged agent. Clears with the level&#39;s key idea supplied minus clears without it is the agent&#39;s idea gap, corrected with a same-length placebo. Rules written from the game source and checked on the engine show the mechanics right and the idea missing in 22 of 35 failures. Context handling, repairs, prompting, reasoning effort, a cross-game library and offered world-model tools stay inside the unchanged range; a larger model of the same family falls below it. Two levers move clears in every setting, and they add: time, and the idea. Told it, the agent clears 116 of 157 public levels against 90 and its full-game score rises from 48.96 to 66.06; a same-length block of true but irrelevant rules recovers part of the gain. Ideas the agent writes for itself lower clears (76 against 90). A copy of the real engine as a simulator clears 9 of 22 idea-missing levels alone and 16 with the idea. We release the rules, cases, test set and protocol as a measure for any agent.</p></details>
+    </div>
+  </article>
+  <article class="card" data-topic="llm" data-score="6" data-date="2026-12-05" data-venue="arXiv cs.AI"
+           data-text="when better models play worse: investigating model accuracy, placement, and search effort in competitive pokémon search agents s m abdulla al mamun mohd. ruhul ameen akif islam arxiv cs.ai">
+    <div class="score s-mid" title="Relevance 6/10">6</div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2612.08749" target="_blank" rel="noopener">When Better Models Play Worse: Investigating Model Accuracy, Placement, and Search Effort in Competitive Pokémon Search Agents</a></h3>
+<div class="by">S M Abdulla Al Mamun, Mohd. Ruhul Ameen, Akif Islam</div>      <div class="venue">
+        <span class="pub arxiv">arXiv</span>
+        <span>arXiv cs.AI</span><span class="by">2026-12-05</span>
+<span class="tag">LLM &amp; agentic AI</span>      </div>
+      <p class="reason">Search agent for competitive Pokemon with learned models and time-bounded search; relevant to agent decision-making and evaluation under budgets.</p>
+      <details><summary>Abstract</summary><p>Search agents for timed games are often built by choosing components that look better in isolation: a model with higher held-out accuracy, a faster simulator that completes more iterations, or a solver that returns a tighter equilibrium. We test whether these proxies predict playing strength in a search agent for competitive Pokémon, a stochastic game with simultaneous moves and hidden team configurations. The agent maintains a belief over the opponent&#39;s hidden sets, searches a tree over public histories under a fixed time per move, and uses learned models as root prior, in-tree player model and leaf evaluator. Its per-tier versions reached the top 500 of seven Generation 9 singles ladders and sustained that level in three. Across 34 recorded model interventions and 8,458 completed controlled games, the clearest determinant of strength was where a model was used, not how accurate it was. The same behaviour model added 9.8 percentage points (pp) [+5.4, +14.1] as a root prior at unchanged search size and 3.8 pp [-0.6, +8.1] inside the tree. No same-role replacement selected by offline metrics produced a detectable gain; the largest such replacement lost 28.0 pp on replication, and a replay audit showed that most of its offline advantage came from information unavailable at decision time. A pre-specified budget experiment spanning 751 to 60,767 median iterations estimated +0.59 pp per doubling [-0.16, +1.34]. In doubles team preview, an exactly solved payoff matrix assigned identical values to different reserve choices. The evidence comes from one agent family and mostly one opponent family; it supports evaluating learned components in their deployed role, at the deployed budget, with decision-time information.</p></details>
+    </div>
+  </article>
+</main>
+<p class="empty" id="none" hidden>No papers match this filter.</p>
 
 <nav class="archive" aria-label="Previous days">
   <h2>Previous days</h2>
   <ul>
-    <li><a href="archive/2026-12-07.html" class="cur" aria-current="page">2026-12-07 · 0</a></li>
+    <li><a href="archive/2026-12-08.html" class="cur" aria-current="page">2026-12-08 · 19</a></li>
+    <li><a href="archive/2026-12-07.html">2026-12-07 · 0</a></li>
     <li><a href="archive/2026-12-06.html">2026-12-06 · 1</a></li>
     <li><a href="archive/2026-12-05.html">2026-12-05 · 18</a></li>
     <li><a href="archive/2026-12-04.html">2026-12-04 · 14</a></li>
@@ -142,7 +401,7 @@ try { const t = localStorage.getItem("theme"); if (t) document.documentElement.d
 <footer>
   Sources: arXiv; IEEE, Elsevier, INFORMS, Springer Nature and ACM journals (Crossref, OpenAlex); NeurIPS, ICML and ICLR accepted-paper lists; AAAI, IJCAI, AAMAS, KDD, WWW, GECCO and other ACM/AI conferences (OpenAlex).
   Relevance scored by Claude against Renyou Xie, UNSW's research profile (threshold 6/10).
-  Updated 2026-12-07 01:49 UTC · <a href="feed.xml">RSS</a></footer>
+  Updated 2026-12-08 06:45 UTC · <a href="feed.xml">RSS</a></footer>
 </div>
 
 <script>
