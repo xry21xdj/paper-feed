@@ -5,6 +5,22 @@
   <link>https://xry21xdj.github.io/paper-feed/</link>
   <description>Daily papers on electric-bus operations, traffic simulation, agentic AI, AI for optimisation and grid integration</description>
   <item>
+    <title>[9] Battery-health-aware integrated charging of modular autonomous electric vehicles for customized bus services</title>
+    <link>https://doi.org/10.1016/j.trc.2026.106214</link>
+    <guid isPermaLink="false">doi:10.1016/j.trc.2026.106214</guid>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+    <category>E-bus scheduling &amp; charging</category>
+    <description>Transportation Research Part C · Yike Li, Rongge Guo, Chunjiao Dong, Penghui Li et al. — Integrated charging of battery-health-aware modular autonomous electric vehicles for customised bus services directly addresses e-bus charging and battery ageing costs.</description>
+  </item>
+  <item>
+    <title>[7] Optimizing size and location of charging infrastructure for greener electric taxi fleets</title>
+    <link>https://doi.org/10.1016/j.trd.2026.105781</link>
+    <guid isPermaLink="false">doi:10.1016/j.trd.2026.105781</guid>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+    <category>E-bus scheduling &amp; charging</category>
+    <description>Transportation Research Part D · A.L.D. Loureiro, Beatriz Brito Oliveira, V.L. Miguéis, João Neves et al. — Bi-objective charger location and sizing for electric taxi fleets using real trajectories; closely related to electrified fleet charging infrastructure planning.</description>
+  </item>
+  <item>
     <title>[8] Carbon-Aware Load Shifting Across Multiple Buses: Increasing Accuracy and Impact through Validity-Constrained Shifting</title>
     <link>https://arxiv.org/abs/2612.15746</link>
     <guid isPermaLink="false">arxiv:2612.15746</guid>
@@ -603,150 +619,6 @@
     <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
     <category>Transport-grid integration</category>
     <description>IEEE Trans. Smart Grid · Kaizhe Zhang, Yinliang Xu, Wenchuan Wu, Hongbin Sun — Robust EV aggregation and DSO-EV coordination with V2G and battery degradation is adjacent to the researcher&#39;s grid-integration and charging flexibility interests, though not bus-specific.</description>
-  </item>
-  <item>
-    <title>[8] Mobility-Aware Dual-Time-Scale Coordination of EV Aggregators for Multi-Market Scheduling and Communication-Aware V2G Regulation</title>
-    <link>https://doi.org/10.1109/tte.2026.3760548</link>
-    <guid isPermaLink="false">doi:10.1109/tte.2026.3760548</guid>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-    <category>Transport-grid integration</category>
-    <description>IEEE Trans. Transportation Electrification · Lei Xu, Chunxia Dou, Dong Yue, Gerhard P. Hancke et al. — EV aggregator scheduling across multiple markets with V2G regulation directly matches transport-grid integration and electricity market interests, though no abstract is available.</description>
-  </item>
-  <item>
-    <title>[8] TSDO: A Two-stage Operation Approach for Electric Vehicle Charging Stations Under Demand Response Considerations</title>
-    <link>https://doi.org/10.1109/tte.2026.3760479</link>
-    <guid isPermaLink="false">doi:10.1109/tte.2026.3760479</guid>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-    <category>Transport-grid integration</category>
-    <description>IEEE Trans. Transportation Electrification · Jiapeng You, Ziqing Wei, Hongwei Jiang, Zhiyang Chen et al. — Two-stage operation of EV charging stations under demand response; directly tied to charging scheduling and grid-side electricity price flexibility, though title only.</description>
-  </item>
-  <item>
-    <title>[8] Learning a Unified Policy for Flexible Job-Shop Scheduling With Composable Timing Rules</title>
-    <link>https://arxiv.org/abs/2612.05285</link>
-    <guid isPermaLink="false">arxiv:2612.05285</guid>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-    <category>AI for optimisation</category>
-    <description>arXiv cs.AI · Ziheng Zhang, Wei Zhang, Xin Lou, Hao Zhang — Unified RL policy for flexible job-shop scheduling with composable timing constraints including setups and unavailability; close to scheduling-RL interests.</description>
-  </item>
-  <item>
-    <title>[7] Coordinated Operation of a Coupled Power-Transportation Network with Electric Vehicle Traveling and Charging Flexibility</title>
-    <link>https://doi.org/10.1109/tsg.2026.3759991</link>
-    <guid isPermaLink="false">doi:10.1109/tsg.2026.3759991</guid>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-    <category>Transport-grid integration</category>
-    <description>IEEE Trans. Smart Grid · Hongzhang Sheng, Zhao Shi, Yan Xu, Zhao Yang Dong — Coordinated power-transportation network with EV travel and charging flexibility; directly tied to the researcher&#39;s transport-grid integration interests, though no abstract is available.</description>
-  </item>
-  <item>
-    <title>[7] A Two-Stage LLM-Driven Generalized Framework for Joint Order-Rack Optimization in RMFS</title>
-    <link>https://arxiv.org/abs/2612.06025</link>
-    <guid isPermaLink="false">arxiv:2612.06025</guid>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-    <category>AI for optimisation</category>
-    <description>arXiv cs.AI · Hao Chen, Jiayuan Li, Jiyu Yao, Xiang Shi et al. — LLM-driven agentic framework for order assignment and rack selection in robotic warehouses is a clear LLM-plus-optimisation method for dispatching-type problems.</description>
-  </item>
-  <item>
-    <title>[7] ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors</title>
-    <link>https://arxiv.org/abs/2612.05833</link>
-    <guid isPermaLink="false">arxiv:2612.05833</guid>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-    <category>LLM &amp; agentic AI</category>
-    <description>arXiv cs.RO · Wontaek Kim, Daesol Cho, Jeongeun Park, Minjung Kim et al. — A language agent chooses motions and a fast model edits them on demand, an agentic decision-making design relevant to operational LLM agents.</description>
-  </item>
-  <item>
-    <title>[7] Deeper in the Tropics: Transferable Neural Scheduling on Switched Max-Plus Models</title>
-    <link>https://arxiv.org/abs/2612.04583</link>
-    <guid isPermaLink="false">arxiv:2612.04583</guid>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-    <category>AI for optimisation</category>
-    <description>arXiv cs.AI · Boussad Addad — Neural RL scheduling policy on max-plus models that beats MPC without search and transfers to larger shops; strong learned dispatching relevance.</description>
-  </item>
-  <item>
-    <title>[7] ExAb-OPT: Reducing Exact-Payload Exposure in LLM-Based Optimization through Executable Abstraction</title>
-    <link>https://arxiv.org/abs/2612.05290</link>
-    <guid isPermaLink="false">arxiv:2612.05290</guid>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-    <category>AI for optimisation</category>
-    <description>arXiv cs.AI · Zezhen Ding, Tianlong Chen, Jiheng Zhang — LLMs writing solver code for OR optimisation problems over abstracted parameters is a clear LLM-formulates-optimisation method the researcher would read.</description>
-  </item>
-  <item>
-    <title>[7] Service Commitments in Dial-a-Ride Problems with Stochastic Demand</title>
-    <link>https://arxiv.org/abs/2612.05624</link>
-    <guid isPermaLink="false">arxiv:2612.05624</guid>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-    <category>AI for optimisation</category>
-    <description>arXiv math.OC · Julian Golak, Arne Schulz — Dial-a-ride with stochastic demand and service commitments, solved by MILP and sample average approximation; close to stochastic routing optimisation.</description>
-  </item>
-  <item>
-    <title>[6] Carbon and cost comparison of battery swapping and charging for electric vehicles</title>
-    <link>https://doi.org/10.1016/j.trd.2026.105776</link>
-    <guid isPermaLink="false">doi:10.1016/j.trd.2026.105776</guid>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-    <category>E-bus scheduling &amp; charging</category>
-    <description>Transportation Research Part D · Zhenyu Ye, Chenlei Liao, Canbo Mu, Quan Yuan et al. — Compares battery swapping and charging for EVs on carbon and cost; relevant to charging strategy economics, though not bus-specific.</description>
-  </item>
-  <item>
-    <title>[6] Leveraging Location-Unconstrained Vehicle to Grid to Reduce Energy Community Costs</title>
-    <link>https://doi.org/10.1109/tte.2026.3760334</link>
-    <guid isPermaLink="false">doi:10.1109/tte.2026.3760334</guid>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-    <category>Transport-grid integration</category>
-    <description>IEEE Trans. Transportation Electrification · Alvaro Menendez Agudin, Nikolaos Damianakis, Gautham Ram Chandra Mouli, Pavol Bauer — Uses EVs as mobile V2G storage with MILP charging optimisation and battery ageing, adjacent to the user&#39;s grid integration and charging scheduling interests.</description>
-  </item>
-  <item>
-    <title>[6] Mapping and profiling road-level energy-consumption heterogeneity using large-scale real-world BEV data</title>
-    <link>https://doi.org/10.1016/j.etran.2026.100665</link>
-    <guid isPermaLink="false">doi:10.1016/j.etran.2026.100665</guid>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-    <category>E-bus scheduling &amp; charging</category>
-    <description>eTransportation · Wenpeng Fang, Zhaosheng Zhang, Ruiyang Wang, Haixu Yang et al. — Road-level energy consumption heterogeneity from real BEV data; useful for energy modelling of electric vehicles, including buses.</description>
-  </item>
-  <item>
-    <title>[6] Agentic Geometric Perception</title>
-    <link>https://arxiv.org/abs/2612.06322</link>
-    <guid isPermaLink="false">arxiv:2612.06322</guid>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-    <category>LLM &amp; agentic AI</category>
-    <description>arXiv cs.CV · Seokju Cho, Chan Hee Song, Abhishek Badki, Hang Su et al. — Coding agent that composes tools and writes programs per sample is agentic, but applied to 3D geometric perception rather than planning or optimisation.</description>
-  </item>
-  <item>
-    <title>[6] PandaProbe: Agents That Learn from Mistakes by Revising Their Own Rules</title>
-    <link>https://arxiv.org/abs/2612.05227</link>
-    <guid isPermaLink="false">arxiv:2612.05227</guid>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-    <category>LLM &amp; agentic AI</category>
-    <description>arXiv cs.AI · Sina Tayebati — Agents revising their own operating rules from evaluation feedback is a relevant agentic learning approach, though not tied to optimisation or transport.</description>
-  </item>
-  <item>
-    <title>[6] Predict the Product, Not the Observation: Product-Level World Models for Coding Agents</title>
-    <link>https://arxiv.org/abs/2612.04946</link>
-    <guid isPermaLink="false">arxiv:2612.04946</guid>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-    <category>LLM &amp; agentic AI</category>
-    <description>arXiv cs.AI · Qingyao Li, Xinyi Dai, Di Yin, Xing Sun et al. — Product-level world models for coding agents that forecast outcomes to guide action selection; agentic and relevant to planning, though not transport-specific.</description>
-  </item>
-  <item>
-    <title>[6] RLVR Makes Agents Win More, but Not Necessarily Reason More Reliably</title>
-    <link>https://arxiv.org/abs/2612.06002</link>
-    <guid isPermaLink="false">arxiv:2612.06002</guid>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-    <category>LLM &amp; agentic AI</category>
-    <description>arXiv cs.AI · Wenhao Lu, Josua Spisak, Jae Hee Lee, Stefan Wermter — Analyses reasoning-trace reliability of RLVR-trained interactive agents across turns; relevant to agent reliability evaluation.</description>
-  </item>
-  <item>
-    <title>[6] Rare Chance-Constrained Freeway Traffic Control via Large Deviation Approximations</title>
-    <link>https://arxiv.org/abs/2612.05969</link>
-    <guid isPermaLink="false">arxiv:2612.05969</guid>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-    <category>Transport-grid integration</category>
-    <description>arXiv math.OC · Rui Xu, Shanyin Tong, Xuan Di — Chance-constrained optimal control of freeway traffic with ramp metering; a relevant robust optimisation method, though applied to traffic flow rather than buses.</description>
-  </item>
-  <item>
-    <title>[6] Variable Platooning for Modular Autonomous Vehicles in Last-Mile Logistics</title>
-    <link>https://arxiv.org/abs/2612.05018</link>
-    <guid isPermaLink="false">arxiv:2612.05018</guid>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-    <category>E-bus scheduling &amp; charging</category>
-    <description>arXiv physics.soc-ph · Rongchao Yang, Peng Sun, W. Y. Szeto, Junfang Tian et al. — MILP with enhanced Benders and ALNS for modular autonomous vehicle platooning energy cost; a useful adjacent optimisation method for fleet routing.</description>
   </item>
 </channel>
 </rss>
