@@ -612,13 +612,5 @@
     <category>LLM &amp; agentic AI</category>
     <description>arXiv cs.AI · S M Abdulla Al Mamun, Mohd. Ruhul Ameen, Akif Islam — Search agent for competitive Pokemon with learned models and time-bounded search; relevant to agent decision-making and evaluation under budgets.</description>
   </item>
-  <item>
-    <title>[6] Statistically Feasible Robust Aggregation and Equitable Scheduling of Electric Vehicles with Optimal Uncertainty Set Learning</title>
-    <link>https://doi.org/10.1109/tsg.2026.3760101</link>
-    <guid isPermaLink="false">doi:10.1109/tsg.2026.3760101</guid>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-    <category>Transport-grid integration</category>
-    <description>IEEE Trans. Smart Grid · Kaizhe Zhang, Yinliang Xu, Wenchuan Wu, Hongbin Sun — Robust EV aggregation and DSO-EV coordination with V2G and battery degradation is adjacent to the researcher&#39;s grid-integration and charging flexibility interests, though not bus-specific.</description>
-  </item>
 </channel>
 </rss>
