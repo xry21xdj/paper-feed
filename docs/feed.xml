@@ -5,6 +5,70 @@
   <link>https://xry21xdj.github.io/paper-feed/</link>
   <description>Daily papers on electric-bus operations, traffic simulation, agentic AI, AI for optimisation and grid integration</description>
   <item>
+    <title>[8] Event-Driven Operation Optimization of Off-Grid Hydrogen-Enabled Building Energy Systems from Natural-Language Announcements: An Agentic AI Framework</title>
+    <link>https://arxiv.org/abs/2612.18108</link>
+    <guid isPermaLink="false">arxiv:2612.18108</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    <category>LLM &amp; agentic AI</category>
+    <description>arXiv eess.SY · Hongwei Hu, Liang Yu, Dong Yue — Multi-agent LLM framework coordinating event-driven MPC dispatch of an off-grid hydrogen building energy system, close to agentic operational decisions and energy scheduling.</description>
+  </item>
+  <item>
+    <title>[7] Management-Driven AI Agent Teams for Accelerating Computational Engineering Research</title>
+    <link>https://arxiv.org/abs/2612.18238</link>
+    <guid isPermaLink="false">arxiv:2612.18238</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    <category>LLM &amp; agentic AI</category>
+    <description>arXiv cs.AI · Zehao Ye, Xinghui Tao, Maziyar Bahri, Huamei Zhu et al. — Multi-agent LLM teams with a manager making research decisions and allocating computation, a clearly relevant agentic workflow for engineering method development.</description>
+  </item>
+  <item>
+    <title>[6] Development of dynamic scheduling algorithm for dual crane system based on deep reinforcement learning with graph representation</title>
+    <link>https://doi.org/10.1016/j.cor.2026.107771</link>
+    <guid isPermaLink="false">doi:10.1016/j.cor.2026.107771</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    <category>AI for optimisation</category>
+    <description>Computers &amp; Operations Research · Youngin Cho, Hee-chang Yoon, Sae-nal Sung, Jong Hun Woo — Deep RL with graph neural networks for dynamic crane scheduling minimizing makespan; a scheduling-as-MDP method close to the researcher&#39;s RL-for-scheduling interests, though in a different domain.</description>
+  </item>
+  <item>
+    <title>[6] Computing the Metric Dimension of a Graph by Sparse ILP Formulation</title>
+    <link>https://arxiv.org/abs/2612.18294</link>
+    <guid isPermaLink="false">arxiv:2612.18294</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    <category>AI for optimisation</category>
+    <description>arXiv math.OC · Andrea D&#39;Ascenzo — Sparse ILP formulation with sparsification for exact metric-dimension computation; relevant to MILP formulation techniques the researcher uses, though not transport.</description>
+  </item>
+  <item>
+    <title>[6] Coordinating RL Agents through Scalable Inference-Time Search</title>
+    <link>https://arxiv.org/abs/2612.18577</link>
+    <guid isPermaLink="false">arxiv:2612.18577</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    <category>AI for optimisation</category>
+    <description>arXiv cs.LG · NeurIPS 2026 · Daniel Rajaonarivonivelomanantsoa, Oussama Hidaoui, Refiloe Shabe, Noah De Nicola et al. — Multi-agent RL coordination for large-scale power grid and traffic control via inference-time search; adjacent to grid and transport control problems.</description>
+  </item>
+  <item>
+    <title>[6] DROVER: Diffusion-Based Routing with Verbal Preferences</title>
+    <link>https://arxiv.org/abs/2612.18348</link>
+    <guid isPermaLink="false">arxiv:2612.18348</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    <category>AI for optimisation</category>
+    <description>arXiv cs.LG · AAAI 2027 · Jesse van Remmerden, Yaoxin Wu, Yingqian Zhang, Zaharah Bukhsh — Diffusion solver for vehicle routing with verbal preferences, a learning-to-optimise method adjacent to routing and scheduling, though not electrified or agentic.</description>
+  </item>
+  <item>
+    <title>[6] ReCaP: Resumable Code as Policy with On-Demand LLM Recovery</title>
+    <link>https://arxiv.org/abs/2612.17848</link>
+    <guid isPermaLink="false">arxiv:2612.17848</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    <category>LLM &amp; agentic AI</category>
+    <description>arXiv cs.RO · Sreevatsank Kadaveru, Ushasi Ghosh, Dinesh Bharadia — Hybrid LLM recovery agent for robot code-as-policy execution with on-demand inference; agentic control with fault recovery, moderately relevant.</description>
+  </item>
+  <item>
+    <title>[6] To Schedule or Not to Schedule: A Simple Learning-Augmented Algorithm for Online Scheduling with Rejections</title>
+    <link>https://arxiv.org/abs/2612.18804</link>
+    <guid isPermaLink="false">arxiv:2612.18804</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    <category>AI for optimisation</category>
+    <description>arXiv cs.DS · Kaito Baba, Evripidis Bampis, Giorgos Mitropoulos, Aris Pagourtzis — Learning-augmented online scheduling with rejections on parallel machines; scheduling theory with predictions, adjacent to the researcher&#39;s learning-augmented exact methods.</description>
+  </item>
+  <item>
     <title>[9] Battery-health-aware integrated charging of modular autonomous electric vehicles for customized bus services</title>
     <link>https://doi.org/10.1016/j.trc.2026.106214</link>
     <guid isPermaLink="false">doi:10.1016/j.trc.2026.106214</guid>

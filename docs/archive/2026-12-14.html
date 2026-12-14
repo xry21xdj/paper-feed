@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E-Bus &amp; Transport Research Feed</title>
+<meta name="description" content="Daily papers on electric-bus operations, traffic simulation, agentic AI, AI for optimisation and grid integration">
+<link rel="alternate" type="application/rss+xml" title="E-Bus &amp; Transport Research Feed" href="../feed.xml">
+<style>
+:root {
+  --bg: #f7f7f5; --surface: #ffffff; --ink: #1d1f23; --muted: #62666d; --line: #e3e3df;
+  --accent: #2f5bd3; --chip: #eef1f8;
+  --hi: #1f7a4d; --hi-bg: #e3f3ea; --mid: #8a6a12; --mid-bg: #faf1d7; --lo: #62666d; --lo-bg: #ececea;
+  --arxiv: #b31b1b; --elsevier: #e9711c; --ieee: #00629b; --informs: #6a3d9a; --springer: #0f7f74; --acm: #1f5fbf; --conf: #3d6b1f; --other: #62666d;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #15171a; --surface: #1d2024; --ink: #e8e8e6; --muted: #9a9ea6; --line: #2e3238;
+    --accent: #8ea8ff; --chip: #262b35;
+    --hi: #7fd6a6; --hi-bg: #1d3328; --mid: #e6c66b; --mid-bg: #3a3220; --lo: #9a9ea6; --lo-bg: #2a2d31;
+    --arxiv: #ff7a7a; --elsevier: #ffa463; --ieee: #5cb8ec; --informs: #b99ae0; --springer: #5fd0c4; --acm: #8fb4ff; --conf: #a6d97a; --other: #9a9ea6;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #15171a; --surface: #1d2024; --ink: #e8e8e6; --muted: #9a9ea6; --line: #2e3238;
+  --accent: #8ea8ff; --chip: #262b35;
+  --hi: #7fd6a6; --hi-bg: #1d3328; --mid: #e6c66b; --mid-bg: #3a3220; --lo: #9a9ea6; --lo-bg: #2a2d31;
+  --arxiv: #ff7a7a; --elsevier: #ffa463; --ieee: #5cb8ec; --informs: #b99ae0; --springer: #5fd0c4; --acm: #8fb4ff; --conf: #a6d97a; --other: #9a9ea6;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--bg); color: var(--ink);
+  font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+a { color: var(--accent); }
+.wrap { max-width: 880px; margin: 0 auto; padding: 28px 16px 64px; }
+header h1 { font-size: 1.55rem; margin: 0 0 4px; letter-spacing: -0.01em; }
+header p { margin: 0; color: var(--muted); }
+.daybar { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; margin: 22px 0 14px; }
+.daybar h2 { margin: 0; font-size: 1.15rem; }
+.daybar .meta { color: var(--muted); font-size: 0.88rem; }
+.controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 18px; }
+.chip { border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px;
+  padding: 5px 12px; font: inherit; font-size: 0.85rem; cursor: pointer; }
+.chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--bg); }
+.chip .n { opacity: 0.7; margin-left: 4px; }
+.controls input, .controls select { font: inherit; font-size: 0.88rem; padding: 6px 10px; border-radius: 8px;
+  border: 1px solid var(--line); background: var(--surface); color: var(--ink); }
+.controls input { flex: 1 1 180px; min-width: 0; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px;
+  margin-bottom: 10px; display: grid; grid-template-columns: 44px 1fr; gap: 0 14px; }
+.score { width: 44px; height: 44px; border-radius: 10px; display: grid; place-items: center;
+  font-weight: 700; font-size: 1.1rem; font-variant-numeric: tabular-nums; }
+.s-hi { color: var(--hi); background: var(--hi-bg); }
+.s-mid { color: var(--mid); background: var(--mid-bg); }
+.s-lo { color: var(--lo); background: var(--lo-bg); }
+.card h3 { margin: 0 0 3px; font-size: 1.02rem; line-height: 1.35; }
+.card h3 a { color: var(--ink); text-decoration: none; }
+.card h3 a:hover { color: var(--accent); text-decoration: underline; }
+.by { color: var(--muted); font-size: 0.85rem; }
+.venue { font-size: 0.83rem; margin-top: 2px; display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: center; }
+.pub { font-weight: 600; }
+.pub.arxiv { color: var(--arxiv); } .pub.elsevier { color: var(--elsevier); } .pub.ieee { color: var(--ieee); }
+.pub.informs { color: var(--informs); } .pub.springer { color: var(--springer); } .pub.acm { color: var(--acm); } .pub.conf { color: var(--conf); } .pub.other { color: var(--other); }
+.tag { font-size: 0.75rem; background: var(--chip); border-radius: 6px; padding: 1px 7px; color: var(--muted); }
+.reason { margin: 8px 0 0; }
+details { margin-top: 6px; font-size: 0.88rem; color: var(--muted); }
+details summary { cursor: pointer; }
+.empty { color: var(--muted); padding: 28px 0; text-align: center; }
+.archive { margin-top: 40px; border-top: 1px solid var(--line); padding-top: 16px; }
+.archive h2 { font-size: 1rem; margin: 0 0 10px; }
+.archive ul { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.archive a { display: inline-block; padding: 4px 10px; border-radius: 8px; background: var(--surface);
+  border: 1px solid var(--line); font-size: 0.85rem; text-decoration: none; color: var(--ink); }
+.archive a.cur { border-color: var(--accent); color: var(--accent); }
+footer { margin-top: 28px; color: var(--muted); font-size: 0.8rem; }
+.theme { float: right; }
+@media (max-width: 520px) {
+  .card { grid-template-columns: 1fr; }
+  .score { width: auto; height: auto; justify-self: start; padding: 2px 10px; margin-bottom: 6px; font-size: 0.95rem; }
+}
+</style>
+<script>
+try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <button class="chip theme" id="theme" type="button" aria-label="Toggle colour theme">◐</button>
+  <h1>E-Bus &amp; Transport Research Feed</h1>
+  <p>Daily papers on electric-bus operations, traffic simulation, agentic AI, AI for optimisation and grid integration</p>
+</header>
+
+<div class="daybar">
+  <h2>Today · 2026-12-14</h2>
+  <span class="meta">8 relevant of 73 screened · 25150 new papers fetched</span>
+</div>
+
+<div class="controls" role="group" aria-label="Filters">
+  <button class="chip" type="button" data-topic="" aria-pressed="true">All<span class="n">8</span></button>
+<button class="chip" type="button" data-topic="llm" aria-pressed="false">LLM &amp; agentic AI<span class="n">3</span></button><button class="chip" type="button" data-topic="ai4opt" aria-pressed="false">AI for optimisation<span class="n">5</span></button>  <input id="q" type="search" placeholder="Search title, author, venue…" aria-label="Search">
+  <select id="sort" aria-label="Sort">
+    <option value="score">By relevance</option>
+    <option value="date">By date</option>
+    <option value="venue">By venue</option>
+  </select>
+</div>
+
+<main id="list">
+  <article class="card" data-topic="llm" data-score="8" data-date="2026-12-11" data-venue="arXiv eess.SY"
+           data-text="event-driven operation optimization of off-grid hydrogen-enabled building energy systems from natural-language announcements: an agentic ai framework hongwei hu liang yu dong yue arxiv eess.sy">
+    <div class="score s-hi" title="Relevance 8/10">8</div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2612.18108" target="_blank" rel="noopener">Event-Driven Operation Optimization of Off-Grid Hydrogen-Enabled Building Energy Systems from Natural-Language Announcements: An Agentic AI Framework</a></h3>
+<div class="by">Hongwei Hu, Liang Yu, Dong Yue</div>      <div class="venue">
+        <span class="pub arxiv">arXiv</span>
+        <span>arXiv eess.SY</span><span class="by">2026-12-11</span>
+<span class="tag">LLM &amp; agentic AI</span>      </div>
+      <p class="reason">Multi-agent LLM framework coordinating event-driven MPC dispatch of an off-grid hydrogen building energy system, close to agentic operational decisions and energy scheduling.</p>
+      <details><summary>Abstract</summary><p>Hydrogen-enabled building energy systems (HBESs) offer a pathway to zero-carbon building operation. However, when operators announce events in unstructured natural language, their effects on energy demand and operating limits are difficult to quantify for off-grid HBES dispatch. To address this challenge, we formulate the event-driven operation optimization of an off-grid HBES system as a stochastic multi-energy scheduling problem that incorporates event-specific load adjustments and operating limits. Then, we propose a method for solving this problem based on multiple artificial intelligence agent coordination framework. Specifically, the orchestrator in the framework retrieves parameters for similar events from a case-based memory module. For new events, it invokes three domain-specific agents based on large language models to infer the parameters. After verifying that these parameters satisfy physical limits, the orchestrator combines them with baseline forecasts from a prediction agent. Using these inputs, the dispatch agent applies event-adaptive model predictive control, extending the prediction horizon as needed to anticipate scheduled events and updating dispatch decisions based on measured system states. Simulation results under two events (i.e., an evening gathering and a compound disruption involving heat pump maintenance and a hydrogen price increase) show the effectiveness of the proposed method.</p></details>
+    </div>
+  </article>
+  <article class="card" data-topic="llm" data-score="7" data-date="2026-12-11" data-venue="arXiv cs.AI"
+           data-text="management-driven ai agent teams for accelerating computational engineering research zehao ye xinghui tao maziyar bahri huamei zhu qian zhang brian sheil jelena ninic arxiv cs.ai">
+    <div class="score s-mid" title="Relevance 7/10">7</div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2612.18238" target="_blank" rel="noopener">Management-Driven AI Agent Teams for Accelerating Computational Engineering Research</a></h3>
+<div class="by">Zehao Ye, Xinghui Tao, Maziyar Bahri, Huamei Zhu et al.</div>      <div class="venue">
+        <span class="pub arxiv">arXiv</span>
+        <span>arXiv cs.AI</span><span class="by">2026-12-11</span>
+<span class="tag">LLM &amp; agentic AI</span>      </div>
+      <p class="reason">Multi-agent LLM teams with a manager making research decisions and allocating computation, a clearly relevant agentic workflow for engineering method development.</p>
+      <details><summary>Abstract</summary><p>Computational engineering problems are often multi-physics and described by data from several sensing and interpretation methods. Finding a method for such a problem is an optimisation over a large space of methods and still relies on expert judgement and manual experimentation. This exploratory study investigates how teams of large language model (LLM) agents can be organised and managed to accelerate method development. The proposed framework has three nested loops for hyper-parameter tuning, method development and research management. Specialised agents propose, implement and review candidate methods, and a manager turns research-management models into decision rules for choosing research directions, allocating computation and stopping. Given only a task package that defines the problem, metric, data and constraints, one frozen framework outperformed recent expert methods on three problem types without human intervention, at an average LLM cost of US$57 per run. Validation mean intersection over union on one-shot seepage segmentation rose from 84.67% to 88.5--90.4%, the test structural similarity of an image-to-image surrogate for ground-penetrating radar forward modelling from 0.906 to 0.950, and the median errors of a physics-informed neural network for tunnel linings fell by factors of 20-42 on finite-element cases. Against a plain LLM manager sharing its agents, the structured manager beat the expert pipeline in every run with 23% fewer tokens and fewer candidates at plateaus. This suggests that once a problem is stated as a task package, an agent team can take over much of method development, letting engineers concentrate on the problem itself. Code is available at https://github.com/zxy239/AgentTeams4Eng.</p></details>
+    </div>
+  </article>
+  <article class="card" data-topic="ai4opt" data-score="6" data-date="2026-12-11" data-venue="Computers &amp; Operations Research"
+           data-text="development of dynamic scheduling algorithm for dual crane system based on deep reinforcement learning with graph representation youngin cho hee-chang yoon sae-nal sung jong hun woo computers &amp; operations research">
+    <div class="score s-mid" title="Relevance 6/10">6</div>
+    <div>
+      <h3><a href="https://doi.org/10.1016/j.cor.2026.107771" target="_blank" rel="noopener">Development of dynamic scheduling algorithm for dual crane system based on deep reinforcement learning with graph representation</a></h3>
+<div class="by">Youngin Cho, Hee-chang Yoon, Sae-nal Sung, Jong Hun Woo</div>      <div class="venue">
+        <span class="pub elsevier">Elsevier</span>
+        <span>Computers &amp; Operations Research</span><span class="by">2026-12-11</span>
+<span class="tag">AI for optimisation</span>      </div>
+      <p class="reason">Deep RL with graph neural networks for dynamic crane scheduling minimizing makespan; a scheduling-as-MDP method close to the researcher&#39;s RL-for-scheduling interests, though in a different domain.</p>
+    </div>
+  </article>
+  <article class="card" data-topic="ai4opt" data-score="6" data-date="2026-12-11" data-venue="arXiv math.OC"
+           data-text="computing the metric dimension of a graph by sparse ilp formulation andrea d&#39;ascenzo arxiv math.oc">
+    <div class="score s-mid" title="Relevance 6/10">6</div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2612.18294" target="_blank" rel="noopener">Computing the Metric Dimension of a Graph by Sparse ILP Formulation</a></h3>
+<div class="by">Andrea D&#39;Ascenzo</div>      <div class="venue">
+        <span class="pub arxiv">arXiv</span>
+        <span>arXiv math.OC</span><span class="by">2026-12-11</span>
+<span class="tag">AI for optimisation</span>      </div>
+      <p class="reason">Sparse ILP formulation with sparsification for exact metric-dimension computation; relevant to MILP formulation techniques the researcher uses, though not transport.</p>
+      <details><summary>Abstract</summary><p>The metric dimension of a graph is the minimum cardinality of a set of vertices whose distance vectors uniquely identify every vertex of the graph. It has applications in locating the source of a network spread, graph identification, machine-learning tasks such as graph representation learning, genomic classification, anomaly detection, and in general to those applications that rely on graph embeddings. The problem is NP-hard, and the best known general approximation guarantee is logarithmic in the number of vertices. Although the problem admits a natural integer linear programming (ILP) formulation, exact optimization is challenging because the formulation contains one constraint for every pair of vertices and can become dense even on small graphs. This paper investigates complementary formulation and sparsification techniques for exact metric-dimension computation. We exploit a complement-based representation of pairwise constraints to obtain a hybrid strategy that selects between direct and complement rows according to their sparsity. For bipartite graphs, we use parity to eliminate constraints for vertex pairs in opposite partitions, further reducing the formulation size. Computational experiments compare the proposed formulation with the standard one and with GNN-based methods, and demonstrate that the former can solve instances that were previously computationally intractable faster and to proven optimality than compared methods.</p></details>
+    </div>
+  </article>
+  <article class="card" data-topic="ai4opt" data-score="6" data-date="2026-12-11" data-venue="arXiv cs.LG · NeurIPS 2026"
+           data-text="coordinating rl agents through scalable inference-time search daniel rajaonarivonivelomanantsoa oussama hidaoui refiloe shabe noah de nicola claude formanek ruan de kock sasha abramowitz omayma mahjoub arnol fokam simon du toit asim osman siddarth singh ulrich mbou sob willie brink arnu pretorius felix chalumeau arxiv cs.lg · neurips 2026">
+    <div class="score s-mid" title="Relevance 6/10">6</div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2612.18577" target="_blank" rel="noopener">Coordinating RL Agents through Scalable Inference-Time Search</a></h3>
+<div class="by">Daniel Rajaonarivonivelomanantsoa, Oussama Hidaoui, Refiloe Shabe, Noah De Nicola et al.</div>      <div class="venue">
+        <span class="pub arxiv">arXiv</span>
+        <span>arXiv cs.LG · NeurIPS 2026</span><span class="by">2026-12-11</span>
+<span class="tag">AI for optimisation</span>      </div>
+      <p class="reason">Multi-agent RL coordination for large-scale power grid and traffic control via inference-time search; adjacent to grid and transport control problems.</p>
+      <details><summary>Abstract</summary><p>Multi-Agent Reinforcement Learning (MARL) is a powerful approach to large-scale systems control, such as power grids and traffic networks, where dozens to hundreds of agents must coordinate effectively. Furthermore, such systems often operate in digital or simulated settings, which allows for inference-time search to significantly improve upon zero-shot performance. A current leading approach in this setting is COMPASS, which builds a continuous family of policies conditioned on latent vectors that can be efficiently searched at test time, but requires all agents to share a single latent vector, limiting the space of reachable joint policies. We introduce ATLAS, a simple extension in which each agent conditions on its own latent vector while still optimising a joint objective. This expands the searchable policy space at negligible computational cost and requires no additional training. ATLAS consistently sets a new state-of-the-art on a benchmark of 14 scenarios across three environments, scaling to teams of up to 200 agents, widely out of distribution. Crucially, its lead sharpens with team size and compute, reaching up to a 45% performance gain at scale.</p></details>
+    </div>
+  </article>
+  <article class="card" data-topic="ai4opt" data-score="6" data-date="2026-12-11" data-venue="arXiv cs.LG · AAAI 2027"
+           data-text="drover: diffusion-based routing with verbal preferences jesse van remmerden yaoxin wu yingqian zhang zaharah bukhsh arxiv cs.lg · aaai 2027">
+    <div class="score s-mid" title="Relevance 6/10">6</div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2612.18348" target="_blank" rel="noopener">DROVER: Diffusion-Based Routing with Verbal Preferences</a></h3>
+<div class="by">Jesse van Remmerden, Yaoxin Wu, Yingqian Zhang, Zaharah Bukhsh</div>      <div class="venue">
+        <span class="pub arxiv">arXiv</span>
+        <span>arXiv cs.LG · AAAI 2027</span><span class="by">2026-12-11</span>
+<span class="tag">AI for optimisation</span>      </div>
+      <p class="reason">Diffusion solver for vehicle routing with verbal preferences, a learning-to-optimise method adjacent to routing and scheduling, though not electrified or agentic.</p>
+      <details><summary>Abstract</summary><p>Real-world vehicle routing problems often involve instance-specific preferences, such as visiting customers in a particular order or serving them on the same route. These preferences can be difficult to express using the fixed parameters and predefined constraints of existing solvers. We formalize Preference-Conditioned Combinatorial Optimization (PCond-CO), in which a natural-language preference specifies which structurally feasible solutions are acceptable. We introduce DROVER (Diffusion-Based Routing with Verbal Preferences), a discrete diffusion solver that uses combinatorial reference guidance (CRG) to generate solutions without checking preference satisfaction during construction. CRG trains the model&#39;s null-conditioned predictions on preference-free instances, providing a reference that makes guidance sensitive to the content of the stated preference. The encoder computes joint graph-text representations once per instance, and the decoder reuses them across denoising steps. Across ten condition types for the traveling salesman problem (TSP) and nine for the capacitated vehicle routing problem (CVRP), DROVER produces preference-feasible solutions in 98-100% and 80-96% of cases, respectively. It generally achieves higher success rates than diffusion and large language model (LLM) baselines, with runtimes comparable to diffusion baselines and speedups of 70 to 5,000 times over LLM baselines. On four TSP condition types unseen during training, DROVER achieves success rates of 87-90%, compared with 0% for every diffusion baseline and 56-63% for the best LLM baseline. The source code is publicly available at https://github.com/jesserem/DROVER</p></details>
+    </div>
+  </article>
+  <article class="card" data-topic="llm" data-score="6" data-date="2026-12-11" data-venue="arXiv cs.RO"
+           data-text="recap: resumable code as policy with on-demand llm recovery sreevatsank kadaveru ushasi ghosh dinesh bharadia arxiv cs.ro">
+    <div class="score s-mid" title="Relevance 6/10">6</div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2612.17848" target="_blank" rel="noopener">ReCaP: Resumable Code as Policy with On-Demand LLM Recovery</a></h3>
+<div class="by">Sreevatsank Kadaveru, Ushasi Ghosh, Dinesh Bharadia</div>      <div class="venue">
+        <span class="pub arxiv">arXiv</span>
+        <span>arXiv cs.RO</span><span class="by">2026-12-11</span>
+<span class="tag">LLM &amp; agentic AI</span>      </div>
+      <p class="reason">Hybrid LLM recovery agent for robot code-as-policy execution with on-demand inference; agentic control with fault recovery, moderately relevant.</p>
+      <details><summary>Abstract</summary><p>Current paradigms for robotic manipulation impose a fundamental scaling bottleneck: embedding large language models (LLMs) directly in the control loop provides strong fault resilience, yet ties inference cost linearly to routine steps and task repetitions, whereas compiled Code-as-Policy (CaP) eliminates runtime inference overhead at the cost of fragility under unexpected mid-episode disturbances. We present ReCaP (Resumable Code as Policy), a hybrid control architecture that fundamentally changes the scaling law of agentic robot control, shifting runtime inference from growing linearly with task repetitions to scaling with the fault dynamics of the environment. ReCaP executes compiled CaP under a zero-token coded monitor (CaM) and summons an on-demand LLM recovery agent only when an upset threatens execution. Reliable, code-edit-free recovery is enabled by three complementary mechanisms: (i) the ReCaP Coding Standard (RCS), which externalizes program state and defines phase contracts for mid-episode resumption, (ii) multilevel specialized skill discovery extending ASPIRE across execution, monitoring, and recovery, and (iii) an explicit hand-back instruction that prevents full-episode agent takeover. We evaluate ReCaP on roboSEUBench, a multi-simulator benchmark of 38 physically plausible single-event upsets, and validate real-world recovery on a physical 7-DoF xArm7 testbed. Under single-event upsets, ReCaP Hybrid lifts task success to 62%, substantially outperforming compiled CaP baselines while cutting nominal runtime output token consumption by 11.5x relative to a Direct Agent and keeping cost growth shallow under rising upset rates to rapidly amortize upfront synthesis across repeated deployments.</p></details>
+    </div>
+  </article>
+  <article class="card" data-topic="ai4opt" data-score="6" data-date="2026-12-11" data-venue="arXiv cs.DS"
+           data-text="to schedule or not to schedule: a simple learning-augmented algorithm for online scheduling with rejections kaito baba evripidis bampis giorgos mitropoulos aris pagourtzis arxiv cs.ds">
+    <div class="score s-mid" title="Relevance 6/10">6</div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2612.18804" target="_blank" rel="noopener">To Schedule or Not to Schedule: A Simple Learning-Augmented Algorithm for Online Scheduling with Rejections</a></h3>
+<div class="by">Kaito Baba, Evripidis Bampis, Giorgos Mitropoulos, Aris Pagourtzis</div>      <div class="venue">
+        <span class="pub arxiv">arXiv</span>
+        <span>arXiv cs.DS</span><span class="by">2026-12-11</span>
+<span class="tag">AI for optimisation</span>      </div>
+      <p class="reason">Learning-augmented online scheduling with rejections on parallel machines; scheduling theory with predictions, adjacent to the researcher&#39;s learning-augmented exact methods.</p>
+      <details><summary>Abstract</summary><p>We consider the classical online scheduling problem with rejections on identical parallel machines to minimize the sum of makespan and total rejection penalty. Adopting a learning-augmented framework, we investigate how predictions of unknown quality can improve performance. We introduce a novel prediction model where each job arrives with an unreliable binary suggestion to either accept or reject it. Based on this model, we propose an algorithm that uses a continuous trust parameter to adjust the rejection threshold according to the provided prediction. We show that these predictions admit natural error measures that yield strong performance guarantees. Specifically, our analysis proves that when predictions are perfectly accurate and fully trusted, the competitive ratio of the algorithm approaches $2 - 1/m$, which is optimal among algorithms that list-schedule the accepted jobs, improving upon the classical $1+φ$ barrier that is the best possible asymptotic ratio without predictions. Furthermore, the performance degrades smoothly as the prediction error increases. Finally, the algorithm provides a robustness guarantee that asymptotically matches the best-known classical bounds when predictions are completely distrusted. Numerical experiments confirm our theoretical findings.</p></details>
+    </div>
+  </article>
+</main>
+<p class="empty" id="none" hidden>No papers match this filter.</p>
+
+<nav class="archive" aria-label="Previous days">
+  <h2>Previous days</h2>
+  <ul>
+    <li><a href="../archive/2026-12-14.html" class="cur" aria-current="page">2026-12-14 · 8</a></li>
+    <li><a href="../archive/2026-12-13.html">2026-12-13 · 0</a></li>
+    <li><a href="../archive/2026-12-12.html">2026-12-12 · 2</a></li>
+    <li><a href="../archive/2026-12-11.html">2026-12-11 · 20</a></li>
+    <li><a href="../archive/2026-12-10.html">2026-12-10 · 11</a></li>
+    <li><a href="../archive/2026-12-09.html">2026-12-09 · 24</a></li>
+    <li><a href="../archive/2026-12-08.html">2026-12-08 · 19</a></li>
+    <li><a href="../archive/2026-12-07.html">2026-12-07 · 0</a></li>
+    <li><a href="../archive/2026-12-06.html">2026-12-06 · 1</a></li>
+    <li><a href="../archive/2026-12-05.html">2026-12-05 · 18</a></li>
+    <li><a href="../archive/2026-12-04.html">2026-12-04 · 14</a></li>
+    <li><a href="../archive/2026-12-03.html">2026-12-03 · 17</a></li>
+    <li><a href="../archive/2026-12-01.html">2026-12-01 · 20</a></li>
+    <li><a href="../archive/2026-11-30.html">2026-11-30 · 0</a></li>
+    <li><a href="../archive/2026-11-29.html">2026-11-29 · 1</a></li>
+    <li><a href="../archive/2026-11-28.html">2026-11-28 · 10</a></li>
+    <li><a href="../archive/2026-11-27.html">2026-11-27 · 5</a></li>
+    <li><a href="../archive/2026-11-26.html">2026-11-26 · 11</a></li>
+    <li><a href="../archive/2026-11-25.html">2026-11-25 · 18</a></li>
+    <li><a href="../archive/2026-11-24.html">2026-11-24 · 18</a></li>
+    <li><a href="../archive/2026-11-23.html">2026-11-23 · 11</a></li>
+    <li><a href="../archive/2026-11-22.html">2026-11-22 · 4</a></li>
+    <li><a href="../archive/2026-11-21.html">2026-11-21 · 11</a></li>
+    <li><a href="../archive/2026-11-20.html">2026-11-20 · 22</a></li>
+    <li><a href="../archive/2026-11-19.html">2026-11-19 · 12</a></li>
+    <li><a href="../archive/2026-11-18.html">2026-11-18 · 20</a></li>
+    <li><a href="../archive/2026-11-17.html">2026-11-17 · 3</a></li>
+    <li><a href="../archive/2026-11-16.html">2026-11-16 · 0</a></li>
+    <li><a href="../archive/2026-11-15.html">2026-11-15 · 2</a></li>
+    <li><a href="../archive/2026-11-14.html">2026-11-14 · 22</a></li>
+    <li><a href="../archive/2026-11-13.html">2026-11-13 · 3</a></li>
+    <li><a href="../archive/2026-11-12.html">2026-11-12 · 13</a></li>
+    <li><a href="../archive/2026-11-11.html">2026-11-11 · 17</a></li>
+    <li><a href="../archive/2026-11-10.html">2026-11-10 · 10</a></li>
+    <li><a href="../archive/2026-11-09.html">2026-11-09 · 392</a></li>
+    <li><a href="../archive/2026-11-08.html">2026-11-08 · 2</a></li>
+    <li><a href="../archive/2026-11-07.html">2026-11-07 · 2</a></li>
+    <li><a href="../archive/2026-11-06.html">2026-11-06 · 5</a></li>
+    <li><a href="../archive/2026-11-05.html">2026-11-05 · 3</a></li>
+    <li><a href="../archive/2026-11-04.html">2026-11-04 · 33</a></li>
+    <li><a href="../archive/2026-11-03.html">2026-11-03 · 3</a></li>
+    <li><a href="../archive/2026-11-02.html">2026-11-02 · 10</a></li>
+  </ul>
+</nav>
+
+<footer>
+  Sources: arXiv; IEEE, Elsevier, INFORMS, Springer Nature and ACM journals (Crossref, OpenAlex); NeurIPS, ICML and ICLR accepted-paper lists; AAAI, IJCAI, AAMAS, KDD, WWW, GECCO and other ACM/AI conferences (OpenAlex).
+  Relevance scored by Claude against Renyou Xie, UNSW's research profile (threshold 6/10).
+  Updated 2026-12-14 09:12 UTC · <a href="../feed.xml">RSS</a></footer>
+</div>
+
+<script>
+(() => {
+  const btn = document.getElementById("theme");
+  btn.addEventListener("click", () => {
+    const root = document.documentElement;
+    const dark = root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+    root.dataset.theme = dark ? "light" : "dark";
+    try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
+  });
+
+  const list = document.getElementById("list");
+  if (!list) return;
+  const cards = [...list.querySelectorAll(".card")];
+  const chips = [...document.querySelectorAll(".chip[data-topic]")];
+  const q = document.getElementById("q"), sort = document.getElementById("sort"), none = document.getElementById("none");
+  let topic = "";
+
+  function apply() {
+    const term = q.value.trim().toLowerCase();
+    let shown = 0;
+    for (const c of cards) {
+      const ok = (!topic || c.dataset.topic === topic) && (!term || c.dataset.text.includes(term));
+      c.hidden = !ok; shown += ok;
+    }
+    none.hidden = shown > 0;
+  }
+  chips.forEach(ch => ch.addEventListener("click", () => {
+    topic = ch.dataset.topic;
+    chips.forEach(x => x.setAttribute("aria-pressed", String(x === ch)));
+    apply();
+  }));
+  q.addEventListener("input", apply);
+  sort.addEventListener("change", () => {
+    const key = sort.value;
+    const cmp = {
+      score: (a, b) => b.dataset.score - a.dataset.score,
+      date: (a, b) => b.dataset.date.localeCompare(a.dataset.date) || b.dataset.score - a.dataset.score,
+      venue: (a, b) => a.dataset.venue.localeCompare(b.dataset.venue) || b.dataset.score - a.dataset.score,
+    }[key];
+    cards.sort(cmp).forEach(c => list.appendChild(c));
+  });
+})();
+</script>
+</body>
+</html>
