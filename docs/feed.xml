@@ -5,6 +5,222 @@
   <link>https://xry21xdj.github.io/paper-feed/</link>
   <description>Daily papers on electric-bus operations, traffic simulation, agentic AI, AI for optimisation and grid integration</description>
   <item>
+    <title>[10] An exact continuous-time formulation for the multi-depot electric bus vehicle scheduling problem with time windows</title>
+    <link>https://doi.org/10.1016/j.trc.2026.106216</link>
+    <guid isPermaLink="false">doi:10.1016/j.trc.2026.106216</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    <category>E-bus scheduling &amp; charging</category>
+    <description>Transportation Research Part C · Dimitrios Rizopoulos, Konstantinos Gkiotsalitis — Exact continuous-time formulation for multi-depot electric bus vehicle scheduling with time windows, directly on the researcher&#39;s core problem.</description>
+  </item>
+  <item>
+    <title>[8] Arc-Flow-Based Cost Propagation in Constraint Programming for Electric Vehicle Charging Scheduling</title>
+    <link>https://arxiv.org/abs/2612.22320</link>
+    <guid isPermaLink="false">arxiv:2612.22320</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    <category>E-bus scheduling &amp; charging</category>
+    <description>arXiv math.OC · Daniel Yamín, Willem-Jan van Hoeve — Constraint programming with arc-flow Lagrangian dual propagation for EV charging scheduling under time-of-use tariffs and grid capacity, directly on their problem class.</description>
+  </item>
+  <item>
+    <title>[7] Multi-timescale hierarchical reinforcement learning scheduling with shutdown and discrete production level decisions under demand and price uncertainty</title>
+    <link>https://doi.org/10.1016/j.apenergy.2026.129532</link>
+    <guid isPermaLink="false">doi:10.1016/j.apenergy.2026.129532</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    <category>AI for optimisation</category>
+    <description>Applied Energy · Arman Khani, Sayyed Faridoddin Afzali, Vladimir Mahalec — Hierarchical RL for electricity-driven production scheduling under price uncertainty with shutdown decisions, benchmarked against MILP and DRO; close to their energy-cost scheduling methods.</description>
+  </item>
+  <item>
+    <title>[7] A Decomposition Algorithm for Bilevel Price-Flexibility Coordination Between a Distribution System Operator and Energy Communities with a Mixed-Integer Follower</title>
+    <link>https://arxiv.org/abs/2612.21871</link>
+    <guid isPermaLink="false">arxiv:2612.21871</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Transport-grid integration</category>
+    <description>arXiv math.OC · Fernando García-Muñoz, José Pablo Chaves-Ávila, Matteo Troncia — Bilevel DSO-energy community price coordination with flexibility, batteries and logic-based Benders for mixed-integer followers; close to transport-grid and decomposition interests.</description>
+  </item>
+  <item>
+    <title>[7] Automating Combinatorial Optimization Knowledge Transfer with LLMs</title>
+    <link>https://arxiv.org/abs/2612.21047</link>
+    <guid isPermaLink="false">arxiv:2612.21047</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    <category>AI for optimisation</category>
+    <description>arXiv cs.LG · Ni Zhang, Yining Ma, Han Zheng, Cathy Wu et al. — Agentic LLM framework transferring knowledge from mature combinatorial solvers to new problems; LLM-driven algorithm design they would want to read.</description>
+  </item>
+  <item>
+    <title>[7] Budgeted Guidance Refresh Control: A Paired Throughput--Call Study in Lifelong Multi-Agent Path Finding</title>
+    <link>https://arxiv.org/abs/2612.20816</link>
+    <guid isPermaLink="false">arxiv:2612.20816</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    <category>AI for optimisation</category>
+    <description>arXiv cs.MA · Xiaoxiao Ma, Quan Fang, Xiankun Jiang — Refresh-timing control for learned guidance in lifelong multi-agent path finding under call budgets; a fleet-operations decision problem with learned components.</description>
+  </item>
+  <item>
+    <title>[7] Hierarchical Coordination for Flexibility Services Provision Using Dynamic Operating Envelopes in Integrated MV-LV Distribution Networks</title>
+    <link>https://arxiv.org/abs/2612.21909</link>
+    <guid isPermaLink="false">arxiv:2612.21909</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Transport-grid integration</category>
+    <description>arXiv eess.SY · Meichen Wang, Alessandra Parisio — Hierarchical DNO-aggregator flexibility provision via dynamic operating envelopes in MV-LV networks; directly on transport-grid style integration of flexible resources.</description>
+  </item>
+  <item>
+    <title>[7] Stabilizing Column Generation via Dual Solution Prediction and Refinement</title>
+    <link>https://arxiv.org/abs/2612.20712</link>
+    <guid isPermaLink="false">arxiv:2612.20712</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    <category>AI for optimisation</category>
+    <description>arXiv math.OC · Hongjie Xu, Yuan Sun, Xiaodong Li, Andreas Ernst et al. — ML-predicted dual stabilisation for column generation with feasibility projection; directly relevant to the researcher&#39;s column generation and branch-and-price methods.</description>
+  </item>
+  <item>
+    <title>[7] TRACS: Combining LLM-Generated Plan Trajectories with Classical Search for Numeric Planning</title>
+    <link>https://arxiv.org/abs/2612.21833</link>
+    <guid isPermaLink="false">arxiv:2612.21833</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    <category>LLM &amp; agentic AI</category>
+    <description>arXiv cs.AI · Chen Xu, Wenle Jiang, Hankz Hankui Zhuo — Hybrid LLM-proposed plan continuations integrated into classical numeric planning search with symbolic validation; LLM plus solver planning they would want to read.</description>
+  </item>
+  <item>
+    <title>[7] Treating Reasoning as a Cost in Open-World Agentic Planning</title>
+    <link>https://arxiv.org/abs/2612.20708</link>
+    <guid isPermaLink="false">arxiv:2612.20708</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    <category>LLM &amp; agentic AI</category>
+    <description>arXiv cs.AI · Ron Berger, Dan R. Suissa, Yoonwoo Kim, Peter Stone et al. — Studies when LLM reasoning is worth its cost in symbolic planning with replanning and model revision; directly relevant to agentic planning decisions.</description>
+  </item>
+  <item>
+    <title>[6] Data-driven robust optimization of team orienteering for emergency logistics</title>
+    <link>https://doi.org/10.1016/j.trc.2026.106217</link>
+    <guid isPermaLink="false">doi:10.1016/j.trc.2026.106217</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    <category>AI for optimisation</category>
+    <description>Transportation Research Part C · Reza Ahmadi-Malakoot, Peiman Ghasemi — Data-driven robust optimisation of team orienteering for emergency logistics; robust routing method relevant to the researcher&#39;s robust optimisation interests, though not electrified.</description>
+  </item>
+  <item>
+    <title>[6] Personalized coupon incentives for activating spatial flexibility in fast-charging loads: Behavioral modeling and field validation</title>
+    <link>https://doi.org/10.1016/j.apenergy.2026.129521</link>
+    <guid isPermaLink="false">doi:10.1016/j.apenergy.2026.129521</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Transport-grid integration</category>
+    <description>Applied Energy · Mengjie Liu, Qinglai Guo, Min Chen, Nianfeng Tian et al. — Personalised coupon incentives to activate spatial flexibility in fast-charging loads; relevant to charging flexibility but abstract is unavailable.</description>
+  </item>
+  <item>
+    <title>[6] $α$-Smith: Workflow-Level Fuzzing for Agent Frameworks</title>
+    <link>https://arxiv.org/abs/2612.20320</link>
+    <guid isPermaLink="false">arxiv:2612.20320</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    <category>LLM &amp; agentic AI</category>
+    <description>arXiv cs.SE · Yifan Xiong, Hongyuan Liang, Zhenpeng Chen, Yiling Lou — Workflow-level fuzzing of agent frameworks targets reliability of LLM agent applications; adjacent to agentic AI engineering but not about optimisation or operations.</description>
+  </item>
+  <item>
+    <title>[6] Agentic Controller Design from Quantitative and Natural-Language Feedback</title>
+    <link>https://arxiv.org/abs/2612.22550</link>
+    <guid isPermaLink="false">arxiv:2612.22550</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    <category>LLM &amp; agentic AI</category>
+    <description>arXiv cs.RO · Davide Risi, Cristian Brugnara, Manas Mejari, Marco Forgione et al. — LLM coding agent tunes controllers from natural-language and scalar feedback, including MPC and planners; agentic optimisation-adjacent with driving case study.</description>
+  </item>
+  <item>
+    <title>[6] Allocate, Don&#39;t Just Rank: Reducing Redundancy in Test-Time Search for Scientific Discovery</title>
+    <link>https://arxiv.org/abs/2612.21499</link>
+    <guid isPermaLink="false">arxiv:2612.21499</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    <category>LLM &amp; agentic AI</category>
+    <description>arXiv cs.LG · Chunli Peng, Chenghao Qiu, Yufeng Yang, Yining Yang et al. — LLM-driven test-time search with submodular batch allocation for program discovery; combines LLM agents with optimisation-style selection.</description>
+  </item>
+  <item>
+    <title>[6] Bayesian Optimisation: Which Constraints Matter?</title>
+    <link>https://arxiv.org/abs/2612.21232</link>
+    <guid isPermaLink="false">arxiv:2612.21232</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    <category>AI for optimisation</category>
+    <description>arXiv cs.LG · Juan Ungredda, Xietao Wang Lin, Max Butler, James Town et al. — Decoupled constrained Knowledge Gradient for Bayesian optimisation; adjacent to the researcher&#39;s BO calibration work and constraint handling, though not transport-specific.</description>
+  </item>
+  <item>
+    <title>[6] Beyond Coding Agents: Deploying LLM Agents for Production Operations at WhatsApp</title>
+    <link>https://arxiv.org/abs/2612.21445</link>
+    <guid isPermaLink="false">arxiv:2612.21445</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    <category>LLM &amp; agentic AI</category>
+    <description>arXiv cs.AI · Aravindan Ilango, Miriam Pena, Iurii Chuiko, Hanlong Zheng et al. — Deployed LLM agents for production alert investigation and operations at WhatsApp with safeguards; operational agentic AI relevant to decision-making systems.</description>
+  </item>
+  <item>
+    <title>[6] EarthArena: Benchmarking Agents on Real-world, Long-Horizon Scientific Tasks in Earth Observation</title>
+    <link>https://arxiv.org/abs/2612.22462</link>
+    <guid isPermaLink="false">arxiv:2612.22462</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    <category>LLM &amp; agentic AI</category>
+    <description>arXiv cs.AI · Bingxian Wu, Zhounan Yu, Jin Bai, Zhuoxuan Li et al. — Benchmark of agents on long-horizon Earth observation scientific workflows; agentic evaluation relevant to running analysis pipelines.</description>
+  </item>
+  <item>
+    <title>[6] From mechanistic simulation to agentic operational intelligence for adaptive and sustainable wastewater treatment</title>
+    <link>https://arxiv.org/abs/2612.21545</link>
+    <guid isPermaLink="false">arxiv:2612.21545</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    <category>LLM &amp; agentic AI</category>
+    <description>arXiv cs.MA · Senyuan Gu, Ruihong Qiu, Mudi Zhai, Jiaying Li et al. — Multi-agent LLM framework orchestrating simulations and control optimisation for wastewater plants; agentic simulation-optimisation in an adjacent infrastructure domain.</description>
+  </item>
+  <item>
+    <title>[6] Lost Between Agents: How Do Task Instructions Drift Across LLM Agents?</title>
+    <link>https://arxiv.org/abs/2612.21020</link>
+    <guid isPermaLink="false">arxiv:2612.21020</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    <category>LLM &amp; agentic AI</category>
+    <description>arXiv cs.MA · Zhuoying Ou, Lejun Zhang, Tong Wan, Jiachen Zhu et al. — Audits how task specifications drift between communicating LLM agents; relevant to multi-agent LLM decision reliability, though not optimisation or transport.</description>
+  </item>
+  <item>
+    <title>[6] Mitigating Min-Backup Bias in Bellman-Learned Heuristics via Double and Topology-Aware Backup</title>
+    <link>https://arxiv.org/abs/2612.20651</link>
+    <guid isPermaLink="false">arxiv:2612.20651</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    <category>AI for optimisation</category>
+    <description>arXiv cs.LG · AAAI 2027 · Bar Siman Tov, Gal Hadar, Forest Agostinelli, Shahaf S. Shperberg — Bellman-learned heuristics for search with bias analysis; relevant to learned heuristics for combinatorial search and A*-style solving, useful background for ML-guided optimisation.</description>
+  </item>
+  <item>
+    <title>[6] Onus: Guilty Until Proven Better - Self-Improving Tool-Using Agents Without Verifiers</title>
+    <link>https://arxiv.org/abs/2612.21080</link>
+    <guid isPermaLink="false">arxiv:2612.21080</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    <category>LLM &amp; agentic AI</category>
+    <description>arXiv cs.AI · Yousef A. Radwan, Ahmad Yehia, Aly O. Abdelkareem, Abdelrahman Mohamed et al. — Verifier-free self-improvement of tool-using agents with statistical gating; relevant to agent reliability and evaluation.</description>
+  </item>
+  <item>
+    <title>[6] Optimality-Aware Evolutionary Generator for Integer Linear Programming</title>
+    <link>https://arxiv.org/abs/2612.21979</link>
+    <guid isPermaLink="false">arxiv:2612.21979</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    <category>AI for optimisation</category>
+    <description>arXiv cs.LG · Ning Li, Angi Li, Yan Liu, Congying Han et al. — Generates ILP instances with optimality labels via evolutionary operators; relevant to learning for MILP solving though not transport-specific.</description>
+  </item>
+  <item>
+    <title>[6] Plan commitment: Replanning versus plan repair</title>
+    <link>https://arxiv.org/abs/2612.20759</link>
+    <guid isPermaLink="false">arxiv:2612.20759</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    <category>AI for optimisation</category>
+    <description>arXiv cs.AI · Mohannad Babli, Oscar Sapena, Eva Onaindia — Plan repair versus replanning for multi-agent operations with commitments; closely related to operational rescheduling under disruption.</description>
+  </item>
+  <item>
+    <title>[6] QuantModelBench: Can AI Agents Build Financial Models That Generalize?</title>
+    <link>https://arxiv.org/abs/2612.22068</link>
+    <guid isPermaLink="false">arxiv:2612.22068</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    <category>LLM &amp; agentic AI</category>
+    <description>arXiv cs.CL · Jincen Luo, Rui Gao, Hao Liang, Wentao Zhang — Tests whether LLM agents can build generalising financial models and code; agent evaluation with relevance to autonomous model construction.</description>
+  </item>
+  <item>
+    <title>[6] Safe Crowd Redistribution Decisions from IoT People Counts with Integrity Monitoring and Guarded LLM Agents</title>
+    <link>https://arxiv.org/abs/2612.21325</link>
+    <guid isPermaLink="false">arxiv:2612.21325</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Transport-grid integration</category>
+    <description>arXiv eess.SY · Aeshah Alsughayyir, Amil Khanzada, Ahmad Showail — Crowd redistribution planning from IoT counts with guarded LLM agents and a fixed checker; close to operational decision-making with LLM assistants.</description>
+  </item>
+  <item>
+    <title>[6] Whadro: Weather-Uncertainty-Aware, Hotel-Anchored Dynamic Route Optimization for One-Day Tourist Itineraries</title>
+    <link>https://arxiv.org/abs/2612.21082</link>
+    <guid isPermaLink="false">arxiv:2612.21082</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    <category>AI for optimisation</category>
+    <description>arXiv cs.AI · Santanam Wishal, Charlene Silver — Time-dependent orienteering with ALNS and LLM agent tool exposure for itinerary planning; relevant optimisation method with agentic interface.</description>
+  </item>
+  <item>
     <title>[8] Event-Driven Operation Optimization of Off-Grid Hydrogen-Enabled Building Energy Systems from Natural-Language Announcements: An Agentic AI Framework</title>
     <link>https://arxiv.org/abs/2612.18108</link>
     <guid isPermaLink="false">arxiv:2612.18108</guid>
@@ -523,158 +739,6 @@
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     <category>LLM &amp; agentic AI</category>
     <description>arXiv cs.LG · Ajitabh Kumar — Diagnoses and repairs RLVR for small tool-use agents, with multi-turn rollouts; relevant agent-training methodology though not operational decision making.</description>
-  </item>
-  <item>
-    <title>[9] A closed-form zone coherence penalty for electric last-mile routing with nonlinear partial recharging</title>
-    <link>https://arxiv.org/abs/2612.10016</link>
-    <guid isPermaLink="false">arxiv:2612.10016</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-    <category>E-bus scheduling &amp; charging</category>
-    <description>arXiv math.OC · Catalina J. Villalba — Electric routing with nonlinear partial recharging, battery constraints and a memetic algorithm; directly on EV routing and charging decisions the researcher studies.</description>
-  </item>
-  <item>
-    <title>[8] Assemble from Motifs: Efficient Training-Free MILP Instance Generation via Agentic Refinement</title>
-    <link>https://arxiv.org/abs/2612.10684</link>
-    <guid isPermaLink="false">arxiv:2612.10684</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-    <category>AI for optimisation</category>
-    <description>arXiv cs.AI · AAAI 2027 · Tianxing Yang, Hua Xu — Agentic LLM refinement of generators for MILP instances, useful for benchmarking learned solvers and LLM-driven optimisation tooling.</description>
-  </item>
-  <item>
-    <title>[8] Mixed-Integer Programming with LLM-Driven Solve-Time Algorithm Design</title>
-    <link>https://arxiv.org/abs/2612.10892</link>
-    <guid isPermaLink="false">arxiv:2612.10892</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-    <category>AI for optimisation</category>
-    <description>arXiv math.OC · Haozhen Bai, Qian Hu, Caihua Chen — LLM-driven solve-time algorithm design running alongside Gurobi on MIPLIB; directly relevant to LLM-guided MILP solving the researcher follows.</description>
-  </item>
-  <item>
-    <title>[7] A Self-Evolving Swarm of AI Researchers for Open-Ended Optimization</title>
-    <link>https://arxiv.org/abs/2612.08441</link>
-    <guid isPermaLink="false">arxiv:2612.08441</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-    <category>LLM &amp; agentic AI</category>
-    <description>arXiv cs.AI · Jiawei Sun, Ruijie Ye, Zhennan Pang, Yihao Song et al. — Self-evolving LLM agent swarm running experiments for open-ended optimisation; directly matches agentic optimisation pipelines the researcher follows.</description>
-  </item>
-  <item>
-    <title>[7] MorphFlow: Dynamic Test-Time Topology Optimization for Agentic Workflow Orchestration</title>
-    <link>https://arxiv.org/abs/2612.09006</link>
-    <guid isPermaLink="false">arxiv:2612.09006</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-    <category>LLM &amp; agentic AI</category>
-    <description>arXiv cs.AI · AAAI 2027 · Liguang Liu, Daoyuan Li, Jiawen Kang, Zuyuan Yang et al. — RL-trained test-time topology optimisation of agent workflow DAGs with validity constraints; clear agentic orchestration and optimisation method.</description>
-  </item>
-  <item>
-    <title>[7] RudderBench: Benchmarking Loss of Control in Autonomous Task Execution by LLM Agents</title>
-    <link>https://arxiv.org/abs/2612.09477</link>
-    <guid isPermaLink="false">arxiv:2612.09477</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-    <category>LLM &amp; agentic AI</category>
-    <description>arXiv cs.SE · Lijia Lv, Xuehai Tang, Biyu Zhou, Wenjie Xiao et al. — Benchmarks LLM agents on loss of control and unauthorized actions in business tasks; relevant to agent reliability and operational decision safety.</description>
-  </item>
-  <item>
-    <title>[6] Software and Data for “Two-Stage Learning to Branch in Branch-Price-and-Cut Algorithms for Solving Vehicle Routing Problems Exactly&#34;</title>
-    <link>https://doi.org/10.1287/opre.2023.0615.cd</link>
-    <guid isPermaLink="false">doi:10.1287/opre.2023.0615.cd</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-    <category>AI for optimisation</category>
-    <description>Operations Research · Zhengzhong You, Yu Yang, Xinshang Wang, Wotao Yin — Software and data for two-stage learning to branch in branch-price-and-cut for vehicle routing; closely matches learning-augmented exact methods.</description>
-  </item>
-  <item>
-    <title>[6] A Scalable Configuration-Search Framework for Multi-Agent Path Finding with Precedence Constraints</title>
-    <link>https://arxiv.org/abs/2612.10390</link>
-    <guid isPermaLink="false">arxiv:2612.10390</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-    <category>AI for optimisation</category>
-    <description>arXiv cs.MA · AAAI 2027 · Viraj Parimi, Brian C. Williams — Scalable configuration search for multi-agent path finding with precedence constraints; combinatorial scheduling-like planning, adjacent to fleet coordination.</description>
-  </item>
-  <item>
-    <title>[6] A Training-Free LLM-based Agentic System for Natural-Language-Guided Customized Power Grid Model Generation</title>
-    <link>https://arxiv.org/abs/2612.09039</link>
-    <guid isPermaLink="false">arxiv:2612.09039</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-    <category>LLM &amp; agentic AI</category>
-    <description>arXiv eess.SY · Zhenghao Zhou, Yiyan Li, Yike Guo, Xinyi Ma et al. — LLM agent with engineering tools generates and revises power grid models via validation feedback, relevant to agentic tool-using power system workflows but not transit.</description>
-  </item>
-  <item>
-    <title>[6] ADAGE: Automated Discovery of Auto-Bidding via Blueprint Graph Evolution with a Wiki Knowledge Base</title>
-    <link>https://arxiv.org/abs/2612.10949</link>
-    <guid isPermaLink="false">arxiv:2612.10949</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-    <category>LLM &amp; agentic AI</category>
-    <description>arXiv cs.AI · KDD 2027 · Binbin Zuo, Hao Zhao, Liang Wu, Shan Gu et al. — LLM-driven evolution of auto-bidding algorithm blueprints; agentic algorithm discovery applicable to LLM-designed heuristics, though in advertising.</description>
-  </item>
-  <item>
-    <title>[6] ChemFlowAgent: Expert-Audited, Skill-Grounded Multi-Agent Generation of Executable IDAES Chemical Process Simulations</title>
-    <link>https://arxiv.org/abs/2612.08634</link>
-    <guid isPermaLink="false">arxiv:2612.08634</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-    <category>LLM &amp; agentic AI</category>
-    <description>arXiv cs.AI · Yuxin Lin, Ziyun Zhang, Eldin Wee Chuan Lim, Xinghao Ding — Multi-agent LLM workflow generating executable process simulations with validation-guided repair; agentic simulation pipeline the researcher would find useful.</description>
-  </item>
-  <item>
-    <title>[6] Do AI Agent Teams Earn Their Keep? What Recursive Collective Intelligence Can Take Over from Human Oversight</title>
-    <link>https://arxiv.org/abs/2612.09314</link>
-    <guid isPermaLink="false">arxiv:2612.09314</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-    <category>LLM &amp; agentic AI</category>
-    <description>arXiv cs.HC · Zihan Chen, Di Zhu, Lei Nico Zheng — Empirical study of multi-agent coding teams and delegation versus human oversight; relevant to agent team evaluation but not optimisation or transport.</description>
-  </item>
-  <item>
-    <title>[6] Learning to Select Nodes in Branch-and-Bound via Tree-Aware Contrastive Learning</title>
-    <link>https://arxiv.org/abs/2612.09777</link>
-    <guid isPermaLink="false">arxiv:2612.09777</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-    <category>AI for optimisation</category>
-    <description>arXiv cs.LG · Tengfei Liu, Jinrun Liu, Bai Yan, Yuhui Shi et al. — Learned node selection in MILP branch-and-bound via contrastive learning; directly relevant to ML-guided MILP solving used in exact decomposition methods.</description>
-  </item>
-  <item>
-    <title>[6] LiveWorldBench: Can Frontier Agents Operate in Live and Real-time Worlds?</title>
-    <link>https://arxiv.org/abs/2612.08593</link>
-    <guid isPermaLink="false">arxiv:2612.08593</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-    <category>LLM &amp; agentic AI</category>
-    <description>arXiv cs.AI · Prince Zizhuang Wang, Yuding Wang, Yingtao Luo, Zelong Xu et al. — Benchmark of LLM agents acting in real-time worlds; adjacent to agentic AI and time-constrained decisions, though not optimisation or transport.</description>
-  </item>
-  <item>
-    <title>[6] QuantCrew: Multi-Agent Replication and Claim Verification in Quantitative Finance</title>
-    <link>https://arxiv.org/abs/2612.08834</link>
-    <guid isPermaLink="false">arxiv:2612.08834</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-    <category>LLM &amp; agentic AI</category>
-    <description>arXiv cs.LG · Deying Song, Xueying Ding — Multi-agent LLM system for auditable replication in quantitative finance with role separation; relevant agentic workflow design for scientific tasks.</description>
-  </item>
-  <item>
-    <title>[6] RSI4S-Bench: Benchmarking Recursive Self-Improvement for Science</title>
-    <link>https://arxiv.org/abs/2612.10785</link>
-    <guid isPermaLink="false">arxiv:2612.10785</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-    <category>LLM &amp; agentic AI</category>
-    <description>arXiv cs.AI · Munan Ning, Yuwei Niu, Hao Li, Jiayu Yao et al. — Recursive self-improvement benchmark for agents running research pipelines with budgets; agentic workflow evaluation relevant to their interests.</description>
-  </item>
-  <item>
-    <title>[6] ResearchWorld: Evaluating and Improving AI Research Agents</title>
-    <link>https://arxiv.org/abs/2612.09905</link>
-    <guid isPermaLink="false">arxiv:2612.09905</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-    <category>LLM &amp; agentic AI</category>
-    <description>arXiv cs.AI · Jieke Wu, Balsam Alkouz, Basem Shihada — Environment for evaluating and improving research agents with replaceable workers and skill distillation; agentic and scientific workflow relevant.</description>
-  </item>
-  <item>
-    <title>[6] The Idea Gap: Why Open LLM Agents Fail New Environments</title>
-    <link>https://arxiv.org/abs/2612.08999</link>
-    <guid isPermaLink="false">arxiv:2612.08999</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-    <category>LLM &amp; agentic AI</category>
-    <description>arXiv cs.AI · Satyam Dwivedi, Nishi Kumari, Diwakar Mishra, Avinash Pandey et al. — Measures why open LLM agents fail unseen environments and whether ideas or tools help; relevant agent evaluation and reliability study.</description>
-  </item>
-  <item>
-    <title>[6] When Better Models Play Worse: Investigating Model Accuracy, Placement, and Search Effort in Competitive Pokémon Search Agents</title>
-    <link>https://arxiv.org/abs/2612.08749</link>
-    <guid isPermaLink="false">arxiv:2612.08749</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-    <category>LLM &amp; agentic AI</category>
-    <description>arXiv cs.AI · S M Abdulla Al Mamun, Mohd. Ruhul Ameen, Akif Islam — Search agent for competitive Pokemon with learned models and time-bounded search; relevant to agent decision-making and evaluation under budgets.</description>
   </item>
 </channel>
 </rss>
