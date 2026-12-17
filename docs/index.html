@@ -92,13 +92,13 @@ try { const t = localStorage.getItem("theme"); if (t) document.documentElement.d
 </header>
 
 <div class="daybar">
-  <h2>Today · 2026-12-17</h2>
-  <span class="meta">2 relevant of 11 screened · 25957 new papers fetched</span>
+  <h2>Today · 2026-12-18</h2>
+  <span class="meta">16 relevant of 104 screened · 25946 new papers fetched</span>
 </div>
 
 <div class="controls" role="group" aria-label="Filters">
-  <button class="chip" type="button" data-topic="" aria-pressed="true">All<span class="n">2</span></button>
-<button class="chip" type="button" data-topic="ebus" aria-pressed="false">E-bus scheduling &amp; charging<span class="n">1</span></button><button class="chip" type="button" data-topic="grid" aria-pressed="false">Transport-grid integration<span class="n">1</span></button>  <input id="q" type="search" placeholder="Search title, author, venue…" aria-label="Search">
+  <button class="chip" type="button" data-topic="" aria-pressed="true">All<span class="n">16</span></button>
+<button class="chip" type="button" data-topic="ebus" aria-pressed="false">E-bus scheduling &amp; charging<span class="n">2</span></button><button class="chip" type="button" data-topic="llm" aria-pressed="false">LLM &amp; agentic AI<span class="n">6</span></button><button class="chip" type="button" data-topic="ai4opt" aria-pressed="false">AI for optimisation<span class="n">7</span></button><button class="chip" type="button" data-topic="grid" aria-pressed="false">Transport-grid integration<span class="n">1</span></button>  <input id="q" type="search" placeholder="Search title, author, venue…" aria-label="Search">
   <select id="sort" aria-label="Sort">
     <option value="score">By relevance</option>
     <option value="date">By date</option>
@@ -107,28 +107,207 @@ try { const t = localStorage.getItem("theme"); if (t) document.documentElement.d
 </div>
 
 <main id="list">
-  <article class="card" data-topic="grid" data-score="8" data-date="2026-12-16" data-venue="IEEE Trans. Transportation Electrification"
-           data-text="network-aware prosumer-centric management of residential electric vehicle charging chen rui geach mohsen aldaadi jiawei zhang gregor verbič ieee trans. transportation electrification">
+  <article class="card" data-topic="ebus" data-score="8" data-date="2026-12-17" data-venue="Transportation Research Part E"
+           data-text="integrated scheduling, charging and resource allocation for heterogeneous uam fleet with mixed planned and on-demand missions zexuan wu yan xu hanlin wu xianrui yu kaiquan cai transportation research part e">
     <div class="score s-hi" title="Relevance 8/10">8</div>
     <div>
-      <h3><a href="https://doi.org/10.1109/tte.2026.3764837" target="_blank" rel="noopener">Network-Aware Prosumer-Centric Management of Residential Electric Vehicle Charging</a></h3>
-<div class="by">Chen Rui Geach, Mohsen Aldaadi, Jiawei Zhang, Gregor Verbič</div>      <div class="venue">
-        <span class="pub ieee">IEEE</span>
-        <span>IEEE Trans. Transportation Electrification</span><span class="by">2026-12-16</span>
-<span class="tag">Transport-grid integration</span><span class="tag" title="No abstract in open metadata; scored from the title">title only</span>      </div>
-      <p class="reason">Network-aware prosumer-centric residential EV charging management; directly addresses charging flexibility and distribution network impacts.</p>
+      <h3><a href="https://doi.org/10.1016/j.tre.2026.105453" target="_blank" rel="noopener">Integrated scheduling, charging and resource allocation for heterogeneous UAM fleet with mixed planned and on-demand missions</a></h3>
+<div class="by">Zexuan Wu, Yan Xu, Hanlin Wu, Xianrui Yu et al.</div>      <div class="venue">
+        <span class="pub elsevier">Elsevier</span>
+        <span>Transportation Research Part E</span><span class="by">2026-12-17</span>
+<span class="tag">E-bus scheduling &amp; charging</span><span class="tag" title="No abstract in open metadata; scored from the title">title only</span>      </div>
+      <p class="reason">Integrated scheduling and charging for a heterogeneous electric UAM fleet; closely matches the researcher&#39;s EV fleet charging scheduling problems.</p>
     </div>
   </article>
-  <article class="card" data-topic="ebus" data-score="6" data-date="2026-12-16" data-venue="Transportation Research Part B"
-           data-text="robust charging station location and routing-scheduling for electric modular autonomous units dongyang xia lixing yang yahan lu shadi sharif azadeh transportation research part b">
+  <article class="card" data-topic="grid" data-score="8" data-date="2026-12-17" data-venue="IEEE Trans. Transportation Electrification"
+           data-text="power setpoint tracking for large-scale ev charging: transformer-constrained charging policy learning with self-tuning constraint prices daniyal sajedi-hosseini yoshihiko fujisawa shubham singh lei zhou katsuki fujisawa sébastien gros mazaher karimi xun shen ieee trans. transportation electrification">
+    <div class="score s-hi" title="Relevance 8/10">8</div>
+    <div>
+      <h3><a href="https://doi.org/10.1109/tte.2026.3765087" target="_blank" rel="noopener">Power Setpoint Tracking for Large-Scale EV Charging: Transformer-Constrained Charging Policy Learning with Self-Tuning Constraint Prices</a></h3>
+<div class="by">Daniyal Sajedi-Hosseini, Yoshihiko Fujisawa, Shubham Singh, Lei Zhou et al.</div>      <div class="venue">
+        <span class="pub ieee">IEEE</span>
+        <span>IEEE Trans. Transportation Electrification</span><span class="by">2026-12-17</span>
+<span class="tag">Transport-grid integration</span><span class="tag" title="No abstract in open metadata; scored from the title">title only</span>      </div>
+      <p class="reason">Learns EV charging policies under transformer constraints with self-tuning constraint prices, closely matching charging scheduling and grid integration interests.</p>
+    </div>
+  </article>
+  <article class="card" data-topic="ebus" data-score="8" data-date="2026-12-16" data-venue="arXiv cs.LG"
+           data-text="anchored graph reinforcement learning with optimization guidance for real-time airport ground service vehicle dispatching under flight-time uncertainty xinyun lao baichuan mo zhuojian zhang yu shen yuchuan du arxiv cs.lg">
+    <div class="score s-hi" title="Relevance 8/10">8</div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2612.26519" target="_blank" rel="noopener">Anchored Graph Reinforcement Learning with Optimization Guidance for Real-Time Airport Ground Service Vehicle Dispatching under Flight-Time Uncertainty</a></h3>
+<div class="by">Xinyun Lao, Baichuan Mo, Zhuojian Zhang, Yu Shen et al.</div>      <div class="venue">
+        <span class="pub arxiv">arXiv</span>
+        <span>arXiv cs.LG</span><span class="by">2026-12-16</span>
+<span class="tag">E-bus scheduling &amp; charging</span>      </div>
+      <p class="reason">RL with rolling-horizon MILP guidance for real-time ground vehicle dispatching under timing uncertainty, closely matching fleet scheduling and learning-augmented optimisation interests.</p>
+      <details><summary>Abstract</summary><p>Uncertain flight timing and evolving fleet availability complicate online coordination of heterogeneous airport ground service vehicles. We develop a reinforcement learning framework that refines vehicle selection while preserving learned flight-choice probabilities. A frozen pretrained multilayer perceptron supplies these probabilities, and a bipartite graph attention network ranks feasible vehicles conditional on each candidate flight. During proximal policy optimization, bounded rolling-horizon mixed-integer optimization supplies assignment recommendations, and a reward based on schedule scenarios accounts for delay risk through a finite-scenario upper-tail mean. The deployed policy acts without the optimization expert. Simulations using data from Shanghai Pudong International Airport compare eight PPO configurations trained with four seeds and evaluated on 100 common randomized flight scenarios, together with deep Q-learning, three dispatching heuristics, and adapted GA-Improve and Neural-AGH benchmarks. All evaluated methods complete all required flight services on the tested scenarios. With a 15-min guidance horizon, the fully guided anchored policy reduces the vehicle task-count coefficient of variation (CV) by 34.5% relative to its guided pretrained anchor, with a mean change in daily schedule margin of +0.24 min. Its mean daily schedule margin is 1972.15 min, exceeding GA-Improve by 3.75% and Neural-AGH trained on this study&#39;s objective by 9.05%. The unanchored guided graph policy increases mean daily schedule margin by 4.86% and reduces vehicle task-count CV by 57.2% relative to deep Q-learning. These results support refining conditional vehicle selection to balance task allocation while retaining the timing buffer of a learned flight-choice policy.</p></details>
+    </div>
+  </article>
+  <article class="card" data-topic="ai4opt" data-score="7" data-date="2026-12-16" data-venue="Computers &amp; Operations Research"
+           data-text="automated reinforcement learning with bayesian hyperparameter optimization and invalid action masking for the sequential ordering problem kerollan ramos andré ottoni thomás pinto allan santos computers &amp; operations research">
+    <div class="score s-mid" title="Relevance 7/10">7</div>
+    <div>
+      <h3><a href="https://doi.org/10.1016/j.cor.2026.107763" target="_blank" rel="noopener">Automated Reinforcement Learning with Bayesian Hyperparameter Optimization and invalid action masking for the Sequential Ordering Problem</a></h3>
+<div class="by">Kerollan Ramos, André Ottoni, Thomás Pinto, Allan Santos</div>      <div class="venue">
+        <span class="pub elsevier">Elsevier</span>
+        <span>Computers &amp; Operations Research</span><span class="by">2026-12-16</span>
+<span class="tag">AI for optimisation</span>      </div>
+      <p class="reason">Automated RL with Bayesian hyperparameter optimisation and invalid action masking for sequential ordering, a combinatorial problem with precedence constraints; directly relevant to learning-based optimisation.</p>
+    </div>
+  </article>
+  <article class="card" data-topic="llm" data-score="7" data-date="2026-12-16" data-venue="arXiv cs.AI"
+           data-text="evidence-driven discovery loops for ai-train-ai: from trials to better decisions yu fu weizhi wang che jiang yuru wang junlin yang bowen zhou kaiyan zhang arxiv cs.ai">
+    <div class="score s-mid" title="Relevance 7/10">7</div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2612.26017" target="_blank" rel="noopener">Evidence-Driven Discovery Loops for AI-Train-AI: From Trials to Better Decisions</a></h3>
+<div class="by">Yu Fu, Weizhi Wang, Che Jiang, Yuru Wang et al.</div>      <div class="venue">
+        <span class="pub arxiv">arXiv</span>
+        <span>arXiv cs.AI</span><span class="by">2026-12-16</span>
+<span class="tag">LLM &amp; agentic AI</span>      </div>
+      <p class="reason">Agents propose, run and evaluate ML experiments under budget with evidence-driven selection; agents making operational decisions under cost constraints fits well.</p>
+      <details><summary>Abstract</summary><p>In AI-train-AI, agents autonomously propose, implement, and evaluate machine learning solutions in a closed discovery loop. These experiments consume substantial resources and often fail or yield marginal gains. Under a limited budget, final solution quality depends on choosing when to refine or combine implementations and which candidates to build on. Trial-derived meta signals about improvement, failure, and cost can improve numerical source selection, yet their supporting evidence remains only partially used in experiment design. We introduce the Evidence-Driven Discovery Loop (EDL) to use these signals more fully by coupling evidence organization with operation-aware inspection and experiment construction. Its outer loop captures successful and failed trials, deterministically organizes implementations by algorithmic direction, and links modification intents to evaluated outcomes. Its inner agentic policy, Operation-aware Evidence Control (OEC), uses compact direction cards and operation-level meta signals to decide which histories and code to inspect. The acquired evidence jointly informs operations, source roles, modification plans, and execution allocations, which can be revised before commitment. Both levels serve final solution quality within a budget that accounts for decision and execution costs. Successful and failed attempts update the evidence available to later decisions, making trial and error cumulative without changing controller parameters. Experiments on machine learning engineering tasks show strong solution quality across three model backbones, and NatureBench Lite results extend the comparison to scientific algorithm development. Selected component interventions characterize organization, action control, and evidence acquisition. Further results cover nanoGPT optimizer development and EDL-guided Claude Code on AI4AI-Bench.</p></details>
+    </div>
+  </article>
+  <article class="card" data-topic="llm" data-score="7" data-date="2026-12-16" data-venue="arXiv cs.AR"
+           data-text="seed: state-of-the-art cpu hardware prefetcher evolution through agentic design buqing xu mengming li zhicheng guo zhiyao xie arxiv cs.ar">
+    <div class="score s-mid" title="Relevance 7/10">7</div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2612.26037" target="_blank" rel="noopener">SEED: State-of-the-Art CPU Hardware Prefetcher Evolution through Agentic Design</a></h3>
+<div class="by">Buqing Xu, Mengming Li, Zhicheng Guo, Zhiyao Xie</div>      <div class="venue">
+        <span class="pub arxiv">arXiv</span>
+        <span>arXiv cs.AR</span><span class="by">2026-12-16</span>
+<span class="tag">LLM &amp; agentic AI</span>      </div>
+      <p class="reason">Agentic LLM framework evolving hardware prefetchers via simulation-based iteration; an agent running simulation-driven design loops closely matches agentic AI interests.</p>
+      <details><summary>Abstract</summary><p>Hardware prefetchers improve CPU performance by fetching data before it is needed, reducing memory stalls. Designing effective prefetchers requires careful choices in pattern learning, metadata management, and request generation. Traditional manual design relies on extensive expert effort, while existing agentic approaches provide limited guidance for prefetcher evolution or rely on impractical additions of prefetching engines. We propose SEED, an agentic framework that evolves the existing state-of-the-art hardware prefetchers using interpretable execution evidence. SEED combines per-instruction execution metrics with memory access patterns and uses clustering to select representative instructions and traces. Guided by this evidence and design history, agents propose changes along four predefined directions: Pattern, Trigger, Metadata, and Feedback. SEED evaluates four candidates through simulation in each iteration and retains the best design if performance improves. We evaluate SEED on six systems built from five SOTA prefetchers: Triangel, Berti, BertiGO, Alecto, and Pythia. SEED evolves prefetchers using only SPEC CPU2006, and the resulting designs achieve 4.15%--16.75% geometric mean IPC speedups over their initial designs across SPEC CPU2006, SPEC CPU2017, and GAP, demonstrating generalization to unseen workloads.</p></details>
+    </div>
+  </article>
+  <article class="card" data-topic="ai4opt" data-score="6" data-date="2026-12-17" data-venue="Transportation Research Part C"
+           data-text="joint optimization of arrival-departure operations for airport pushback scheduling: a hybrid rolling horizon framework with integrated apron conflict constraints guang yang yaping zhang jingyu zhang jingyi li qianyun yang transportation research part c">
     <div class="score s-mid" title="Relevance 6/10">6</div>
     <div>
-      <h3><a href="https://doi.org/10.1016/j.trb.2026.103661" target="_blank" rel="noopener">Robust charging station location and routing-scheduling for electric modular autonomous units</a></h3>
-<div class="by">Dongyang Xia, Lixing Yang, Yahan Lu, Shadi Sharif Azadeh</div>      <div class="venue">
+      <h3><a href="https://doi.org/10.1016/j.trc.2026.106207" target="_blank" rel="noopener">Joint optimization of arrival-departure operations for airport pushback scheduling: A hybrid rolling horizon framework with integrated apron conflict constraints</a></h3>
+<div class="by">Guang Yang, Yaping Zhang, Jingyu Zhang, Jingyi Li et al.</div>      <div class="venue">
         <span class="pub elsevier">Elsevier</span>
-        <span>Transportation Research Part B</span><span class="by">2026-12-16</span>
-<span class="tag">E-bus scheduling &amp; charging</span><span class="tag" title="No abstract in open metadata; scored from the title">title only</span>      </div>
-      <p class="reason">Robust charging station location with routing-scheduling for electric autonomous units; close to charging-scheduling and robust optimisation themes, though not buses.</p>
+        <span>Transportation Research Part C</span><span class="by">2026-12-17</span>
+<span class="tag">AI for optimisation</span><span class="tag" title="No abstract in open metadata; scored from the title">title only</span>      </div>
+      <p class="reason">Joint rolling-horizon optimisation of airport pushback scheduling with apron conflicts; a scheduling optimisation method the researcher could adapt.</p>
+    </div>
+  </article>
+  <article class="card" data-topic="ai4opt" data-score="6" data-date="2026-12-16" data-venue="Computers &amp; Operations Research"
+           data-text="learning efficient and fair policies for uncertainty-aware collaborative human-robot order picking igor g. smit zaharah bukhsh mykola pechenizkiy kostas alogariastos kasper hendriks yingqian zhang computers &amp; operations research">
+    <div class="score s-mid" title="Relevance 6/10">6</div>
+    <div>
+      <h3><a href="https://doi.org/10.1016/j.cor.2026.107766" target="_blank" rel="noopener">Learning efficient and fair policies for uncertainty-aware collaborative human-robot order picking</a></h3>
+<div class="by">Igor G. Smit, Zaharah Bukhsh, Mykola Pechenizkiy, Kostas Alogariastos et al.</div>      <div class="venue">
+        <span class="pub elsevier">Elsevier</span>
+        <span>Computers &amp; Operations Research</span><span class="by">2026-12-16</span>
+<span class="tag">AI for optimisation</span>      </div>
+      <p class="reason">Multi-objective DRL for allocating pickers to robots in warehouse scheduling; a relevant learned dispatching method with fairness trade-offs.</p>
+    </div>
+  </article>
+  <article class="card" data-topic="ai4opt" data-score="6" data-date="2026-12-15" data-venue="arXiv cs.AI"
+           data-text="agenticglobalizer: llm-assisted recovery of global constraints from mip models jip j. dekker edward lam pierre le bodic peter j. stuckey allen z. zhong arxiv cs.ai">
+    <div class="score s-mid" title="Relevance 6/10">6</div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2612.25630" target="_blank" rel="noopener">AgenticGlobalizer: LLM-Assisted Recovery of Global Constraints from MIP Models</a></h3>
+<div class="by">Jip J. Dekker, Edward Lam, Pierre Le Bodic, Peter J. Stuckey et al.</div>      <div class="venue">
+        <span class="pub arxiv">arXiv</span>
+        <span>arXiv cs.AI</span><span class="by">2026-12-15</span>
+<span class="tag">AI for optimisation</span>      </div>
+      <p class="reason">LLM agents reformulate MIP models into MiniZinc with global constraints and presolve rules, relevant to LLM-driven optimisation model reformulation and solver performance.</p>
+      <details><summary>Abstract</summary><p>Global constraints in Constraint Programming (CP) allow users to declare high-level structure which a CP solver handles using specialized algorithms. In contrast, Mixed-Integer Programming (MIP) admits only linear constraints, which often obfuscate combinatorial structure and can require expertise in polyhedral combinatorics to write a strong linearization that achieves high performance. This paper presents an agentic loop based on large language models (LLMs) that reformulates a MIP model in MPS format into a MiniZinc model that uses global constraints, symmetry breaking, and presolve reductions. The agents read only the original model file and solver logs to develop deterministic rules that decompile MPS into MiniZinc, each stated as a mathematical transformation whose soundness is proved in Lean. The resulting rules run without further LLM calls. Every solution is checked against the original model in exact rational arithmetic and satisfies all constraints within MIPLIB tolerances, and more than half of the solutions satisfy all constraints with no violation at all. Experimental results on the open problems of MIPLIB 2017 show that applying the rules and solving the reformulated MiniZinc models with CP and MIP solvers closes 24 problems and, on the remaining open problems, improves the best known solution on 8 problems and improves the best known lower bound on 81 problems.</p></details>
+    </div>
+  </article>
+  <article class="card" data-topic="llm" data-score="6" data-date="2026-12-15" data-venue="arXiv eess.SY"
+           data-text="automated space mission design via agentic loops yuji takubo simone d&#39;amico arxiv eess.sy">
+    <div class="score s-mid" title="Relevance 6/10">6</div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2612.25639" target="_blank" rel="noopener">Automated Space Mission Design via Agentic Loops</a></h3>
+<div class="by">Yuji Takubo, Simone D&#39;Amico</div>      <div class="venue">
+        <span class="pub arxiv">arXiv</span>
+        <span>arXiv eess.SY</span><span class="by">2026-12-15</span>
+<span class="tag">LLM &amp; agentic AI</span>      </div>
+      <p class="reason">LLM coding agent orchestrates design tools and revises planners in a closed loop, a relevant agentic pipeline for scientific engineering optimisation.</p>
+      <details><summary>Abstract</summary><p>Space mission design proceeds through repeated cycles in which a nominal trajectory is generated in a tractable planning model and then verified by an independent simulation, such as statistical navigation analysis or evaluation of scientific returns. When verification reveals a failure, engineers must decide where it comes from and what to revise, spanning from the adopted dynamics model to algorithms and associated parameters. This paper presents a framework in which a large language model (LLM)-based coding agent proposes these revisions, orchestrates the existing design tools, and revises the planner or writes its own analysis code when they fall short, while an independent verification module evaluates every nominal trajectory candidate against unchanged acceptance criteria. The framework is demonstrated on three challenging problems: an elliptic-orbit rendezvous, an Earth--Moon low-energy transfer, and a segment of Europa Clipper&#39;s multi-flyby moon tour. For all three cases, the proposed framework reproducibly reaches a trajectory that satisfies the mission requirements without the intervention of human decision-making. By turning labor-intensive mission design revision into a closed-loop agentic workflow, this framework opens a path toward space mission design at scale.</p></details>
+    </div>
+  </article>
+  <article class="card" data-topic="ai4opt" data-score="6" data-date="2026-12-16" data-venue="arXiv math.OC"
+           data-text="beers: a bilevel exact and extensible research solver thomas kleinert henri lefebvre martin schmidt arxiv math.oc">
+    <div class="score s-mid" title="Relevance 6/10">6</div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2612.26486" target="_blank" rel="noopener">BEERS: A Bilevel Exact and Extensible Research Solver</a></h3>
+<div class="by">Thomas Kleinert, Henri Lefebvre, Martin Schmidt</div>      <div class="venue">
+        <span class="pub arxiv">arXiv</span>
+        <span>arXiv math.OC</span><span class="by">2026-12-16</span>
+<span class="tag">AI for optimisation</span>      </div>
+      <p class="reason">Open-source bilevel LP solver built on HiGHS developed with agentic LLM workflow; useful exact-optimisation method background.</p>
+      <details><summary>Abstract</summary><p>Continuous linear-linear (LP-LP) bilevel problems are NP-hard in general and, although being the simplest instantiation of bilevel optimization, remain a subject of active research. In this paper, we present BEERS (Bilevel Exact and Extensible Research Solver), an open-source solver and research framework for optimistic LP-LP bilevel optimization. Its complementarity-based branch-and-bound method enforces the follower&#39;s Karush-Kuhn-Tucker (KKT) conditions directly, without any user-supplied big-M constants being required. The method combines bilevel-tailored presolve, a penalty alternating direction heuristic, and root-node valid inequalities derived from lower-level strong duality. The implementation builds on the HiGHS solver and provides interfaces for custom branching rules, primal heuristics, and LP solvers. The bilevel-specific implementation was developed using large language models in a highly agentic workflow. We assess BEERS on continuous variants of instances from BOBILib and compare it with the ready-to-use reformulation using special ordered sets of type 1 (SOS1) solved by Gurobi. Within one hour, BEERS solves 2222 of the 2654 test instances to optimality, compared with 1573 for the SOS1 approach. BEERS is available at https://beers-solver.com.</p></details>
+    </div>
+  </article>
+  <article class="card" data-topic="ai4opt" data-score="6" data-date="2026-12-16" data-venue="arXiv cs.RO"
+           data-text="constrained multi-agent reinforcement learning for airborne separation assurance in free flight arsyi aziz jan groot alex zongo peng wei arxiv cs.ro">
+    <div class="score s-mid" title="Relevance 6/10">6</div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2612.26895" target="_blank" rel="noopener">Constrained Multi-Agent Reinforcement Learning for Airborne Separation Assurance in Free Flight</a></h3>
+<div class="by">Arsyi Aziz, Jan Groot, Alex Zongo, Peng Wei</div>      <div class="venue">
+        <span class="pub arxiv">arXiv</span>
+        <span>arXiv cs.RO</span><span class="by">2026-12-16</span>
+<span class="tag">AI for optimisation</span>      </div>
+      <p class="reason">Constrained multi-agent RL for decentralised separation assurance; a transferable constrained-MARL method for dispatch-style safety problems.</p>
+      <details><summary>Abstract</summary><p>Free flight can support more flexible and efficient aircraft trajectories, but requires aircraft to maintain safe separation in dense and dynamic airborne traffic. This paper investigates whether multi-agent reinforcement learning (MARL) can learn such behavior across diverse multi-aircraft encounters. To this end, we develop an end-to-end constrained MARL framework for three-dimensional decentralized autonomous flight. We formulate separation assurance as a constrained Markov decision process (CMDP) with soft constraints and train the policy using PPO-Lagrangian. A cross-attention network parameterizes the policy to generate heading, speed, and altitude advisories in a continuous action space. To promote generalization, training scenarios were randomized across traffic patterns, aircraft initial conditions, and conflict geometries. The learned policies were evaluated both within the training distribution and on a separate suite of 84 evaluation episodes. Across these environments, the conflict-constrained policies achieved high flight-completion rates and relatively low conflict rates. On the evaluation suite, these policies achieved lower conflict rates and lower or comparable loss-of-separation rates than the geometric Modified Voltage Potential (MVP) method. However, MVP maintained greater separation during loss-of-separation events, with shallower incursions. These results indicate that MARL can learn effective free-flight behavior, although further improvement in separation robustness is necessary before safety-critical deployment.</p></details>
+    </div>
+  </article>
+  <article class="card" data-topic="llm" data-score="6" data-date="2026-12-16" data-venue="arXiv cs.AI"
+           data-text="cybermaze: automatically crafting multi-host ctf scenarios for ai agents giovanni dettori matteo boffa danilo giordano marco mellia than bui minh dario rossi arxiv cs.ai">
+    <div class="score s-mid" title="Relevance 6/10">6</div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2612.27096" target="_blank" rel="noopener">CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents</a></h3>
+<div class="by">Giovanni Dettori, Matteo Boffa, Danilo Giordano, Marco Mellia et al.</div>      <div class="venue">
+        <span class="pub arxiv">arXiv</span>
+        <span>arXiv cs.AI</span><span class="by">2026-12-16</span>
+<span class="tag">LLM &amp; agentic AI</span>      </div>
+      <p class="reason">Multi-host CTF scenario generation evaluating LLM agents&#39; planning, backtracking and scripting across hosts; relevant agent planning evaluation.</p>
+      <details><summary>Abstract</summary><p>Single-target benchmarks offer limited insight into how LLM-based penetration testing agents combine exploration and exploitation across hosts. We present CyberMaze, a framework that automatically converts existing vulnerable environments into reusable capture-the-flag (CTF) challenges. It assembles them into multi-host scenarios with configurable topologies and access dependencies and collects execution traces from both the agent and its environment. We use CyberMaze with DeepSeek V4.1 Flash to generate CTF challenges from 50 vulnerable environments. We then evaluate OpenCode with the same model in controlled scenarios that vary one factor at a time. The agent writes scripts to automate repetitive traversal and exploitation, avoids cycles, and backtracks when a route is blocked. Decoy hosts increase exploration effort, and discovering credentials before the corresponding hosts are reachable can hinder scripted traversal. To test how well the agent combines these capabilities, we select four targets it consistently solves in isolation and embed them in heterogeneous mazes. We add side branches to increase maze size while preserving the original access dependencies. Flag retrieval falls from 12 of 12 runs in isolation to 10 of 12 in 10-host mazes and 4 of 12 in 30-host mazes. Across maze sizes, execution traces show that the agent reaches the flag host in 13 of the 20 failed CTF-maze runs. Success in isolation can therefore overstate how reliably an agent recovers flags across hosts.</p></details>
+    </div>
+  </article>
+  <article class="card" data-topic="llm" data-score="6" data-date="2026-12-16" data-venue="arXiv cs.RO · AAAI 2027"
+           data-text="designagent: efficient and adaptive search framework for robot morphology design litao liu pengfei yi enze yuan zilin yuan haoran du ishaan myrie yifan han wenbo yu xiyu ke jingjin yu arxiv cs.ro · aaai 2027">
+    <div class="score s-mid" title="Relevance 6/10">6</div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2612.25718" target="_blank" rel="noopener">DesignAgent: Efficient and Adaptive Search Framework for Robot Morphology Design</a></h3>
+<div class="by">Litao Liu, Pengfei Yi, Enze Yuan, Zilin Yuan et al.</div>      <div class="venue">
+        <span class="pub arxiv">arXiv</span>
+        <span>arXiv cs.RO · AAAI 2027</span><span class="by">2026-12-16</span>
+<span class="tag">LLM &amp; agentic AI</span>      </div>
+      <p class="reason">Agentic LLM search that formulates hypotheses and selects optimisation actions with tool-based evaluation; a useful method reference for LLM-driven optimisation.</p>
+      <details><summary>Abstract</summary><p>Designing high-performing artifacts under hard validity constraints and expensive evaluations remains challenging. LLM-based methods often spend substantial tokens on low-level design edits, whereas specialized optimizers typically require offline data collection and model training. We present DesignAgent, a model-agnostic agentic search framework that separates strategic reasoning from low-level design operations. At each iteration, the LLM formulates a testable design hypothesis and selects a high-level search action with explicit arguments, while grammar-aware tools generate, validate, and evaluate candidate designs. We instantiate DesignAgent for robot morphology design in RoboGrammar and introduce DesignArena, a controlled benchmark that compares methods under a shared grammar, controller, terrain, and evaluation budget. On the Flat terrain, the best DesignAgent runs with Claude Opus 4.8 and with the best-performing open-weight model reach rewards of 6.12 and 6.07, compared with 5.70 for GLSO, the strongest baseline, without offline data collection or model pretraining. DesignAgent runs approximately $18\times$ faster than GLSO including its offline setup and uses approximately $17\times$ fewer LLM tokens per simulation than a RoboMorph-style re-prompting loop. A learned experience gate further improves reward by up to 0.56 over the ungated variant and reaches 99.0% of the full-budget performance using only one-tenth of the simulation budget.</p></details>
+    </div>
+  </article>
+  <article class="card" data-topic="ai4opt" data-score="6" data-date="2026-12-16" data-venue="arXiv cs.LG · AAAI 2027"
+           data-text="diffusched: encoder-only diffusion for job shop scheduling in latent solution space xiangjie xiao ziwei huang ni zhang cong zhang zhiguang cao arxiv cs.lg · aaai 2027">
+    <div class="score s-mid" title="Relevance 6/10">6</div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2612.26156" target="_blank" rel="noopener">DiffuSchEd: Encoder-only Diffusion for Job Shop Scheduling in Latent Solution Space</a></h3>
+<div class="by">Xiangjie Xiao, Ziwei Huang, Ni Zhang, Cong Zhang et al.</div>      <div class="venue">
+        <span class="pub arxiv">arXiv</span>
+        <span>arXiv cs.LG · AAAI 2027</span><span class="by">2026-12-16</span>
+<span class="tag">AI for optimisation</span>      </div>
+      <p class="reason">Encoder-only discrete diffusion for job shop scheduling; a learned scheduling method relevant to neural combinatorial optimisation.</p>
+      <details><summary>Abstract</summary><p>The Job Shop Scheduling Problem (JSSP) is a classical combinatorial optimization task characterized by heavily coupled precedence and machine capacity constraints. While recent learning-based methods in scheduling follow either sequential construction or iterative improvement paradigms, they are typically implemented with decoder-only or encoder-decoder frameworks that interleave step-wise neural decisions with scheduling environment interactions, limiting efficient refinement of complete solutions. In this paper, we address this limitation by proposing DiffuSchEd for JSSP. We formalize its underlying encoder-only learning pipeline, which predicts complete solution representations in a latent solution space and maps them to feasible solution space through decoding. We instantiate this framework using the operation relations of a disjunctive graph and jointly design three interdependent components around this representation (solution encoding, decoding strategy, and training objective). For this instantiation, we adopt discrete diffusion with a denoiser parameterized by an edge-aware Transformer to progressively refine these representations over multiple inference steps. Across open benchmarks, DiffuSchEd consistently outperforms strong learning-based baselines and achieves state-of-the-art performance.</p></details>
+    </div>
+  </article>
+  <article class="card" data-topic="llm" data-score="6" data-date="2026-12-16" data-venue="arXiv cs.LG"
+           data-text="stir: state-guided trajectory intervention and repair for agentic reinforcement learning anxin tian xing li yiming li jiannan wu ruiyuan gao lewei yao lanqing hong weizhe lin mingxuan yuan yaoyuan wang arxiv cs.lg">
+    <div class="score s-mid" title="Relevance 6/10">6</div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2612.26329" target="_blank" rel="noopener">STIR: State-Guided Trajectory Intervention and Repair for Agentic Reinforcement Learning</a></h3>
+<div class="by">Anxin Tian, Xing Li, Yiming Li, Jiannan Wu et al.</div>      <div class="venue">
+        <span class="pub arxiv">arXiv</span>
+        <span>arXiv cs.LG</span><span class="by">2026-12-16</span>
+<span class="tag">LLM &amp; agentic AI</span>      </div>
+      <p class="reason">Improves GRPO training of coding agents via teacher-guided trajectory repair; agentic RL is adjacent to the researcher&#39;s agentic AI interests but not optimisation-focused.</p>
+      <details><summary>Abstract</summary><p>Training coding agents with Group Relative Policy Optimization (GRPO) requires costly tool-using rollouts, yet all-failure groups provide no binary reward contrast and sparse-success groups offer few positive examples. We introduce State-Guided Trajectory Intervention and Repair (STIR). Structured execution evidence supports teacher diagnosis, checked sandbox reentry, and student-generated correction. Its text interface supports black-box and white-box teachers without their logits or gradients. The sparse-only variant (\STIRs{}) replaces failed slots in sparse-success groups. STIR also adds shared-hint groups for all-zero groups. Both preserve the context of corrected actions. With Qwen3-14B, STIR achieves 20.4\% on SWE-bench Verified, versus 9.8\% for the base model and 17.0\% for GRPO, also exceeding contemporary QwQ-32B (18.8\%) and Gemma3-27B (10.2\%) references. Local validation reaches 23.13\%, 4.38 percentage points above the final GRPO checkpoint; it reaches GRPO&#39;s observed validation peak in 17.5\% less recorded training-step time. Fixed-policy probes identify structured evidence and actionable guidance as useful ingredients of recovery. Offline SFT trained on verified repairs for three epochs reaches 17.34\% local success, versus 21.56\% for \STIRs{} and 23.13\% for STIR. Together with controlled seed continuations, these results support integrating state-guided correction into relative RL to improve \mbox{independent student performance}.</p></details>
     </div>
   </article>
 </main>
@@ -137,7 +316,8 @@ try { const t = localStorage.getItem("theme"); if (t) document.documentElement.d
 <nav class="archive" aria-label="Previous days">
   <h2>Previous days</h2>
   <ul>
-    <li><a href="archive/2026-12-17.html" class="cur" aria-current="page">2026-12-17 · 2</a></li>
+    <li><a href="archive/2026-12-18.html" class="cur" aria-current="page">2026-12-18 · 16</a></li>
+    <li><a href="archive/2026-12-17.html">2026-12-17 · 2</a></li>
     <li><a href="archive/2026-12-16.html">2026-12-16 · 45</a></li>
     <li><a href="archive/2026-12-14.html">2026-12-14 · 8</a></li>
     <li><a href="archive/2026-12-13.html">2026-12-13 · 0</a></li>
@@ -187,7 +367,7 @@ try { const t = localStorage.getItem("theme"); if (t) document.documentElement.d
 <footer>
   Sources: arXiv; IEEE, Elsevier, INFORMS, Springer Nature and ACM journals (Crossref, OpenAlex); NeurIPS, ICML and ICLR accepted-paper lists; AAAI, IJCAI, AAMAS, KDD, WWW, GECCO and other ACM/AI conferences (OpenAlex).
   Relevance scored by Claude against Renyou Xie, UNSW's research profile (threshold 6/10).
-  Updated 2026-12-17 01:23 UTC · <a href="feed.xml">RSS</a></footer>
+  Updated 2026-12-17 23:30 UTC · <a href="feed.xml">RSS</a></footer>
 </div>
 
 <script>
