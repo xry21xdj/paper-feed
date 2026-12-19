@@ -1,0 +1,370 @@
+{
+ "date": "2026-12-20",
+ "fetched": 25798,
+ "sources": {
+  "arXiv": 281,
+  "Transportation Research Part B": 1,
+  "Transportation Research Part C": 10,
+  "Transportation Research Part D": 10,
+  "Transportation Research Part E": 5,
+  "Applied Energy": 29,
+  "European Journal of Operational Research": 3,
+  "Computers & Operations Research": 1,
+  "eTransportation": 1,
+  "IEEE Trans. Intelligent Transportation Systems": 0,
+  "IEEE Trans. Smart Grid": 0,
+  "IEEE Trans. Transportation Electrification": 4,
+  "IEEE Trans. Power Systems": 2,
+  "Transportation Science": 0,
+  "Operations Research": 0,
+  "INFORMS Journal on Computing": 1,
+  "Nature Energy": 0,
+  "Nature Communications": 148,
+  "Public Transport": 0,
+  "OR Spectrum": 0,
+  "Transportation": 0,
+  "ACM Trans. Intelligent Systems and Technology": 4,
+  "ACM Trans. Evolutionary Learning and Optimization": 1,
+  "ACM Trans. Knowledge Discovery from Data": 1,
+  "ACM Trans. Spatial Algorithms and Systems": 0,
+  "ACM Trans. Cyber-Physical Systems": 3,
+  "ACM Trans. Autonomous and Adaptive Systems": 1,
+  "ACM Trans. Modeling and Computer Simulation": 0,
+  "ACM Journal on Autonomous Transportation Systems": 0,
+  "ACM Computing Surveys": 5,
+  "NeurIPS (paper list)": 9273,
+  "ICML (paper list)": 6797,
+  "ICLR (paper list)": 5691,
+  "NeurIPS": 0,
+  "AAAI": 780,
+  "IJCAI": 152,
+  "AAMAS": 324,
+  "ICAPS": 29,
+  "ACM GECCO": 33,
+  "ACL": 680,
+  "EMNLP": 816,
+  "ACM KDD": 335,
+  "ACM WWW": 166,
+  "ACM CIKM": 167,
+  "ACM SIGSPATIAL": 0,
+  "IEEE ITSC": 0,
+  "ACM e-Energy": 18,
+  "ACM BuildSys": 16,
+  "ACM/IEEE ICCPS": 10
+ },
+ "papers": [
+  {
+   "id": "doi:10.1016/j.apenergy.2026.129546",
+   "title": "A holistic agent-based analysis of V2X charging strategies: Economics, substation loading, and battery usage patterns",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129546",
+   "venue": "Applied Energy",
+   "publisher": "Elsevier",
+   "date": "2026-12-18",
+   "authors": [
+    "Sermisha Narayana",
+    "Dominik Husarek",
+    "Benedikt Schroeder",
+    "Martin Cornejo"
+   ],
+   "abstract": "The growing adoption of Battery Electric Vehicles (BEVs) is expected to increase electricity demand on regional distribution grids. Leveraging BEV flexibility can help accommodate this demand while providing economic benefits for BEV owners. This study compares two Vehicle-to-X (V2X) charging strategies aligned with current European and German regulatory frameworks: system-level Frequency Containment Reserve (FCR) market participation through aggregation, and local energy sharing modeled as Vehicle-to-Home Peer-to-Peer (V2home-P2P). Both strategies are evaluated regarding operational cost, low voltage substation loading, and BEV battery usage patterns. The analysis is conducted using a generalizable agent-based modeling framework representing BEVs, households, substations, charging points, and an EV aggregator for the town of Schutterwald in Germany. Results show strong seasonal dependency and a clear economic-technical trade-off. In winter, Frequency Containment Reserve (FCR) participation reduces net charging expenditures by 37% compared to V2home-P2P and by 57% compared to uncoordinated charging. In summer, V2home-P2P reduces expenditures by 52% compared to FCR by maximizing local photovoltaic self-consumption. However, V2home-P2P increases battery cycling to 1.9 times that of uncoordinated charging (versus 1.4 times for FCR) and doubles V2X operating hours. For grid planning, V2X strategies reduce peak loading at mixed and non-residential substations by up to 24%, but can trigger overloading at residential substations with high charger density. Furthermore, under grid-aware operation, load curtailment to prevent overloading causes up to 11.5% unmet FCR activation energy, revealing a conflict between system-level market commitments and local grid constraints.",
+   "topics": [
+    "grid"
+   ],
+   "keyword_hits": 2,
+   "score": 8,
+   "topic": "grid",
+   "reason": "Agent-based comparison of V2X charging strategies on substation loading and battery cycling, directly addressing transport-grid integration and aggregator flexibility.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "doi:10.1016/j.cor.2026.107779",
+   "title": "Adaptive decision intelligence for port seaside operations under Uncertainty: Multi-Agent reinforcement learning toward integrated tugboat scheduling and berth allocation",
+   "url": "https://doi.org/10.1016/j.cor.2026.107779",
+   "venue": "Computers & Operations Research",
+   "publisher": "Elsevier",
+   "date": "2026-12-19",
+   "authors": [
+    "Mingkai Zou",
+    "Yaqiong Lv",
+    "Hao Yu",
+    "Jialun Liu"
+   ],
+   "abstract": "",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 1,
+   "score": 8,
+   "topic": "ai4opt",
+   "reason": "Multi-agent reinforcement learning for integrated tugboat scheduling and berth allocation under uncertainty; close to scheduling and RL-for-dispatch interests.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "doi:10.1016/j.tre.2026.105458",
+   "title": "Optimizing value-weighted continuous utility in electric vehicle routing: balancing cost and customer heterogeneity with multiple time windows",
+   "url": "https://doi.org/10.1016/j.tre.2026.105458",
+   "venue": "Transportation Research Part E",
+   "publisher": "Elsevier",
+   "date": "2026-12-19",
+   "authors": [
+    "Huai Tian",
+    "Wenzhu Liao"
+   ],
+   "abstract": "",
+   "topics": [],
+   "keyword_hits": 0,
+   "score": 7,
+   "topic": "ebus",
+   "reason": "Electric vehicle routing with time windows and value-weighted utility; an EV routing optimisation problem close to the researcher's E-VSP-style work.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "doi:10.1145/3770855.3816475",
+   "title": "Building Reliable Industrial Agents with MCP: A Hands-on AssetOpsBench Tutorial for AI-Driven Operations",
+   "url": "https://doi.org/10.1145/3770855.3816475",
+   "venue": "ACM KDD 2026",
+   "publisher": "Conference",
+   "date": "2026-08-08",
+   "authors": [
+    "Dhaval Patel",
+    "Chathurangi Shyalika",
+    "Shuxin Lin",
+    "Prateek Biswas"
+   ],
+   "abstract": "As Large Language Model (LLM) agents transition from general-purpose assistants to specialized enterprise tools, grounding them in industrial reality remains a significant challenge. To address this, we developed AssetOpsBench, a comprehensive framework for the lifecycle of AI agents in Industrial Asset Operations and Maintenance, built around the Model Context Protocol (MCP) as the standard for connecting agents to complex enterprise data silos. In this hands-on tutorial, participants will learn to build reliable industrial agents using MCP and AssetOpsBench. The session is divided into two parts. In the first part, we dive into an end to end MCP grounded agent pipeline that connects specialized MCP servers to high velocity industrial data including time series telemetry, IoT streams, failure mode records, and work order histories while orchestrating workflows with Plan Execute and Reflexion planners. In the second part, we unlock predictive analytics such as anomaly detection and Remaining Useful Life (RUL) prediction within agentic workflows, assess agent reliability through multi-dimensional evaluation, and ground agents against physical constraints. Whether for researchers or practitioners, this tutorial provides the foundations for building auditable, production-grade agents for Industry 4.0. AssetOpsBench is accessible at: https://github.com/IBM/AssetOpsBench.",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 6,
+   "score": 6,
+   "topic": "llm",
+   "reason": "Tutorial on building reliable LLM agents with MCP for industrial asset operations, including planners and reliability evaluation; adjacent to agentic AI interests but not transport-specific.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "doi:10.1145/3872974",
+   "title": "CaveAgent: Transforming LLMs into Stateful Runtime Operators",
+   "url": "https://doi.org/10.1145/3872974",
+   "venue": "ACM Trans. Intelligent Systems and Technology",
+   "publisher": "ACM",
+   "date": "2026-12-19",
+   "authors": [
+    "Maohao Ran",
+    "Zhenglin Wan",
+    "Cooper Lin",
+    "Yanting Zhang",
+    "Hongyu Xin",
+    "Hongwei Fan",
+    "Yibo Xu",
+    "Beier Luo",
+    "Chendong Ma",
+    "Yusen Huang",
+    "Dailing Jiang",
+    "Wangbo Zhao",
+    "Lang Feng",
+    "Fuchao Yang",
+    "Jianbo Deng",
+    "Sirui Han",
+    "Yang You",
+    "Bo An",
+    "Yike Guo",
+    "Jun Song"
+   ],
+   "abstract": "LLM-based agents remain constrained by text-centric tool-use paradigms that struggle with long-horizon tasks due to fragile multi-turn dependencies and context drift. We present CaveAgent, a framework that shifts LLM tool use from “LLM-as-Text-Generator” to “LLM-as-Runtime-Operator.” CaveAgent pairs a semantic stream for reasoning with a runtime stream backed by a persistent Python environment, which holds the state: complex Python objects (e.g., DataFrames) are injected and retrieved and persist across turns as high-fidelity external memory. A skill layer extends the Agent Skills standard with executable functions and typed objects, and the inspectable runtime lets the state an agent produces be checked programmatically. Across six LLMs, CaveAgent improves success in 11 of 12 settings on Tau \\({}^{2}\\) -bench (up to +13.5 percentage points on retail tasks, where the largest gains survive task-level paired intervals), and under it the three open-source models reach 94.0–94.7% on the Berkeley Function Calling Leaderboard. In a four-model token-efficiency study it has the lowest token cost per completed turn on every model (JSON function calling costs 1.10–1.66 \\(\\times\\) as much and makes more LLM calls), and a capability-matched ablation locates the gain in how results cross the runtime boundary: agents that return results as text fail on all 468 runs whose estimated answer exceeds the output limit, whereas CaveAgent does not collapse. With every handoff medium given the same information, objects passed between agents by reference or by file stayed intact through eight handoffs in 8 or 9 of 9 runs on the two stronger models, whereas objects passed as text did so in at most 3, often undetected by the final answer.",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 4,
+   "score": 6,
+   "topic": "llm",
+   "reason": "Stateful runtime for LLM agents running Python state and tool use; general agentic-AI method relevant to agent workflows, though not optimisation or transport.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "doi:10.1016/j.trc.2026.106229",
+   "title": "The impact of shared autonomous vehicles in microtransit systems: A case study in Atlanta",
+   "url": "https://doi.org/10.1016/j.trc.2026.106229",
+   "venue": "Transportation Research Part C",
+   "publisher": "Elsevier",
+   "date": "2026-12-19",
+   "authors": [
+    "Jason Lu",
+    "Tejas Santanam",
+    "Hongzhao Guan",
+    "Connor Riley",
+    "Meen-Sung Kim",
+    "Anthony Trasatti",
+    "Neda Masoud",
+    "Pascal Van Hentenryck"
+   ],
+   "abstract": "",
+   "topics": [],
+   "keyword_hits": 0,
+   "score": 4,
+   "topic": "sim",
+   "reason": "Shared autonomous vehicles in microtransit via a case study; fleet operations are adjacent but no electrification or optimisation method is indicated.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "doi:10.1016/j.etran.2026.100669",
+   "title": "Bridging the sim-to-real gap in P2D parameter identification by learning similarities and differences between samples",
+   "url": "https://doi.org/10.1016/j.etran.2026.100669",
+   "venue": "eTransportation",
+   "publisher": "Elsevier",
+   "date": "2026-12-19",
+   "authors": [
+    "Kwanwoong Yoon",
+    "Huiyong Chun",
+    "Kwangrae Kim",
+    "Hyeonjang Pyeon",
+    "Jungsoo Kim",
+    "Kwanghum Park",
+    "Jangwoo Lee",
+    "Soohee Han"
+   ],
+   "abstract": "",
+   "topics": [],
+   "keyword_hits": 0,
+   "score": 3,
+   "topic": "sim",
+   "reason": "Parameter identification for pseudo-2D battery models; battery modelling and calibration are adjacent to the simulation work but battery-chemistry focused.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "doi:10.1016/j.trc.2026.106226",
+   "title": "How control transitions shape traffic throughput under partial automation: An analytical semi-Markov framework",
+   "url": "https://doi.org/10.1016/j.trc.2026.106226",
+   "venue": "Transportation Research Part C",
+   "publisher": "Elsevier",
+   "date": "2026-12-19",
+   "authors": [
+    "Zihao Li",
+    "Fan Pu",
+    "Soyoung Ahn",
+    "Yang Zhou"
+   ],
+   "abstract": "",
+   "topics": [],
+   "keyword_hits": 0,
+   "score": 3,
+   "topic": "sim",
+   "reason": "Analytical semi-Markov framework for traffic throughput under partial automation; traffic flow theory, only loosely related to bus operations.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "doi:10.1145/3799682.3840260",
+   "title": "SAGE: A Guardrailed LLM Tutoring System with Scaffolded Self-Regulated Learning for Adult Education",
+   "url": "https://doi.org/10.1145/3799682.3840260",
+   "venue": "ACM CIKM 2026",
+   "publisher": "Conference",
+   "date": "2026-11-06",
+   "authors": [
+    "Kwan Hui Lim",
+    "Jing Ren",
+    "Yimiao Zhang",
+    "Stefanie Yen Leng Chye",
+    "Amy Wong"
+   ],
+   "abstract": "We present SAGE (Scaffolded, Audited, Guided Education), a deployable guardrailed LLM tutoring system for adult learners. Left unrestricted, chat assistants often hand over the answer, which can improve in-the-moment performance but may erode the self-regulation that supports durable learning. SAGE wraps a commercial LLM in interface-level guardrails that require learners to engage before the model answers: a lightweight intent classifier routes each turn to one of three self-regulated-learning scaffolds (write-your-approach-first, paraphrase-before-proceeding, attempt-before-reveal), so a request to ''just give me the answer'' is held behind a guided step rather than answered outright. As a secondary safeguard, an online counterfactual fairness audit checks whether the guardrailed tutor responds differently across age band, language dominance, prior education, and digital fluency, while an agentic rectifier regenerates any flagged turn; a pseudonymous interaction log supports per-cohort analytics. The demonstration runs the same business-education prompt through an unrestricted LLM and through SAGE side by side, allowing an attendee to watch the scaffold gate hold the answer, then exercise the counterfactual swap, inspect the per-attribute audit panel, and trigger the rectifier. The system is open-source and available at https://github.com/kwanhui/public-llmLearnFair-CIKM2026 to allow other groups to deploy and audit their own scaffolds.",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 2,
+   "score": 3,
+   "topic": "llm",
+   "reason": "Guardrailed LLM tutoring system for adult learners; agentic rectifier is tangential, with no planning, optimisation or transport link.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "doi:10.1016/j.trd.2026.105786",
+   "title": "A dynamic urban mobility framework for temporal amplification of compound flood risk",
+   "url": "https://doi.org/10.1016/j.trd.2026.105786",
+   "venue": "Transportation Research Part D",
+   "publisher": "Elsevier",
+   "date": "2026-12-19",
+   "authors": [
+    "Tri Atmaja",
+    "Duu-Jong Lee"
+   ],
+   "abstract": "",
+   "topics": [],
+   "keyword_hits": 0,
+   "score": 2,
+   "topic": "grid",
+   "reason": "Urban mobility framework for compound flood risk; transport-adjacent but not about electrification, scheduling or the grid.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "doi:10.1145/3875427",
+   "title": "Event-Centric Knowledge Graphs for Culturally-Aware Cross-Lingual Story Generation",
+   "url": "https://doi.org/10.1145/3875427",
+   "venue": "ACM Trans. Intelligent Systems and Technology",
+   "publisher": "ACM",
+   "date": "2026-12-18",
+   "authors": [
+    "Chaitanya Kirti",
+    "Ashish Anand",
+    "Prithwijit Guha"
+   ],
+   "abstract": "Large language models are capable of generating fluent and coherent narratives but lack mechanisms for explicitly controlling event structure. Such structural control is particularly important for culturally grounded educational storytelling, where narrative organization must align with pedagogical and cultural expectations. We propose an event-centric knowledge graph framework, restricted to event nodes and their temporal and causal relations, that extracts narrative patterns directly from published children's literature and uses them to guide controllable story generation. We examine 400 stories (200 English, 200 Hindi) from the Vrittanta corpus, an event-annotated collection of children's stories written in English and Hindi. We identify systematic cross-lingual differences in event distributions and transition patterns. For instance, Hindi stories emphasize communication and life events, whereas English stories emphasize daily activities. Despite these differences, both languages exhibit shared macro-level structural regularities. We use the corpus-based knowledge graphs as structural constraints. This substantially improves the alignment of generated stories with real narrative structure. For English, the KL-divergence of the generated events from actual distributions decreases from 0.4756 to 0.005, a 101-fold improvement when compared to unconstrained generation. For Hindi, the KL-divergence decreases from 0.4693 to 0.0122, a 38-fold improvement. The generated stories correlate highly with actual narrative transitions ( \\(r\\) =0.843 English; \\(r\\) =0.679 Hindi, \\(p\\) ¡0.001) and achieve high template fidelity (64% English; 62.3% Hindi). Human evaluation shows improved coherence (4.4 vs. 3.6) and reduced hallucinations (7% vs. 22%) compared to unconstrained generation, while maintaining fluency. These results demonstrate that empirically derived structural constraints enhance controllability without degrading quality and adapt to language-specific narrative conventions. The framework provides a corpus-scalable approach for culturally aware multilingual story generation. The source code and the dataset are publicly available at https://github.com/chaitanyakirti/EventKG .",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 2,
+   "score": 1,
+   "topic": "llm",
+   "reason": "Event knowledge graphs guiding story generation for children's literature; creative text generation with no relevance to transport or optimisation.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "doi:10.1038/s41467-026-81103-5",
+   "title": "History-aware text representations for polymer property prediction from literature-derived records",
+   "url": "https://doi.org/10.1038/s41467-026-81103-5",
+   "venue": "Nature Communications",
+   "publisher": "Springer Nature",
+   "date": "2026-12-18",
+   "authors": [
+    "Hetao Huang",
+    "Haifan Zhou",
+    "Cheng Zeng",
+    "Tayirjan Taylor Isimjan",
+    "Hanyu Gao",
+    "Bangban Zhu",
+    "Xingfen Huang",
+    "Wen-Jun Wang",
+    "Bo-Geng Li",
+    "Pingwei Liu"
+   ],
+   "abstract": "Macroscopic polymer properties are shaped not only by repeat-unit chemistry but also by how polymers are synthesized, processed and formulated. Yet most polymer machine-learning pipelines rely on structure-only encoders that reduce each material to a repeat-unit representation. We introduce Holistic History-aware Text (HHT), which represents polymer composition, synthesis routes and processing conditions as natural-language descriptions. A frozen pretrained large language model embeds these descriptions, and a lightweight regression head predicts properties. HHT distinguishes samples that share monomer chemistry but differ in synthesis or processing history and accommodates complex formulations for which a canonical repeat-unit representation is unavailable. Using this representation, we curate 8,831 records from 1,277 papers covering glass transition temperature, melting temperature, Young’s modulus, ultimate tensile strength, dielectric constant and refractive index. Evaluation on these datasets shows that HHT improves predictive performance on average across the six properties, extending structure–processing–property learning to heterogeneous literature-derived records.",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 2,
+   "score": 1,
+   "topic": "llm",
+   "reason": "LLM embeddings for polymer property regression; no agentic or optimisation component and outside the researcher's transport interests.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "doi:10.1016/j.trd.2026.105714",
+   "title": "Predicting high turtle-presence zones along road networks to inform mitigation priorities",
+   "url": "https://doi.org/10.1016/j.trd.2026.105714",
+   "venue": "Transportation Research Part D",
+   "publisher": "Elsevier",
+   "date": "2026-12-19",
+   "authors": [
+    "Steffy Velosa",
+    "Cassidy MacDonald",
+    "Benjamin Brunen",
+    "Jochen A.G. Jaeger"
+   ],
+   "abstract": "",
+   "topics": [],
+   "keyword_hits": 0,
+   "score": 1,
+   "topic": "sim",
+   "reason": "Predicting turtle-presence zones along roads for wildlife mitigation; ecological transport topic with no relevance to the researcher's work.",
+   "scored_by": "llm"
+  }
+ ]
+}

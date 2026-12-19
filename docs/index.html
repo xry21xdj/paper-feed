@@ -92,13 +92,13 @@ try { const t = localStorage.getItem("theme"); if (t) document.documentElement.d
 </header>
 
 <div class="daybar">
-  <h2>Today · 2026-12-19</h2>
-  <span class="meta">10 relevant of 103 screened · 25974 new papers fetched</span>
+  <h2>Today · 2026-12-20</h2>
+  <span class="meta">5 relevant of 13 screened · 25798 new papers fetched</span>
 </div>
 
 <div class="controls" role="group" aria-label="Filters">
-  <button class="chip" type="button" data-topic="" aria-pressed="true">All<span class="n">10</span></button>
-<button class="chip" type="button" data-topic="llm" aria-pressed="false">LLM &amp; agentic AI<span class="n">4</span></button><button class="chip" type="button" data-topic="ai4opt" aria-pressed="false">AI for optimisation<span class="n">5</span></button><button class="chip" type="button" data-topic="grid" aria-pressed="false">Transport-grid integration<span class="n">1</span></button>  <input id="q" type="search" placeholder="Search title, author, venue…" aria-label="Search">
+  <button class="chip" type="button" data-topic="" aria-pressed="true">All<span class="n">5</span></button>
+<button class="chip" type="button" data-topic="ebus" aria-pressed="false">E-bus scheduling &amp; charging<span class="n">1</span></button><button class="chip" type="button" data-topic="llm" aria-pressed="false">LLM &amp; agentic AI<span class="n">2</span></button><button class="chip" type="button" data-topic="ai4opt" aria-pressed="false">AI for optimisation<span class="n">1</span></button><button class="chip" type="button" data-topic="grid" aria-pressed="false">Transport-grid integration<span class="n">1</span></button>  <input id="q" type="search" placeholder="Search title, author, venue…" aria-label="Search">
   <select id="sort" aria-label="Sort">
     <option value="score">By relevance</option>
     <option value="date">By date</option>
@@ -107,134 +107,64 @@ try { const t = localStorage.getItem("theme"); if (t) document.documentElement.d
 </div>
 
 <main id="list">
-  <article class="card" data-topic="ai4opt" data-score="8" data-date="2026-12-17" data-venue="arXiv cs.MA"
-           data-text="autoggo: llm-driven auto discovery of guidance graph for lifelong multi-agent path finding yulun zhang yimin tang erdem bıyık sven koenig jiaoyang li arxiv cs.ma">
+  <article class="card" data-topic="grid" data-score="8" data-date="2026-12-18" data-venue="Applied Energy"
+           data-text="a holistic agent-based analysis of v2x charging strategies: economics, substation loading, and battery usage patterns sermisha narayana dominik husarek benedikt schroeder martin cornejo applied energy">
     <div class="score s-hi" title="Relevance 8/10">8</div>
     <div>
-      <h3><a href="https://arxiv.org/abs/2612.27881" target="_blank" rel="noopener">AutoGGO: LLM-Driven Auto Discovery of Guidance Graph for Lifelong Multi-Agent Path Finding</a></h3>
-<div class="by">Yulun Zhang, Yimin Tang, Erdem Bıyık, Sven Koenig et al.</div>      <div class="venue">
-        <span class="pub arxiv">arXiv</span>
-        <span>arXiv cs.MA</span><span class="by">2026-12-17</span>
-<span class="tag">AI for optimisation</span>      </div>
-      <p class="reason">LLMs discover guidance graph optimisation methods for lifelong MAPF with simulation feedback; directly LLM-driven algorithm design for routing-scheduling.</p>
-      <details><summary>Abstract</summary><p>Multi-Agent Path Finding (MAPF) seeks collision-free paths from agents&#39; starts to their goals. Lifelong MAPF (LMAPF) continuously assigns agents new goals upon reaching their current ones. Prior work shows that optimizing a \emph{guidance graph} can mitigate congestion and improve throughput, measured in goals reached per timestep. A guidance graph is a directed weighted graph encoding moves in both directions and waits, with edge weights specifying action costs. Existing Guidance Graph Optimization (GGO) methods use evolutionary algorithms (EAs), treating the multi-robot system as a black box and optimizing edge weights through random mutation to maximize throughput. However, EA struggles in high dimensions, and optimized graphs lack explainability. We investigate large language models (LLMs) for automatically generating guidance graphs and ask three questions. (1) Can LLMs understand GGO and discover novel GGO methods that outperform the state of the art? (2) Can these methods transfer zero-shot to unseen larger graphs with similar topology? (3) Can LLMs discover explainable GGO methods that inform future GGO and LMAPF research? We present AutoGGO, a framework using LLMs to discover and test GGO methods that construct guidance graphs directly or iteratively refine them using LMAPF simulation feedback. The best LLM-discovered guidance graphs improve throughput over the state of the art on five of six maps, by up to 36.5\%. One discovered warehouse method generalizes to larger warehouses with similar layouts, improving throughput by up to 24.0\% over the state of the art. We summarize and discuss the key insights discovered by LLMs while designing these methods.</p></details>
-    </div>
-  </article>
-  <article class="card" data-topic="ai4opt" data-score="7" data-date="2026-12-16" data-venue="arXiv cs.AI"
-           data-text="refit: llm-driven adaptation of mapf algorithms to new agent models eyal weiss yulun zhang philip huang he jiang jiaoyang li arxiv cs.ai">
-    <div class="score s-mid" title="Relevance 7/10">7</div>
-    <div>
-      <h3><a href="https://arxiv.org/abs/2612.27557" target="_blank" rel="noopener">Refit: LLM-Driven Adaptation of MAPF Algorithms to New Agent Models</a></h3>
-<div class="by">Eyal Weiss, Yulun Zhang, Philip Huang, He Jiang et al.</div>      <div class="venue">
-        <span class="pub arxiv">arXiv</span>
-        <span>arXiv cs.AI</span><span class="by">2026-12-16</span>
-<span class="tag">AI for optimisation</span>      </div>
-      <p class="reason">LLM writes decision functions inside an evolutionary loop to adapt MAPF planners; LLM-designed heuristics for multi-agent planning.</p>
-      <details><summary>Abstract</summary><p>Multi-agent path finding (MAPF) algorithms assume agents that occupy one cell, whereas warehouse robots differ in size, occupy several cells and sweep cells as they turn. So far, each new agent model has required adapting the algorithms by hand. In this paper, we present Refit, which automates this adaptation: given an implementation of a MAPF algorithm with one decision function left open and code that models the agents, a large language model (LLM) writes that function inside a fixed evolutionary loop. Refit can in principle build on any MAPF algorithm whose decisions are made by such a function and on any agent model and fleet that the code describes, and the functions it writes can exploit properties of the agents, such as their sizes, that the original algorithm ignores. We applied Refit to several MAPF algorithms and warehouse agent models, one of them held out during development. In every setting, the best planner it produced matches or outperforms the strongest planners available for these agents in success rate, published or adapted by hand; only our tuned hand adaptation of MAPF-LNS2 is stronger, on small fleets. An LLM from a second model family achieves similar success rates per run on average, though lower ones after Refit picks among its runs. Still, these planners leave room for progress: Refit&#39;s loop is deliberately constrained and costs tens of dollars per adaptation, and a less restricted search with more time, computation and tokens may go further.</p></details>
-    </div>
-  </article>
-  <article class="card" data-topic="llm" data-score="7" data-date="2026-12-17" data-venue="arXiv cs.SE"
-           data-text="self-induced livelock in llm agent harnesses xin xu yuxiang liu yang liu jiayu lu arxiv cs.se">
-    <div class="score s-mid" title="Relevance 7/10">7</div>
-    <div>
-      <h3><a href="https://arxiv.org/abs/2612.29384" target="_blank" rel="noopener">Self-Induced Livelock in LLM Agent Harnesses</a></h3>
-<div class="by">Xin Xu, Yuxiang Liu, Yang Liu, Jiayu Lu</div>      <div class="venue">
-        <span class="pub arxiv">arXiv</span>
-        <span>arXiv cs.SE</span><span class="by">2026-12-17</span>
-<span class="tag">LLM &amp; agentic AI</span>      </div>
-      <p class="reason">Studies failure loops in LLM agent harnesses and a monitor stopping them; relevant to reliability of agents that run tools and pipelines, though not optimisation-focused.</p>
-      <details><summary>Abstract</summary><p>A coding agent can read the right files yet never see them together. Its harness calls the language model and runs its tools. To shorten the conversation, the harness replaces older messages with a summary. This compaction can discard a file the model needs. Reading it again can trigger another compaction that discards a different file. We replaced the model with a script that reads missing files and acts as soon as they are present. We call a cycle that traps even this script a self-induced livelock. Our analysis shows when a summary&#39;s list of completed steps leaves too little space for the next step. From harness code and request sizes measured in a calibration run, we predicted which settings would let the script finish. Predictions registered before testing new file counts or sizes matched 60 of 62 outcomes. We reproduced loops in six released harnesses at selected settings. Four kept looping until our timers expired (180 seconds in the pi harness). The other two hit limits on agent steps or retries after oversized requests. In one run the Hermes harness sent 132 million input tokens (word fragments) without a result. Our monitor looks for new text from unseen tool calls or writes with a new combination of tool and arguments. On held-out settings it stopped all 48 scripted loops. It let all 48 control runs finish. It forwarded 86.8% to 99.8% fewer tokens on loops than unguarded runs. Separately, we varied the size at which pi compacts. The reference was pi&#39;s size estimate after the script&#39;s last read. GPT-5-mini looped until stopped in 11 of 40 runs below that reference and none of 40 above it. Across 20 harnesses, a language model classified 2,452 of 6,011 issue reports as loop-related. Their share of all issues more than doubled from 2025Q1 to 2026Q3. After each of 46 changes to loop limits with at least three weeks of follow-up, users reported the targeted loop type.</p></details>
-    </div>
-  </article>
-  <article class="card" data-topic="ai4opt" data-score="6" data-date="2026-12-17" data-venue="arXiv math.OC"
-           data-text="algorithm selection with graph neural networks for the resource-constrained project scheduling problem hendrik weber rainer kolisch arxiv math.oc">
-    <div class="score s-mid" title="Relevance 6/10">6</div>
-    <div>
-      <h3><a href="https://arxiv.org/abs/2612.28674" target="_blank" rel="noopener">Algorithm Selection with Graph Neural Networks for the Resource-Constrained Project Scheduling Problem</a></h3>
-<div class="by">Hendrik Weber, Rainer Kolisch</div>      <div class="venue">
-        <span class="pub arxiv">arXiv</span>
-        <span>arXiv math.OC</span><span class="by">2026-12-17</span>
-<span class="tag">AI for optimisation</span>      </div>
-      <p class="reason">GNN-based algorithm selection of priority rules for RCPSP scheduling; learning-to-optimise on scheduling, relevant method though not electric transport.</p>
-      <details><summary>Abstract</summary><p>We address the Algorithm Selection Problem (ASP) for the Resource-Constrained Project Scheduling Problem (RCPSP). The objective is to learn a model capable of selecting, for each problem instance, the priority rule that minimizes the makespan. Our study investigates the effectiveness of graph neural networks (GNNs) that operate on the precedence graph representation in combination with precomputed instance features. We formulate the ASP as a classification task and additionally consider two cost-sensitive loss functions. We evaluate 36 GNN configurations across three message-passing mechanisms and four portfolio sizes on instances from twelve benchmark sets. Our results demonstrate that instance-specific algorithm selection consistently outperforms the strategy of applying the single best rule across all instances: every GNN configuration achieves a significantly lower mean normalized makespan, closing between 15 and 33% of the gap to the virtual best solver, depending on the portfolio size. However, the studied design choices have only a negligible effect on performance, and the GNNs improve only slightly upon tabular baseline models. Our analysis suggests that the models primarily learn to recognize which benchmark set an instance originates from, rather than exploiting instance-specific structure.</p></details>
-    </div>
-  </article>
-  <article class="card" data-topic="ai4opt" data-score="6" data-date="2026-12-16" data-venue="arXiv cs.AI"
-           data-text="mdobench: a coding benchmark for multidisciplinary design optimization tianyang huang michael a. p. warner john t. hwang arxiv cs.ai">
-    <div class="score s-mid" title="Relevance 6/10">6</div>
-    <div>
-      <h3><a href="https://arxiv.org/abs/2612.27619" target="_blank" rel="noopener">MDOBench: A Coding Benchmark for Multidisciplinary Design Optimization</a></h3>
-<div class="by">Tianyang Huang, Michael A. P. Warner, John T. Hwang</div>      <div class="venue">
-        <span class="pub arxiv">arXiv</span>
-        <span>arXiv cs.AI</span><span class="by">2026-12-16</span>
-<span class="tag">AI for optimisation</span>      </div>
-      <p class="reason">Benchmark for LLM coding of gradient-based MDO workflows; relevant to LLMs implementing optimisation models, though engineering-focused.</p>
-      <details><summary>Abstract</summary><p>Multidisciplinary design optimization (MDO) applies numerical optimization to engineering design problems that involve multiple disciplines. MDO problems with moderate to large numbers of design variables are solved using gradient-based MDO workflows. Implementing these workflows requires coding three components: the primal model mapping design variables to the objective and constraints, the derivative model computing the objective gradient and constraint Jacobian, and the overall MDO solution algorithm. Large language models (LLMs) can help reduce this implementation effort, which is a critical bottleneck in the use of these methods. However, no existing benchmark tests LLMs on their ability to implement and solve a broad suite of moderate- to high-dimensional MDO problems. We introduce MDOBench, a benchmark consisting of 66 MDO problems with an LLM-free harness that evaluates submissions using reference implementations that draw on open-source MDO codebases and the engineering literature. The primal model and derivative model are checked against the reference implementations, and candidate MDO solutions are checked by testing the first-order necessary conditions using reference-implementation gradients, circumventing the need for full lists of local minimizers. The problem suite has a modular design in which 98 human-verified reusable components compose to form 50 models that in turn yield the 66 optimization problems. We propose two scores: a leaderboard score based on task completion and runtime of generated code relative to the reference and an efficiency score comparing runtime relative to the fastest correct generated submission using a Dolan-Moré performance profile. The highest coding-agent leaderboard score on the optimization tasks was 64.7 out of 100. With the paper, we release the harness, the problem suite, and a review website. Website: https://mdobench.pages.dev</p></details>
-    </div>
-  </article>
-  <article class="card" data-topic="llm" data-score="6" data-date="2026-12-17" data-venue="arXiv cs.CL"
-           data-text="odfuse: observation-dependency-guided step fusion for efficient tool-use agents hyunwoo jung sieun park minkyu shim youngki lee arxiv cs.cl">
-    <div class="score s-mid" title="Relevance 6/10">6</div>
-    <div>
-      <h3><a href="https://arxiv.org/abs/2612.28010" target="_blank" rel="noopener">ODFuse: Observation-Dependency-Guided Step Fusion for Efficient Tool-Use Agents</a></h3>
-<div class="by">Hyunwoo Jung, Sieun Park, Minkyu Shim, Youngki Lee</div>      <div class="venue">
-        <span class="pub arxiv">arXiv</span>
-        <span>arXiv cs.CL</span><span class="by">2026-12-17</span>
-<span class="tag">LLM &amp; agentic AI</span>      </div>
-      <p class="reason">Step fusion for tool-use LLM agents reducing steps and cost; agentic efficiency method relevant to agent workflows the researcher tracks.</p>
-      <details><summary>Abstract</summary><p>A multi-step tool-use LLM agent must end a step before any operation with an observation dependency: it cannot determine how it uses an intermediate result until it observes that result. Existing agents such as vanilla CodeAct satisfy this dependency only implicitly: they stop after every short block of code and pay for a new round of model reasoning at every stop. Fusing regardless removes those stops, but the agent then acts on evidence it has not seen. We introduce ODFuse, a prompt-only extension of CodeAct agents that constructs each execution step according to observation dependency: it fuses observation-resolved operations and defers unresolved ones until their required evidence has been observed. On two popular tool-use benchmarks (AppWorld and MCP-Universe) with four backbones, ODFuse takes 27-78% fewer steps than vanilla CodeAct, which cuts per-task cost by up to 50% in most settings at a limited loss of accuracy. It also commits 86% fewer over-fusions on average than an agent that fuses regardless, on the benchmark where that agent errs most.</p></details>
-    </div>
-  </article>
-  <article class="card" data-topic="llm" data-score="6" data-date="2026-12-16" data-venue="arXiv cs.SE"
-           data-text="one intent, many machines: context-grounded, closed-loop llm orchestration of heterogeneous endpoint fleets through ai-free agents daniel kwaku ntiamoah addai samuel teming amoako kingsley albert egyir arxiv cs.se">
-    <div class="score s-mid" title="Relevance 6/10">6</div>
-    <div>
-      <h3><a href="https://arxiv.org/abs/2612.28507" target="_blank" rel="noopener">One Intent, Many Machines: Context-Grounded, Closed-Loop LLM Orchestration of Heterogeneous Endpoint Fleets Through AI-Free Agents</a></h3>
-<div class="by">Daniel Kwaku Ntiamoah Addai, Samuel Teming Amoako, Kingsley Albert Egyir</div>      <div class="venue">
-        <span class="pub arxiv">arXiv</span>
-        <span>arXiv cs.SE</span><span class="by">2026-12-16</span>
-<span class="tag">LLM &amp; agentic AI</span>      </div>
-      <p class="reason">LLM orchestration of heterogeneous fleets with closed-loop agents executing operational commands; relevant agentic operations design, though not optimisation.</p>
-      <details><summary>Abstract</summary><p>Operators of real fleets think in intents, such as &#34;which machines cannot take the monitoring-agent update, and fix the ones that can.&#34; Their tools think in scripts written for one operating system, one shell and one assumed state. Large language models (LLMs) can bridge this gap. But a model that writes one command for many machines fails on the machines that differ, and a model that is not told how a machine differs invents commands, flags and packages that do not exist there. We present Switchboard, a design for conversational, model-agnostic orchestration of heterogeneous endpoint fleets. A strong central LLM runs inside a tool-using harness and turns each request into a plan, a success predicate and one closed loop per endpoint. The endpoints run small agents that contain no AI: they execute shell commands and return structured results. Every dispatch carries a request identifier, and a correlation table routes each response back to the record of the endpoint that produced it, while the agent executes each command at most once. Workers never share a context; cross-endpoint questions are answered by a planner that reasons over structured, schema-checked records in bounded re-plan rounds. Each loop is grounded in a three-layer context of its endpoint: a static profile, live state refreshed before the task, and the history of that endpoint&#39;s own commands and outcomes. The loop probes before it acts, verifies outcomes independently of exit codes, corrects itself from errors, and stops on explicit predicates and bounded budgets. Commands that verifiably worked become recipes, keyed by operating system, version and shell, and are reused. A synthesis step then answers the operator in the form the question asked for. We give the protocol, algorithms, routing and termination properties, a worked example and an evaluation plan. This is a design paper; it reports no empirical results.</p></details>
-    </div>
-  </article>
-  <article class="card" data-topic="llm" data-score="6" data-date="2026-12-16" data-venue="arXiv cs.MA"
-           data-text="rules, not roles: evolving mechanisms for collective search in multi-agent mle jie wu qian li yixiong zou cong xiang yangru huang xun liu xin xu haibin lv jianyong wang jun zhang jie jiang arxiv cs.ma">
-    <div class="score s-mid" title="Relevance 6/10">6</div>
-    <div>
-      <h3><a href="https://arxiv.org/abs/2612.28492" target="_blank" rel="noopener">Rules, Not Roles: Evolving Mechanisms for Collective Search in Multi-Agent MLE</a></h3>
-<div class="by">Jie Wu, Qian Li, Yixiong Zou, Cong Xiang et al.</div>      <div class="venue">
-        <span class="pub arxiv">arXiv</span>
-        <span>arXiv cs.MA</span><span class="by">2026-12-16</span>
-<span class="tag">LLM &amp; agentic AI</span>      </div>
-      <p class="reason">Evolves mechanism rules for multi-agent LLM machine learning engineering search; multi-agent LLM optimisation-like search with mechanism design ideas.</p>
-      <details><summary>Abstract</summary><p>Multi-agent LLM systems are a promising interface for automated machine learning engineering (MLE), yet simply adding more agents does not yield stronger search: shared scalar rewards collapse proposal diversity prematurely, and credit that accrues only to the final submitter encourages information hoarding. Existing frameworks mitigate these failures from the agent side---designing workflows, communication topologies, or orchestration policies that prescribe how agents should act. We pursue a complementary, system-side direction: rather than evolving individual agents, we evolve the rules of the environment in which they act. We instantiate this principle in AMMA (Auto Mechanism-Driven Multi-Agent MLE), a framework that treats mechanism rules as a search object that evolves across rounds. Drawing on primitives from mechanism design, information design, and dynamic mechanism design, AMMA defines coordination through five coupled rule facets---proposal, allocation, reward, information disclosure, and contribution attribution. Each round&#39;s rules are committed before Workers act; real code execution and a private audit set then produce verifiable feedback that may update only the next round&#39;s rules, while the final test set remains untouched throughout search. On KuaiRec and MLE-Bench-Lite, budget-aligned comparisons attribute consistent gains in ranking, diversity, sharing efficiency, and scaling to the mechanism layer, without which performance degrades as Workers increase. Evolvable mechanism rules induce collective search, complementing agent-side evolution for multi-agent MLE.</p></details>
-    </div>
-  </article>
-  <article class="card" data-topic="ai4opt" data-score="6" data-date="2026-12-17" data-venue="arXiv eess.SY"
-           data-text="transport-aware digital-model based distributed control approach for job shops with autonomous vehicles sabino francesco roselli andrea somma alberto petrillo stefania santini teresa murino arxiv eess.sy">
-    <div class="score s-mid" title="Relevance 6/10">6</div>
-    <div>
-      <h3><a href="https://arxiv.org/abs/2612.28116" target="_blank" rel="noopener">Transport-Aware Digital-Model based Distributed Control Approach for Job Shops with Autonomous Vehicles</a></h3>
-<div class="by">Sabino Francesco Roselli, Andrea Somma, Alberto Petrillo, Stefania Santini et al.</div>      <div class="venue">
-        <span class="pub arxiv">arXiv</span>
-        <span>arXiv eess.SY</span><span class="by">2026-12-17</span>
-<span class="tag">AI for optimisation</span>      </div>
-      <p class="reason">Distributed scheduling of job shops with autonomous vehicle transport and multi-agent path finding; adjacent to transport-aware scheduling.</p>
-      <details><summary>Abstract</summary><p>In flexible manufacturing systems served by mobile vehicles, transport delays and congestion affect production scheduling. This paper extends the digital-model-driven Distributed Control Approach (DCA) for multi-job-shop scheduling to include autonomous vehicles transportation, whose collision-free paths are planned by an anytime multi-agent path finding algorithm, i.e. Anytime-Optimal Continuous-time Conflict-Based Search (AOC-CBS). The extended DCA-TA approach optimizes operations assignment based on machine load, as well as availability and location of vehicles for the transport. In simulation on two instances, DCA-TA reduces the makespan of DCA up to 11% when the fleet is the bottleneck, while deciding in about 0.1s per batch.</p></details>
-    </div>
-  </article>
-  <article class="card" data-topic="grid" data-score="6" data-date="2026-12-16" data-venue="arXiv eess.SY"
-           data-text="vehicle-to-home discharging halves the impacts of electrification on united states distribution grids priyadarshan priyadarshan kevin j. kircher arxiv eess.sy">
-    <div class="score s-mid" title="Relevance 6/10">6</div>
-    <div>
-      <h3><a href="https://arxiv.org/abs/2612.27626" target="_blank" rel="noopener">Vehicle-to-home discharging halves the impacts of electrification on United States distribution grids</a></h3>
-<div class="by">Priyadarshan Priyadarshan, Kevin J. Kircher</div>      <div class="venue">
-        <span class="pub arxiv">arXiv</span>
-        <span>arXiv eess.SY</span><span class="by">2026-12-16</span>
+      <h3><a href="https://doi.org/10.1016/j.apenergy.2026.129546" target="_blank" rel="noopener">A holistic agent-based analysis of V2X charging strategies: Economics, substation loading, and battery usage patterns</a></h3>
+<div class="by">Sermisha Narayana, Dominik Husarek, Benedikt Schroeder, Martin Cornejo</div>      <div class="venue">
+        <span class="pub elsevier">Elsevier</span>
+        <span>Applied Energy</span><span class="by">2026-12-18</span>
 <span class="tag">Transport-grid integration</span>      </div>
-      <p class="reason">Vehicle-to-home discharging to reduce distribution grid reinforcement costs from EV adoption; relevant to charging flexibility and grid impacts.</p>
-      <details><summary>Abstract</summary><p>Widespread adoption of electric vehicles and heat pumps can improve public health and climate outcomes but may strain the electricity distribution grid. Here, we investigate the potential of coordinated vehicle-to-home (V2H) discharging to mitigate grid impacts in electrified futures throughout the contiguous United States. We use device-level, hourly modeling of the residential and commercial sectors and private vehicles, accounting for county-by-county variation in the building and vehicle stocks. Without V2H, nationwide distribution grid reinforcement in an all-electric future costs utilities \$437 to \$992 billion, or \$3,300 to \$7,600 per household (95% confidence intervals). Coordinated V2H could reduce these costs by 53% (\$1,800 to \$4,000 per household). These savings are achievable with 50% V2H adoption and ten days per vehicle per year of V2H (nationwide averages), and with less battery degradation than uncoordinated, one-way charging. V2H can also run safety-critical loads during power outages, a potentially life-saving resilience benefit. Relative to V2H, enabling vehicle-to-grid discharging requires additional permitting and electrical work but provides negligible additional reduction in grid-reinforcement costs.</p></details>
+      <p class="reason">Agent-based comparison of V2X charging strategies on substation loading and battery cycling, directly addressing transport-grid integration and aggregator flexibility.</p>
+    </div>
+  </article>
+  <article class="card" data-topic="ai4opt" data-score="8" data-date="2026-12-19" data-venue="Computers &amp; Operations Research"
+           data-text="adaptive decision intelligence for port seaside operations under uncertainty: multi-agent reinforcement learning toward integrated tugboat scheduling and berth allocation mingkai zou yaqiong lv hao yu jialun liu computers &amp; operations research">
+    <div class="score s-hi" title="Relevance 8/10">8</div>
+    <div>
+      <h3><a href="https://doi.org/10.1016/j.cor.2026.107779" target="_blank" rel="noopener">Adaptive decision intelligence for port seaside operations under Uncertainty: Multi-Agent reinforcement learning toward integrated tugboat scheduling and berth allocation</a></h3>
+<div class="by">Mingkai Zou, Yaqiong Lv, Hao Yu, Jialun Liu</div>      <div class="venue">
+        <span class="pub elsevier">Elsevier</span>
+        <span>Computers &amp; Operations Research</span><span class="by">2026-12-19</span>
+<span class="tag">AI for optimisation</span><span class="tag" title="No abstract in open metadata; scored from the title">title only</span>      </div>
+      <p class="reason">Multi-agent reinforcement learning for integrated tugboat scheduling and berth allocation under uncertainty; close to scheduling and RL-for-dispatch interests.</p>
+    </div>
+  </article>
+  <article class="card" data-topic="ebus" data-score="7" data-date="2026-12-19" data-venue="Transportation Research Part E"
+           data-text="optimizing value-weighted continuous utility in electric vehicle routing: balancing cost and customer heterogeneity with multiple time windows huai tian wenzhu liao transportation research part e">
+    <div class="score s-mid" title="Relevance 7/10">7</div>
+    <div>
+      <h3><a href="https://doi.org/10.1016/j.tre.2026.105458" target="_blank" rel="noopener">Optimizing value-weighted continuous utility in electric vehicle routing: balancing cost and customer heterogeneity with multiple time windows</a></h3>
+<div class="by">Huai Tian, Wenzhu Liao</div>      <div class="venue">
+        <span class="pub elsevier">Elsevier</span>
+        <span>Transportation Research Part E</span><span class="by">2026-12-19</span>
+<span class="tag">E-bus scheduling &amp; charging</span><span class="tag" title="No abstract in open metadata; scored from the title">title only</span>      </div>
+      <p class="reason">Electric vehicle routing with time windows and value-weighted utility; an EV routing optimisation problem close to the researcher&#39;s E-VSP-style work.</p>
+    </div>
+  </article>
+  <article class="card" data-topic="llm" data-score="6" data-date="2026-08-08" data-venue="ACM KDD 2026"
+           data-text="building reliable industrial agents with mcp: a hands-on assetopsbench tutorial for ai-driven operations dhaval patel chathurangi shyalika shuxin lin prateek biswas acm kdd 2026">
+    <div class="score s-mid" title="Relevance 6/10">6</div>
+    <div>
+      <h3><a href="https://doi.org/10.1145/3770855.3816475" target="_blank" rel="noopener">Building Reliable Industrial Agents with MCP: A Hands-on AssetOpsBench Tutorial for AI-Driven Operations</a></h3>
+<div class="by">Dhaval Patel, Chathurangi Shyalika, Shuxin Lin, Prateek Biswas</div>      <div class="venue">
+        <span class="pub conf">Conference</span>
+        <span>ACM KDD 2026</span><span class="by">2026-08-08</span>
+<span class="tag">LLM &amp; agentic AI</span>      </div>
+      <p class="reason">Tutorial on building reliable LLM agents with MCP for industrial asset operations, including planners and reliability evaluation; adjacent to agentic AI interests but not transport-specific.</p>
+    </div>
+  </article>
+  <article class="card" data-topic="llm" data-score="6" data-date="2026-12-19" data-venue="ACM Trans. Intelligent Systems and Technology"
+           data-text="caveagent: transforming llms into stateful runtime operators maohao ran zhenglin wan cooper lin yanting zhang hongyu xin hongwei fan yibo xu beier luo chendong ma yusen huang dailing jiang wangbo zhao lang feng fuchao yang jianbo deng sirui han yang you bo an yike guo jun song acm trans. intelligent systems and technology">
+    <div class="score s-mid" title="Relevance 6/10">6</div>
+    <div>
+      <h3><a href="https://doi.org/10.1145/3872974" target="_blank" rel="noopener">CaveAgent: Transforming LLMs into Stateful Runtime Operators</a></h3>
+<div class="by">Maohao Ran, Zhenglin Wan, Cooper Lin, Yanting Zhang et al.</div>      <div class="venue">
+        <span class="pub acm">ACM</span>
+        <span>ACM Trans. Intelligent Systems and Technology</span><span class="by">2026-12-19</span>
+<span class="tag">LLM &amp; agentic AI</span>      </div>
+      <p class="reason">Stateful runtime for LLM agents running Python state and tool use; general agentic-AI method relevant to agent workflows, though not optimisation or transport.</p>
     </div>
   </article>
 </main>
@@ -243,7 +173,8 @@ try { const t = localStorage.getItem("theme"); if (t) document.documentElement.d
 <nav class="archive" aria-label="Previous days">
   <h2>Previous days</h2>
   <ul>
-    <li><a href="archive/2026-12-19.html" class="cur" aria-current="page">2026-12-19 · 10</a></li>
+    <li><a href="archive/2026-12-20.html" class="cur" aria-current="page">2026-12-20 · 5</a></li>
+    <li><a href="archive/2026-12-19.html">2026-12-19 · 10</a></li>
     <li><a href="archive/2026-12-18.html">2026-12-18 · 16</a></li>
     <li><a href="archive/2026-12-17.html">2026-12-17 · 2</a></li>
     <li><a href="archive/2026-12-16.html">2026-12-16 · 45</a></li>
@@ -295,7 +226,7 @@ try { const t = localStorage.getItem("theme"); if (t) document.documentElement.d
 <footer>
   Sources: arXiv; IEEE, Elsevier, INFORMS, Springer Nature and ACM journals (Crossref, OpenAlex); NeurIPS, ICML and ICLR accepted-paper lists; AAAI, IJCAI, AAMAS, KDD, WWW, GECCO and other ACM/AI conferences (OpenAlex).
   Relevance scored by Claude against Renyou Xie, UNSW's research profile (threshold 6/10).
-  Updated 2026-12-18 23:29 UTC · <a href="feed.xml">RSS</a></footer>
+  Updated 2026-12-19 22:53 UTC · <a href="feed.xml">RSS</a></footer>
 </div>
 
 <script>

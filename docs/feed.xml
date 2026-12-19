@@ -5,6 +5,46 @@
   <link>https://xry21xdj.github.io/paper-feed/</link>
   <description>Daily papers on electric-bus operations, traffic simulation, agentic AI, AI for optimisation and grid integration</description>
   <item>
+    <title>[8] A holistic agent-based analysis of V2X charging strategies: Economics, substation loading, and battery usage patterns</title>
+    <link>https://doi.org/10.1016/j.apenergy.2026.129546</link>
+    <guid isPermaLink="false">doi:10.1016/j.apenergy.2026.129546</guid>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Transport-grid integration</category>
+    <description>Applied Energy · Sermisha Narayana, Dominik Husarek, Benedikt Schroeder, Martin Cornejo — Agent-based comparison of V2X charging strategies on substation loading and battery cycling, directly addressing transport-grid integration and aggregator flexibility.</description>
+  </item>
+  <item>
+    <title>[8] Adaptive decision intelligence for port seaside operations under Uncertainty: Multi-Agent reinforcement learning toward integrated tugboat scheduling and berth allocation</title>
+    <link>https://doi.org/10.1016/j.cor.2026.107779</link>
+    <guid isPermaLink="false">doi:10.1016/j.cor.2026.107779</guid>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <category>AI for optimisation</category>
+    <description>Computers &amp; Operations Research · Mingkai Zou, Yaqiong Lv, Hao Yu, Jialun Liu — Multi-agent reinforcement learning for integrated tugboat scheduling and berth allocation under uncertainty; close to scheduling and RL-for-dispatch interests.</description>
+  </item>
+  <item>
+    <title>[7] Optimizing value-weighted continuous utility in electric vehicle routing: balancing cost and customer heterogeneity with multiple time windows</title>
+    <link>https://doi.org/10.1016/j.tre.2026.105458</link>
+    <guid isPermaLink="false">doi:10.1016/j.tre.2026.105458</guid>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <category>E-bus scheduling &amp; charging</category>
+    <description>Transportation Research Part E · Huai Tian, Wenzhu Liao — Electric vehicle routing with time windows and value-weighted utility; an EV routing optimisation problem close to the researcher&#39;s E-VSP-style work.</description>
+  </item>
+  <item>
+    <title>[6] Building Reliable Industrial Agents with MCP: A Hands-on AssetOpsBench Tutorial for AI-Driven Operations</title>
+    <link>https://doi.org/10.1145/3770855.3816475</link>
+    <guid isPermaLink="false">doi:10.1145/3770855.3816475</guid>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <category>LLM &amp; agentic AI</category>
+    <description>ACM KDD 2026 · Dhaval Patel, Chathurangi Shyalika, Shuxin Lin, Prateek Biswas — Tutorial on building reliable LLM agents with MCP for industrial asset operations, including planners and reliability evaluation; adjacent to agentic AI interests but not transport-specific.</description>
+  </item>
+  <item>
+    <title>[6] CaveAgent: Transforming LLMs into Stateful Runtime Operators</title>
+    <link>https://doi.org/10.1145/3872974</link>
+    <guid isPermaLink="false">doi:10.1145/3872974</guid>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <category>LLM &amp; agentic AI</category>
+    <description>ACM Trans. Intelligent Systems and Technology · Maohao Ran, Zhenglin Wan, Cooper Lin, Yanting Zhang et al. — Stateful runtime for LLM agents running Python state and tool use; general agentic-AI method relevant to agent workflows, though not optimisation or transport.</description>
+  </item>
+  <item>
     <title>[8] AutoGGO: LLM-Driven Auto Discovery of Guidance Graph for Lifelong Multi-Agent Path Finding</title>
     <link>https://arxiv.org/abs/2612.27881</link>
     <guid isPermaLink="false">arxiv:2612.27881</guid>
@@ -651,22 +691,6 @@
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     <category>AI for optimisation</category>
     <description>arXiv cs.DS · Kaito Baba, Evripidis Bampis, Giorgos Mitropoulos, Aris Pagourtzis — Learning-augmented online scheduling with rejections on parallel machines; scheduling theory with predictions, adjacent to the researcher&#39;s learning-augmented exact methods.</description>
-  </item>
-  <item>
-    <title>[9] Battery-health-aware integrated charging of modular autonomous electric vehicles for customized bus services</title>
-    <link>https://doi.org/10.1016/j.trc.2026.106214</link>
-    <guid isPermaLink="false">doi:10.1016/j.trc.2026.106214</guid>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-    <category>E-bus scheduling &amp; charging</category>
-    <description>Transportation Research Part C · Yike Li, Rongge Guo, Chunjiao Dong, Penghui Li et al. — Integrated charging of battery-health-aware modular autonomous electric vehicles for customised bus services directly addresses e-bus charging and battery ageing costs.</description>
-  </item>
-  <item>
-    <title>[7] Optimizing size and location of charging infrastructure for greener electric taxi fleets</title>
-    <link>https://doi.org/10.1016/j.trd.2026.105781</link>
-    <guid isPermaLink="false">doi:10.1016/j.trd.2026.105781</guid>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-    <category>E-bus scheduling &amp; charging</category>
-    <description>Transportation Research Part D · A.L.D. Loureiro, Beatriz Brito Oliveira, V.L. Miguéis, João Neves et al. — Bi-objective charger location and sizing for electric taxi fleets using real trajectories; closely related to electrified fleet charging infrastructure planning.</description>
   </item>
 </channel>
 </rss>
