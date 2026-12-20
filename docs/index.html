@@ -92,13 +92,13 @@ try { const t = localStorage.getItem("theme"); if (t) document.documentElement.d
 </header>
 
 <div class="daybar">
-  <h2>Today · 2026-12-20</h2>
-  <span class="meta">5 relevant of 13 screened · 25798 new papers fetched</span>
+  <h2>Today · 2026-12-21</h2>
+  <span class="meta">2 relevant of 5 screened · 25467 new papers fetched</span>
 </div>
 
 <div class="controls" role="group" aria-label="Filters">
-  <button class="chip" type="button" data-topic="" aria-pressed="true">All<span class="n">5</span></button>
-<button class="chip" type="button" data-topic="ebus" aria-pressed="false">E-bus scheduling &amp; charging<span class="n">1</span></button><button class="chip" type="button" data-topic="llm" aria-pressed="false">LLM &amp; agentic AI<span class="n">2</span></button><button class="chip" type="button" data-topic="ai4opt" aria-pressed="false">AI for optimisation<span class="n">1</span></button><button class="chip" type="button" data-topic="grid" aria-pressed="false">Transport-grid integration<span class="n">1</span></button>  <input id="q" type="search" placeholder="Search title, author, venue…" aria-label="Search">
+  <button class="chip" type="button" data-topic="" aria-pressed="true">All<span class="n">2</span></button>
+<button class="chip" type="button" data-topic="llm" aria-pressed="false">LLM &amp; agentic AI<span class="n">1</span></button><button class="chip" type="button" data-topic="grid" aria-pressed="false">Transport-grid integration<span class="n">1</span></button>  <input id="q" type="search" placeholder="Search title, author, venue…" aria-label="Search">
   <select id="sort" aria-label="Sort">
     <option value="score">By relevance</option>
     <option value="date">By date</option>
@@ -107,64 +107,28 @@ try { const t = localStorage.getItem("theme"); if (t) document.documentElement.d
 </div>
 
 <main id="list">
-  <article class="card" data-topic="grid" data-score="8" data-date="2026-12-18" data-venue="Applied Energy"
-           data-text="a holistic agent-based analysis of v2x charging strategies: economics, substation loading, and battery usage patterns sermisha narayana dominik husarek benedikt schroeder martin cornejo applied energy">
-    <div class="score s-hi" title="Relevance 8/10">8</div>
-    <div>
-      <h3><a href="https://doi.org/10.1016/j.apenergy.2026.129546" target="_blank" rel="noopener">A holistic agent-based analysis of V2X charging strategies: Economics, substation loading, and battery usage patterns</a></h3>
-<div class="by">Sermisha Narayana, Dominik Husarek, Benedikt Schroeder, Martin Cornejo</div>      <div class="venue">
-        <span class="pub elsevier">Elsevier</span>
-        <span>Applied Energy</span><span class="by">2026-12-18</span>
-<span class="tag">Transport-grid integration</span>      </div>
-      <p class="reason">Agent-based comparison of V2X charging strategies on substation loading and battery cycling, directly addressing transport-grid integration and aggregator flexibility.</p>
-    </div>
-  </article>
-  <article class="card" data-topic="ai4opt" data-score="8" data-date="2026-12-19" data-venue="Computers &amp; Operations Research"
-           data-text="adaptive decision intelligence for port seaside operations under uncertainty: multi-agent reinforcement learning toward integrated tugboat scheduling and berth allocation mingkai zou yaqiong lv hao yu jialun liu computers &amp; operations research">
-    <div class="score s-hi" title="Relevance 8/10">8</div>
-    <div>
-      <h3><a href="https://doi.org/10.1016/j.cor.2026.107779" target="_blank" rel="noopener">Adaptive decision intelligence for port seaside operations under Uncertainty: Multi-Agent reinforcement learning toward integrated tugboat scheduling and berth allocation</a></h3>
-<div class="by">Mingkai Zou, Yaqiong Lv, Hao Yu, Jialun Liu</div>      <div class="venue">
-        <span class="pub elsevier">Elsevier</span>
-        <span>Computers &amp; Operations Research</span><span class="by">2026-12-19</span>
-<span class="tag">AI for optimisation</span><span class="tag" title="No abstract in open metadata; scored from the title">title only</span>      </div>
-      <p class="reason">Multi-agent reinforcement learning for integrated tugboat scheduling and berth allocation under uncertainty; close to scheduling and RL-for-dispatch interests.</p>
-    </div>
-  </article>
-  <article class="card" data-topic="ebus" data-score="7" data-date="2026-12-19" data-venue="Transportation Research Part E"
-           data-text="optimizing value-weighted continuous utility in electric vehicle routing: balancing cost and customer heterogeneity with multiple time windows huai tian wenzhu liao transportation research part e">
+  <article class="card" data-topic="grid" data-score="7" data-date="2026-06-22" data-venue="ACM e-Energy 2026"
+           data-text="competitive and learned online algorithms for hvac demand management in thermal networks adam lechowicz nicolas h. christianson mohammad hassan hajiesmaili adam wierman prashant j. shenoy acm e-energy 2026">
     <div class="score s-mid" title="Relevance 7/10">7</div>
     <div>
-      <h3><a href="https://doi.org/10.1016/j.tre.2026.105458" target="_blank" rel="noopener">Optimizing value-weighted continuous utility in electric vehicle routing: balancing cost and customer heterogeneity with multiple time windows</a></h3>
-<div class="by">Huai Tian, Wenzhu Liao</div>      <div class="venue">
-        <span class="pub elsevier">Elsevier</span>
-        <span>Transportation Research Part E</span><span class="by">2026-12-19</span>
-<span class="tag">E-bus scheduling &amp; charging</span><span class="tag" title="No abstract in open metadata; scored from the title">title only</span>      </div>
-      <p class="reason">Electric vehicle routing with time windows and value-weighted utility; an EV routing optimisation problem close to the researcher&#39;s E-VSP-style work.</p>
-    </div>
-  </article>
-  <article class="card" data-topic="llm" data-score="6" data-date="2026-08-08" data-venue="ACM KDD 2026"
-           data-text="building reliable industrial agents with mcp: a hands-on assetopsbench tutorial for ai-driven operations dhaval patel chathurangi shyalika shuxin lin prateek biswas acm kdd 2026">
-    <div class="score s-mid" title="Relevance 6/10">6</div>
-    <div>
-      <h3><a href="https://doi.org/10.1145/3770855.3816475" target="_blank" rel="noopener">Building Reliable Industrial Agents with MCP: A Hands-on AssetOpsBench Tutorial for AI-Driven Operations</a></h3>
-<div class="by">Dhaval Patel, Chathurangi Shyalika, Shuxin Lin, Prateek Biswas</div>      <div class="venue">
+      <h3><a href="https://doi.org/10.1145/3744255.3811734" target="_blank" rel="noopener">Competitive and Learned Online Algorithms for HVAC Demand Management in Thermal Networks</a></h3>
+<div class="by">Adam Lechowicz, Nicolas H. Christianson, Mohammad Hassan Hajiesmaili, Adam Wierman et al.</div>      <div class="venue">
         <span class="pub conf">Conference</span>
-        <span>ACM KDD 2026</span><span class="by">2026-08-08</span>
-<span class="tag">LLM &amp; agentic AI</span>      </div>
-      <p class="reason">Tutorial on building reliable LLM agents with MCP for industrial asset operations, including planners and reliability evaluation; adjacent to agentic AI interests but not transport-specific.</p>
+        <span>ACM e-Energy 2026</span><span class="by">2026-06-22</span>
+<span class="tag">Transport-grid integration</span>      </div>
+      <p class="reason">Online optimisation with competitive guarantees and learned algorithms for flexible heat-pump demand under volatile electricity prices, close to grid-flexibility and learning-augmented methods.</p>
     </div>
   </article>
-  <article class="card" data-topic="llm" data-score="6" data-date="2026-12-19" data-venue="ACM Trans. Intelligent Systems and Technology"
-           data-text="caveagent: transforming llms into stateful runtime operators maohao ran zhenglin wan cooper lin yanting zhang hongyu xin hongwei fan yibo xu beier luo chendong ma yusen huang dailing jiang wangbo zhao lang feng fuchao yang jianbo deng sirui han yang you bo an yike guo jun song acm trans. intelligent systems and technology">
+  <article class="card" data-topic="llm" data-score="6" data-date="2026-05-28" data-venue="ACM WWW 2026"
+           data-text="a large language model-based agent for automated machine learning workflow construction yutian xu yanhao wang hui li shengjie xia shengtian min acm www 2026">
     <div class="score s-mid" title="Relevance 6/10">6</div>
     <div>
-      <h3><a href="https://doi.org/10.1145/3872974" target="_blank" rel="noopener">CaveAgent: Transforming LLMs into Stateful Runtime Operators</a></h3>
-<div class="by">Maohao Ran, Zhenglin Wan, Cooper Lin, Yanting Zhang et al.</div>      <div class="venue">
-        <span class="pub acm">ACM</span>
-        <span>ACM Trans. Intelligent Systems and Technology</span><span class="by">2026-12-19</span>
+      <h3><a href="https://doi.org/10.1145/3774905.3793115" target="_blank" rel="noopener">A Large Language Model-based Agent for Automated Machine Learning Workflow Construction</a></h3>
+<div class="by">Yutian Xu, Yanhao Wang, Hui Li, Shengjie Xia et al.</div>      <div class="venue">
+        <span class="pub conf">Conference</span>
+        <span>ACM WWW 2026</span><span class="by">2026-05-28</span>
 <span class="tag">LLM &amp; agentic AI</span>      </div>
-      <p class="reason">Stateful runtime for LLM agents running Python state and tool use; general agentic-AI method relevant to agent workflows, though not optimisation or transport.</p>
+      <p class="reason">LLM agent that plans tasks and constructs ML workflows via function calls and tool retrieval; agentic planning relevant, though not optimisation or transport.</p>
     </div>
   </article>
 </main>
@@ -173,7 +137,8 @@ try { const t = localStorage.getItem("theme"); if (t) document.documentElement.d
 <nav class="archive" aria-label="Previous days">
   <h2>Previous days</h2>
   <ul>
-    <li><a href="archive/2026-12-20.html" class="cur" aria-current="page">2026-12-20 · 5</a></li>
+    <li><a href="archive/2026-12-21.html" class="cur" aria-current="page">2026-12-21 · 2</a></li>
+    <li><a href="archive/2026-12-20.html">2026-12-20 · 5</a></li>
     <li><a href="archive/2026-12-19.html">2026-12-19 · 10</a></li>
     <li><a href="archive/2026-12-18.html">2026-12-18 · 16</a></li>
     <li><a href="archive/2026-12-17.html">2026-12-17 · 2</a></li>
@@ -226,7 +191,7 @@ try { const t = localStorage.getItem("theme"); if (t) document.documentElement.d
 <footer>
   Sources: arXiv; IEEE, Elsevier, INFORMS, Springer Nature and ACM journals (Crossref, OpenAlex); NeurIPS, ICML and ICLR accepted-paper lists; AAAI, IJCAI, AAMAS, KDD, WWW, GECCO and other ACM/AI conferences (OpenAlex).
   Relevance scored by Claude against Renyou Xie, UNSW's research profile (threshold 6/10).
-  Updated 2026-12-19 22:53 UTC · <a href="feed.xml">RSS</a></footer>
+  Updated 2026-12-20 23:14 UTC · <a href="feed.xml">RSS</a></footer>
 </div>
 
 <script>
