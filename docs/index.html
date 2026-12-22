@@ -92,13 +92,13 @@ try { const t = localStorage.getItem("theme"); if (t) document.documentElement.d
 </header>
 
 <div class="daybar">
-  <h2>Today · 2026-12-21</h2>
-  <span class="meta">2 relevant of 5 screened · 25467 new papers fetched</span>
+  <h2>Today · 2026-12-22</h2>
+  <span class="meta">4 relevant of 25 screened · 25491 new papers fetched</span>
 </div>
 
 <div class="controls" role="group" aria-label="Filters">
-  <button class="chip" type="button" data-topic="" aria-pressed="true">All<span class="n">2</span></button>
-<button class="chip" type="button" data-topic="llm" aria-pressed="false">LLM &amp; agentic AI<span class="n">1</span></button><button class="chip" type="button" data-topic="grid" aria-pressed="false">Transport-grid integration<span class="n">1</span></button>  <input id="q" type="search" placeholder="Search title, author, venue…" aria-label="Search">
+  <button class="chip" type="button" data-topic="" aria-pressed="true">All<span class="n">4</span></button>
+<button class="chip" type="button" data-topic="ai4opt" aria-pressed="false">AI for optimisation<span class="n">1</span></button><button class="chip" type="button" data-topic="grid" aria-pressed="false">Transport-grid integration<span class="n">3</span></button>  <input id="q" type="search" placeholder="Search title, author, venue…" aria-label="Search">
   <select id="sort" aria-label="Sort">
     <option value="score">By relevance</option>
     <option value="date">By date</option>
@@ -107,28 +107,52 @@ try { const t = localStorage.getItem("theme"); if (t) document.documentElement.d
 </div>
 
 <main id="list">
-  <article class="card" data-topic="grid" data-score="7" data-date="2026-06-22" data-venue="ACM e-Energy 2026"
-           data-text="competitive and learned online algorithms for hvac demand management in thermal networks adam lechowicz nicolas h. christianson mohammad hassan hajiesmaili adam wierman prashant j. shenoy acm e-energy 2026">
-    <div class="score s-mid" title="Relevance 7/10">7</div>
+  <article class="card" data-topic="grid" data-score="8" data-date="2026-12-21" data-venue="IEEE Trans. Smart Grid"
+           data-text="from operator rationales to dispatch policy: llm-enabled semantic reward learning for v2g scheduling zeyu liang tao qian qinran hu zaijun wu ieee trans. smart grid">
+    <div class="score s-hi" title="Relevance 8/10">8</div>
     <div>
-      <h3><a href="https://doi.org/10.1145/3744255.3811734" target="_blank" rel="noopener">Competitive and Learned Online Algorithms for HVAC Demand Management in Thermal Networks</a></h3>
-<div class="by">Adam Lechowicz, Nicolas H. Christianson, Mohammad Hassan Hajiesmaili, Adam Wierman et al.</div>      <div class="venue">
-        <span class="pub conf">Conference</span>
-        <span>ACM e-Energy 2026</span><span class="by">2026-06-22</span>
-<span class="tag">Transport-grid integration</span>      </div>
-      <p class="reason">Online optimisation with competitive guarantees and learned algorithms for flexible heat-pump demand under volatile electricity prices, close to grid-flexibility and learning-augmented methods.</p>
+      <h3><a href="https://doi.org/10.1109/tsg.2026.3765968" target="_blank" rel="noopener">From Operator Rationales to Dispatch Policy: LLM-Enabled Semantic Reward Learning for V2G Scheduling</a></h3>
+<div class="by">Zeyu Liang, Tao Qian, Qinran Hu, Zaijun Wu</div>      <div class="venue">
+        <span class="pub ieee">IEEE</span>
+        <span>IEEE Trans. Smart Grid</span><span class="by">2026-12-21</span>
+<span class="tag">Transport-grid integration</span><span class="tag" title="No abstract in open metadata; scored from the title">title only</span>      </div>
+      <p class="reason">LLM-derived semantic rewards for V2G dispatch scheduling combines LLM agents with charging/grid scheduling, directly matching interests in V2G and LLM-enabled optimisation.</p>
     </div>
   </article>
-  <article class="card" data-topic="llm" data-score="6" data-date="2026-05-28" data-venue="ACM WWW 2026"
-           data-text="a large language model-based agent for automated machine learning workflow construction yutian xu yanhao wang hui li shengjie xia shengtian min acm www 2026">
+  <article class="card" data-topic="grid" data-score="7" data-date="2026-12-21" data-venue="IEEE Trans. Transportation Electrification"
+           data-text="bess siting and sizing to mitigate ev charging-induced voltage violations: a planning space reduction approach linhan fang xingpeng li ieee trans. transportation electrification">
+    <div class="score s-mid" title="Relevance 7/10">7</div>
+    <div>
+      <h3><a href="https://doi.org/10.1109/tte.2026.3765449" target="_blank" rel="noopener">BESS Siting and Sizing to Mitigate EV Charging-Induced Voltage Violations: A Planning Space Reduction Approach</a></h3>
+<div class="by">Linhan Fang, Xingpeng Li</div>      <div class="venue">
+        <span class="pub ieee">IEEE</span>
+        <span>IEEE Trans. Transportation Electrification</span><span class="by">2026-12-21</span>
+<span class="tag">Transport-grid integration</span><span class="tag" title="No abstract in open metadata; scored from the title">title only</span>      </div>
+      <p class="reason">Siting and sizing BESS to mitigate EV charging voltage violations in distribution networks is close to transport-grid integration and charging impact on networks.</p>
+    </div>
+  </article>
+  <article class="card" data-topic="ai4opt" data-score="6" data-date="2026-12-21" data-venue="Transportation Research Part E"
+           data-text="a structured reinforcement learning approach for dynamic surplus-deficit matching problem wenxiang peng xiangsheng chen zhaojie xue xintong dai rui chen transportation research part e">
     <div class="score s-mid" title="Relevance 6/10">6</div>
     <div>
-      <h3><a href="https://doi.org/10.1145/3774905.3793115" target="_blank" rel="noopener">A Large Language Model-based Agent for Automated Machine Learning Workflow Construction</a></h3>
-<div class="by">Yutian Xu, Yanhao Wang, Hui Li, Shengjie Xia et al.</div>      <div class="venue">
-        <span class="pub conf">Conference</span>
-        <span>ACM WWW 2026</span><span class="by">2026-05-28</span>
-<span class="tag">LLM &amp; agentic AI</span>      </div>
-      <p class="reason">LLM agent that plans tasks and constructs ML workflows via function calls and tool retrieval; agentic planning relevant, though not optimisation or transport.</p>
+      <h3><a href="https://doi.org/10.1016/j.tre.2026.105456" target="_blank" rel="noopener">A structured reinforcement learning approach for dynamic surplus-deficit matching problem</a></h3>
+<div class="by">Wenxiang Peng, Xiangsheng Chen, Zhaojie Xue, Xintong Dai et al.</div>      <div class="venue">
+        <span class="pub elsevier">Elsevier</span>
+        <span>Transportation Research Part E</span><span class="by">2026-12-21</span>
+<span class="tag">AI for optimisation</span><span class="tag" title="No abstract in open metadata; scored from the title">title only</span>      </div>
+      <p class="reason">Structured reinforcement learning for dynamic matching under stochastic conditions; relevant RL-for-operations method, not transport electrification.</p>
+    </div>
+  </article>
+  <article class="card" data-topic="grid" data-score="6" data-date="2026-12-22" data-venue="Transportation Research Part D"
+           data-text="willingness to pay for fast charging attributes on long-distance electric vehicle trips lu dong scott hardman david s. bunch stefan mabit debapriya chakraborty transportation research part d">
+    <div class="score s-mid" title="Relevance 6/10">6</div>
+    <div>
+      <h3><a href="https://doi.org/10.1016/j.trd.2026.105790" target="_blank" rel="noopener">Willingness to pay for fast charging attributes on long-distance electric vehicle trips</a></h3>
+<div class="by">Lu Dong, Scott Hardman, David S. Bunch, Stefan Mabit et al.</div>      <div class="venue">
+        <span class="pub elsevier">Elsevier</span>
+        <span>Transportation Research Part D</span><span class="by">2026-12-22</span>
+<span class="tag">Transport-grid integration</span><span class="tag" title="No abstract in open metadata; scored from the title">title only</span>      </div>
+      <p class="reason">Willingness-to-pay for fast charging on long-distance EV trips; relevant charging infrastructure context but consumer-choice oriented rather than scheduling.</p>
     </div>
   </article>
 </main>
@@ -137,7 +161,8 @@ try { const t = localStorage.getItem("theme"); if (t) document.documentElement.d
 <nav class="archive" aria-label="Previous days">
   <h2>Previous days</h2>
   <ul>
-    <li><a href="archive/2026-12-21.html" class="cur" aria-current="page">2026-12-21 · 2</a></li>
+    <li><a href="archive/2026-12-22.html" class="cur" aria-current="page">2026-12-22 · 4</a></li>
+    <li><a href="archive/2026-12-21.html">2026-12-21 · 2</a></li>
     <li><a href="archive/2026-12-20.html">2026-12-20 · 5</a></li>
     <li><a href="archive/2026-12-19.html">2026-12-19 · 10</a></li>
     <li><a href="archive/2026-12-18.html">2026-12-18 · 16</a></li>
@@ -191,7 +216,7 @@ try { const t = localStorage.getItem("theme"); if (t) document.documentElement.d
 <footer>
   Sources: arXiv; IEEE, Elsevier, INFORMS, Springer Nature and ACM journals (Crossref, OpenAlex); NeurIPS, ICML and ICLR accepted-paper lists; AAAI, IJCAI, AAMAS, KDD, WWW, GECCO and other ACM/AI conferences (OpenAlex).
   Relevance scored by Claude against Renyou Xie, UNSW's research profile (threshold 6/10).
-  Updated 2026-12-20 23:14 UTC · <a href="feed.xml">RSS</a></footer>
+  Updated 2026-12-22 02:06 UTC · <a href="feed.xml">RSS</a></footer>
 </div>
 
 <script>
