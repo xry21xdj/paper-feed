@@ -5,6 +5,38 @@
   <link>https://xry21xdj.github.io/paper-feed/</link>
   <description>Daily papers on electric-bus operations, traffic simulation, agentic AI, AI for optimisation and grid integration</description>
   <item>
+    <title>[8] SimMOF: AI agent for automated MOF simulations</title>
+    <link>https://doi.org/10.1038/s41467-026-80768-2</link>
+    <guid isPermaLink="false">doi:10.1038/s41467-026-80768-2</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+    <category>LLM &amp; agentic AI</category>
+    <description>Nature Communications · Jaewoong Lee, Taeun Bae, Jihan Kim — LLM multi-agent framework that plans, generates inputs, and runs simulation workflows end-to-end, directly matching agentic simulation pipelines the researcher works on.</description>
+  </item>
+  <item>
+    <title>[6] Dispatch-Aware Deep Neural Network for Optimal Transmission Switching</title>
+    <link>https://doi.org/10.1109/tpwrs.2026.3766524</link>
+    <guid isPermaLink="false">doi:10.1109/tpwrs.2026.3766524</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Transport-grid integration</category>
+    <description>IEEE Trans. Power Systems · Minsoo Kim, Matthew Brun, Andy Sun, Jip Kim — Accelerates DC optimal transmission switching with a differentiable OPF layer; relevant to learning-based optimisation and power-system scheduling, though not transport-specific.</description>
+  </item>
+  <item>
+    <title>[6] Physics-Guided Data-Driven Scheduling for Distribution Networks under Varying Topology and DG Availability</title>
+    <link>https://doi.org/10.1109/tsg.2026.3766408</link>
+    <guid isPermaLink="false">doi:10.1109/tsg.2026.3766408</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Transport-grid integration</category>
+    <description>IEEE Trans. Smart Grid · Yuguang Song, Shutong Pu, Haiwang Zhong, Chongqing Kang — Safe RL with GNN surrogate power flow for distribution network scheduling under topology and DG variation; useful adjacent method for learning-based scheduling.</description>
+  </item>
+  <item>
+    <title>[6] Truck–unmanned ground vehicle collaborative multi-trip replenishment routing with handover synchronization</title>
+    <link>https://doi.org/10.1016/j.tre.2026.105454</link>
+    <guid isPermaLink="false">doi:10.1016/j.tre.2026.105454</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+    <category>AI for optimisation</category>
+    <description>Transportation Research Part E · Minfang Huang, Yangyang Zhan, Yuankai Zhang, Xinghao Zhang — Truck and UGV multi-trip routing with synchronisation is a routing optimisation problem; relevant method family though not electrified or bus-based.</description>
+  </item>
+  <item>
     <title>[10] Sensitivity of Electric Bus Fleet Schedules to Spatial and Temporal Charging Prices</title>
     <link>https://arxiv.org/abs/2612.34142</link>
     <guid isPermaLink="false">arxiv:2612.34142</guid>
@@ -555,22 +587,6 @@
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     <category>LLM &amp; agentic AI</category>
     <description>arXiv cs.LG · Anxin Tian, Xing Li, Yiming Li, Jiannan Wu et al. — Improves GRPO training of coding agents via teacher-guided trajectory repair; agentic RL is adjacent to the researcher&#39;s agentic AI interests but not optimisation-focused.</description>
-  </item>
-  <item>
-    <title>[8] Network-Aware Prosumer-Centric Management of Residential Electric Vehicle Charging</title>
-    <link>https://doi.org/10.1109/tte.2026.3764837</link>
-    <guid isPermaLink="false">doi:10.1109/tte.2026.3764837</guid>
-    <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-    <category>Transport-grid integration</category>
-    <description>IEEE Trans. Transportation Electrification · Chen Rui Geach, Mohsen Aldaadi, Jiawei Zhang, Gregor Verbič — Network-aware prosumer-centric residential EV charging management; directly addresses charging flexibility and distribution network impacts.</description>
-  </item>
-  <item>
-    <title>[6] Robust charging station location and routing-scheduling for electric modular autonomous units</title>
-    <link>https://doi.org/10.1016/j.trb.2026.103661</link>
-    <guid isPermaLink="false">doi:10.1016/j.trb.2026.103661</guid>
-    <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-    <category>E-bus scheduling &amp; charging</category>
-    <description>Transportation Research Part B · Dongyang Xia, Lixing Yang, Yahan Lu, Shadi Sharif Azadeh — Robust charging station location with routing-scheduling for electric autonomous units; close to charging-scheduling and robust optimisation themes, though not buses.</description>
   </item>
 </channel>
 </rss>

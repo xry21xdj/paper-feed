@@ -92,13 +92,13 @@ try { const t = localStorage.getItem("theme"); if (t) document.documentElement.d
 </header>
 
 <div class="daybar">
-  <h2>Today · 2026-12-23</h2>
-  <span class="meta">32 relevant of 140 screened · 25872 new papers fetched</span>
+  <h2>Today · 2026-12-24</h2>
+  <span class="meta">4 relevant of 10 screened · 25506 new papers fetched</span>
 </div>
 
 <div class="controls" role="group" aria-label="Filters">
-  <button class="chip" type="button" data-topic="" aria-pressed="true">All<span class="n">32</span></button>
-<button class="chip" type="button" data-topic="ebus" aria-pressed="false">E-bus scheduling &amp; charging<span class="n">4</span></button><button class="chip" type="button" data-topic="llm" aria-pressed="false">LLM &amp; agentic AI<span class="n">16</span></button><button class="chip" type="button" data-topic="ai4opt" aria-pressed="false">AI for optimisation<span class="n">8</span></button><button class="chip" type="button" data-topic="grid" aria-pressed="false">Transport-grid integration<span class="n">4</span></button>  <input id="q" type="search" placeholder="Search title, author, venue…" aria-label="Search">
+  <button class="chip" type="button" data-topic="" aria-pressed="true">All<span class="n">4</span></button>
+<button class="chip" type="button" data-topic="llm" aria-pressed="false">LLM &amp; agentic AI<span class="n">1</span></button><button class="chip" type="button" data-topic="ai4opt" aria-pressed="false">AI for optimisation<span class="n">1</span></button><button class="chip" type="button" data-topic="grid" aria-pressed="false">Transport-grid integration<span class="n">2</span></button>  <input id="q" type="search" placeholder="Search title, author, venue…" aria-label="Search">
   <select id="sort" aria-label="Sort">
     <option value="score">By relevance</option>
     <option value="date">By date</option>
@@ -107,417 +107,52 @@ try { const t = localStorage.getItem("theme"); if (t) document.documentElement.d
 </div>
 
 <main id="list">
-  <article class="card" data-topic="ebus" data-score="10" data-date="2026-12-21" data-venue="arXiv math.OC · CPAIOR 2027"
-           data-text="sensitivity of electric bus fleet schedules to spatial and temporal charging prices nathan cho andrea lodi anna scaglione arxiv math.oc · cpaior 2027">
-    <div class="score s-hi" title="Relevance 10/10">10</div>
-    <div>
-      <h3><a href="https://arxiv.org/abs/2612.34142" target="_blank" rel="noopener">Sensitivity of Electric Bus Fleet Schedules to Spatial and Temporal Charging Prices</a></h3>
-<div class="by">Nathan Cho, Andrea Lodi, Anna Scaglione</div>      <div class="venue">
-        <span class="pub arxiv">arXiv</span>
-        <span>arXiv math.OC · CPAIOR 2027</span><span class="by">2026-12-21</span>
-<span class="tag">E-bus scheduling &amp; charging</span>      </div>
-      <p class="reason">Column generation and MILP for electric bus charging and trip assignment under spatial-temporal electricity prices, exactly the researcher&#39;s E-VSP and tariff problem.</p>
-      <details><summary>Abstract</summary><p>Electricity prices that vary across stations and time give transit operators an incentive to adjust electric bus schedules. Under a fixed timetable, battery limits and shared station plug capacities, we measure the additional savings from reassigning passenger trips between buses once charging has already been optimized. We study 34 overlapping five-bus cases drawn from weekday schedules for one of Transdev Sverige&#39;s electric bus operations. We generate candidate trip assignments by column generation with a diving heuristic and solve a mixed-integer linear program to optimize charging times, locations and energy purchases for each assignment. In our main experiment, we double the price at each station during the five-minute intervals in which Transdev Sverige scheduled charging there. Reassigning trips lowers the daytime electricity cost in 23 of 34 cases. Deadhead distance increases in 21 of these cases and decreases in two. Across all 34 cases, reassignment yields a median cost saving of 6.44\% and a median deadhead increase of 9.55\%, relative to retaining the flat-price assignment under the same surcharge.</p></details>
-    </div>
-  </article>
-  <article class="card" data-topic="ebus" data-score="9" data-date="2026-12-21" data-venue="arXiv math.OC"
-           data-text="an exact arc-flow approach for integrated vehicle and crew scheduling jonas maximilian brenker guido schryen michael römer arxiv math.oc">
-    <div class="score s-hi" title="Relevance 9/10">9</div>
-    <div>
-      <h3><a href="https://arxiv.org/abs/2612.34853" target="_blank" rel="noopener">An Exact Arc-Flow Approach for Integrated Vehicle and Crew Scheduling</a></h3>
-<div class="by">Jonas Maximilian Brenker, Guido Schryen, Michael Römer</div>      <div class="venue">
-        <span class="pub arxiv">arXiv</span>
-        <span>arXiv math.OC</span><span class="by">2026-12-21</span>
-<span class="tag">E-bus scheduling &amp; charging</span>      </div>
-      <p class="reason">Exact arc-flow integer programming for integrated multi-depot vehicle and crew scheduling, a direct transit scheduling problem that beats branch-and-price.</p>
-      <details><summary>Abstract</summary><p>Public transport operators must coordinate vehicle and crew schedules across multiple depots, a task formalized as the integrated multiple-depot vehicle and crew scheduling problem (MDVCSP), which determines minimum-cost, mutually compatible schedules for a given set of timetabled trips. Existing approaches rely predominantly on heuristics, and exact methods rely on branch-and-price and remain limited to small instances. To overcome this limitation, we introduce the first flow-based integer programming formulation of the classical MDVCSP that represents all feasible duties implicitly and thus requires no column generation. Time-space networks represent vehicle scheduling, and state-expanded networks encode the duty rules, so that every source-sink path is a feasible driver duty. Exact reductions decrease the size of these networks without changing the set of duties. Building on the linear programming relaxation, path-reduced cost fixing restricts the formulation to cores that, together with a single branch on the number of duties, provably cover every solution up to a given cost, so that solving a small core can prove optimality. On established benchmarks with up to 800 trips and four depots, our method proves optimality for almost all instances and keeps the average gap of the remaining ones well below 1%. It improves upon the best-known solutions across all eight benchmark groups and outperforms a state-of-the-art branch-and-price algorithm on identical hardware by more than an order of magnitude in solution time. We further apply it to real-world instances from the Netherlands which we extend to multiple depots.</p></details>
-    </div>
-  </article>
-  <article class="card" data-topic="grid" data-score="8" data-date="2026-12-22" data-venue="Transportation Research Part D"
-           data-text="charging allocation for battery-electric heavy-duty vehicles: a carrier-provider equilibrium model wanrong hu denissa sari darmawi purba constantinos antoniou yusak susilo transportation research part d">
+  <article class="card" data-topic="llm" data-score="8" data-date="2026-12-22" data-venue="Nature Communications"
+           data-text="simmof: ai agent for automated mof simulations jaewoong lee taeun bae jihan kim nature communications">
     <div class="score s-hi" title="Relevance 8/10">8</div>
     <div>
-      <h3><a href="https://doi.org/10.1016/j.trd.2026.105800" target="_blank" rel="noopener">Charging allocation for battery-electric heavy-duty vehicles: A carrier-provider equilibrium model</a></h3>
-<div class="by">Wanrong Hu, Denissa Sari Darmawi Purba, Constantinos Antoniou, Yusak Susilo</div>      <div class="venue">
+      <h3><a href="https://doi.org/10.1038/s41467-026-80768-2" target="_blank" rel="noopener">SimMOF: AI agent for automated MOF simulations</a></h3>
+<div class="by">Jaewoong Lee, Taeun Bae, Jihan Kim</div>      <div class="venue">
+        <span class="pub springer">Springer Nature</span>
+        <span>Nature Communications</span><span class="by">2026-12-22</span>
+<span class="tag">LLM &amp; agentic AI</span>      </div>
+      <p class="reason">LLM multi-agent framework that plans, generates inputs, and runs simulation workflows end-to-end, directly matching agentic simulation pipelines the researcher works on.</p>
+    </div>
+  </article>
+  <article class="card" data-topic="grid" data-score="6" data-date="2026-12-22" data-venue="IEEE Trans. Power Systems"
+           data-text="dispatch-aware deep neural network for optimal transmission switching minsoo kim matthew brun andy sun jip kim ieee trans. power systems">
+    <div class="score s-mid" title="Relevance 6/10">6</div>
+    <div>
+      <h3><a href="https://doi.org/10.1109/tpwrs.2026.3766524" target="_blank" rel="noopener">Dispatch-Aware Deep Neural Network for Optimal Transmission Switching</a></h3>
+<div class="by">Minsoo Kim, Matthew Brun, Andy Sun, Jip Kim</div>      <div class="venue">
+        <span class="pub ieee">IEEE</span>
+        <span>IEEE Trans. Power Systems</span><span class="by">2026-12-22</span>
+<span class="tag">Transport-grid integration</span>      </div>
+      <p class="reason">Accelerates DC optimal transmission switching with a differentiable OPF layer; relevant to learning-based optimisation and power-system scheduling, though not transport-specific.</p>
+    </div>
+  </article>
+  <article class="card" data-topic="grid" data-score="6" data-date="2026-12-21" data-venue="IEEE Trans. Smart Grid"
+           data-text="physics-guided data-driven scheduling for distribution networks under varying topology and dg availability yuguang song shutong pu haiwang zhong chongqing kang ieee trans. smart grid">
+    <div class="score s-mid" title="Relevance 6/10">6</div>
+    <div>
+      <h3><a href="https://doi.org/10.1109/tsg.2026.3766408" target="_blank" rel="noopener">Physics-Guided Data-Driven Scheduling for Distribution Networks under Varying Topology and DG Availability</a></h3>
+<div class="by">Yuguang Song, Shutong Pu, Haiwang Zhong, Chongqing Kang</div>      <div class="venue">
+        <span class="pub ieee">IEEE</span>
+        <span>IEEE Trans. Smart Grid</span><span class="by">2026-12-21</span>
+<span class="tag">Transport-grid integration</span>      </div>
+      <p class="reason">Safe RL with GNN surrogate power flow for distribution network scheduling under topology and DG variation; useful adjacent method for learning-based scheduling.</p>
+    </div>
+  </article>
+  <article class="card" data-topic="ai4opt" data-score="6" data-date="2026-12-23" data-venue="Transportation Research Part E"
+           data-text="truck–unmanned ground vehicle collaborative multi-trip replenishment routing with handover synchronization minfang huang yangyang zhan yuankai zhang xinghao zhang transportation research part e">
+    <div class="score s-mid" title="Relevance 6/10">6</div>
+    <div>
+      <h3><a href="https://doi.org/10.1016/j.tre.2026.105454" target="_blank" rel="noopener">Truck–unmanned ground vehicle collaborative multi-trip replenishment routing with handover synchronization</a></h3>
+<div class="by">Minfang Huang, Yangyang Zhan, Yuankai Zhang, Xinghao Zhang</div>      <div class="venue">
         <span class="pub elsevier">Elsevier</span>
-        <span>Transportation Research Part D</span><span class="by">2026-12-22</span>
-<span class="tag">Transport-grid integration</span><span class="tag" title="No abstract in open metadata; scored from the title">title only</span>      </div>
-      <p class="reason">Charging allocation for battery-electric heavy-duty vehicles with an equilibrium model; directly touches charging infrastructure and electrified fleet operations.</p>
-    </div>
-  </article>
-  <article class="card" data-topic="ebus" data-score="8" data-date="2026-12-22" data-venue="Transportation Research Part B"
-           data-text="integrated train scheduling and dynamic pricing with endogenous demand under uncertainty: a machine learning-enhanced benders decomposition approach yahan lu dongyang xia shadi sharif azadeh transportation research part b">
-    <div class="score s-hi" title="Relevance 8/10">8</div>
-    <div>
-      <h3><a href="https://doi.org/10.1016/j.trb.2026.103665" target="_blank" rel="noopener">Integrated train scheduling and dynamic pricing with endogenous demand under uncertainty: A machine learning-enhanced Benders decomposition approach</a></h3>
-<div class="by">Yahan Lu, Dongyang Xia, Shadi Sharif Azadeh</div>      <div class="venue">
-        <span class="pub elsevier">Elsevier</span>
-        <span>Transportation Research Part B</span><span class="by">2026-12-22</span>
-<span class="tag">E-bus scheduling &amp; charging</span><span class="tag" title="No abstract in open metadata; scored from the title">title only</span>      </div>
-      <p class="reason">Train scheduling with dynamic pricing solved by ML-enhanced Benders decomposition; a decomposition method close to the researcher&#39;s MILP and pricing-under-uncertainty interests.</p>
-    </div>
-  </article>
-  <article class="card" data-topic="ebus" data-score="8" data-date="2026-12-20" data-venue="arXiv math.OC"
-           data-text="beyond fixed parking depots in on-demand transportation: the base loop for coordinated fleet deployment hiroyuki hasada motoya ueda yudai honma arxiv math.oc">
-    <div class="score s-hi" title="Relevance 8/10">8</div>
-    <div>
-      <h3><a href="https://arxiv.org/abs/2612.32988" target="_blank" rel="noopener">Beyond Fixed Parking Depots in On-Demand Transportation: The Base Loop for Coordinated Fleet Deployment</a></h3>
-<div class="by">Hiroyuki Hasada, Motoya Ueda, Yudai Honma</div>      <div class="venue">
-        <span class="pub arxiv">arXiv</span>
-        <span>arXiv math.OC</span><span class="by">2026-12-20</span>
-<span class="tag">E-bus scheduling &amp; charging</span>      </div>
-      <p class="reason">Fleet deployment with a closed-loop base for autonomous vehicles, using queueing and simulation plus in-motion charging; closely matches fleet operations and energy interests.</p>
-      <details><summary>Abstract</summary><p>The emergence of on-demand transportation using autonomous vehicles, such as robotaxis and food delivery vehicles, offers opportunities to reshape how vehicles are staged between service requests. However, existing fleet deployment strategies largely rely on fixed parking depots, limiting spatial flexibility and responsiveness to fluctuating demand in urban environments. This study proposes the &#34;Base Loop,&#34; a continuous operational base for coordinated fleet deployment, in which idle vehicles circulate or wait along a closed-loop road corridor. The loop enables spatially balanced fleet distribution by coordinating idle-vehicle positions through one-dimensional rebalancing and allows vehicles to rejoin it at nearby points after the final drop-off. We compare loop-based deployment with coordinated and uncoordinated point-based deployments using analytical queuing models and simulations based on geometric travel distance distributions and stochastic arrivals. We also implement a discrete-event dispatch simulation on a stylized road network representing Woven City, a futuristic smart city in Japan. The Base Loop reduces blocking probability and shortens service times relative to point-based deployments, especially under high demand. Coordinated deployment also improves robustness under spatially concentrated demand. The analysis shows that the Base Loop requires fewer vehicles to meet a service-level target and that simplified queuing models can provide useful approximations of fleet performance, offering practical implementation advantages. The energy analysis suggests that in-motion charging along the corridor can meet operational energy requirements. The proposed concept highlights how urban streets can function as operational infrastructure, with implications for road and parking space allocation and energy integration with fleet operations.</p></details>
-    </div>
-  </article>
-  <article class="card" data-topic="ai4opt" data-score="8" data-date="2026-12-21" data-venue="arXiv cs.AI"
-           data-text="could a large language model have reached the podium of the international timetabling competition 2021? short answer: almost roberto maria rosati arxiv cs.ai">
-    <div class="score s-hi" title="Relevance 8/10">8</div>
-    <div>
-      <h3><a href="https://arxiv.org/abs/2612.33763" target="_blank" rel="noopener">Could a large language model have reached the podium of the International Timetabling Competition 2021? Short answer: almost</a></h3>
-<div class="by">Roberto Maria Rosati</div>      <div class="venue">
-        <span class="pub arxiv">arXiv</span>
-        <span>arXiv cs.AI</span><span class="by">2026-12-21</span>
-<span class="tag">AI for optimisation</span>      </div>
-      <p class="reason">A coding LLM agent designs a competitive timetabling solver, recombining known methods; directly matches LLM-designed heuristics for combinatorial optimisation.</p>
-      <details><summary>Abstract</summary><p>We investigate whether a large language model (LLM), working as a coding agent with limited human supervision, can design a competitive solver for the sports timetabling problem of the International Timetabling Competition 2021 (ITC2021), a hard combinatorial optimization problem. In our main experiment, an agent designed and implemented a solver under the same conditions as the competition participants. Evaluated on the 45 ITC2021 instances, it would rank fourth with the budget chosen by the agent, and third or second with the longer runs decided by us. We repeated the experiment with a second agent that had access to the literature that followed the competition and to additional training instances, but this did not result in a better solver. Both solvers recombine known methods, without producing novel ideas, yet the study shows that a non-expert could reach the podium of a competition using an LLM to design and implement a solver. We found three new all-time best known solutions on the ITC2021 dataset.</p></details>
-    </div>
-  </article>
-  <article class="card" data-topic="grid" data-score="8" data-date="2026-12-21" data-venue="arXiv eess.SY"
-           data-text="multi-advisor learning-based control for event-driven home energy management toward cost efficiency and energy resilience haoxuan dong liangcai xu hussain kazmi maomao hu arxiv eess.sy">
-    <div class="score s-hi" title="Relevance 8/10">8</div>
-    <div>
-      <h3><a href="https://arxiv.org/abs/2612.34310" target="_blank" rel="noopener">Multi-advisor Learning-based Control for Event-driven Home Energy Management Toward Cost Efficiency and Energy Resilience</a></h3>
-<div class="by">Haoxuan Dong, Liangcai Xu, Hussain Kazmi, Maomao Hu</div>      <div class="venue">
-        <span class="pub arxiv">arXiv</span>
-        <span>arXiv eess.SY</span><span class="by">2026-12-21</span>
-<span class="tag">Transport-grid integration</span>      </div>
-      <p class="reason">Learning-based energy management with EV mobility, PV, and storage, benchmarked against MPC; relevant to flexible charging and grid-side coordination.</p>
-      <details><summary>Abstract</summary><p>Residential buildings increasingly integrate photovoltaic generation, energy storage systems, battery electric vehicles, heat pumps, and flexible household appliances. Maximizing the utilization of variable and uncertain onsite photovoltaic generation while maintaining thermal comfort and minimizing operating costs becomes increasingly complex, given limited battery storage capacity and demand-side flexibility. The need to ensure vehicle mobility readiness and household energy resilience during extreme-weather-induced power outages makes this coordination even more challenging. To address these challenges, this study proposes an event-driven home energy management (HEM) strategy using multi-advisor learning-based control (MALC) to reduce operating costs and enhance energy resilience. Six operating events are defined to characterize major supply-side disturbances and demand-side service requirements, providing the basis for the HEM problem formulation. Function-oriented advisors translate the current operating context into structured control intents, which are assembled into candidate actions and screened for physical feasibility and resilience-related service risks. A multi-head multilayer perceptron network predicts the mobility, service, thermal, cost, grid import, and photovoltaic curtailment outcomes of candidate actions to support resilience-prioritized online ranking. The proposed MALC is evaluated using a representative residential study in Singapore under randomized operating scenarios. Compared with rule-based control, schedule-aware rule-based control, and model predictive control, MALC achieves zero missed departures across 8,000 cases and reduces the mean net electricity cost by 24.12%, 24.73%, and 9.33%, respectively. Furthermore, MALC reduces the mean single-step computation time by 80.70% relative to model predictive control.</p></details>
-    </div>
-  </article>
-  <article class="card" data-topic="llm" data-score="7" data-date="2026-12-21" data-venue="arXiv cs.AI"
-           data-text="self-managing agent teams achieve collective intelligence xinglang zhang hang li donglin bai yiqiu guo xueting han jing bai arxiv cs.ai">
-    <div class="score s-mid" title="Relevance 7/10">7</div>
-    <div>
-      <h3><a href="https://arxiv.org/abs/2612.34628" target="_blank" rel="noopener">Self-Managing Agent Teams Achieve Collective Intelligence</a></h3>
-<div class="by">Xinglang Zhang, Hang Li, Donglin Bai, Yiqiu Guo et al.</div>      <div class="venue">
-        <span class="pub arxiv">arXiv</span>
-        <span>arXiv cs.AI</span><span class="by">2026-12-21</span>
-<span class="tag">LLM &amp; agentic AI</span>      </div>
-      <p class="reason">Self-managing multi-agent LLM teams that reorganise roles and team size during long-horizon work; a clearly relevant agentic systems method.</p>
-      <details><summary>Abstract</summary><p>Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at the same cost. For a team, intelligence lies as much in organizing the work as in doing it. Yet most multi-agent systems hand the work to the whole team but leave the organizing to a single mind: a designer who fixes roles, team size, or information flow in advance, or an orchestrator who decides for everyone. In long-horizon tasks, organizing outgrows a single mind just as the work does: the right organization shifts with progress that no designer can foresee and no orchestrator can follow. We introduce Self-Managing Agent Teams (SMAT), in which organizing, like the work itself, belongs to the whole team. Every member holds equal authority to shape the team, deciding when members join, pause, resume, and leave. Every member can also change what the team knows, curating shared context to keep it current. Across ProgramBench, SWE-sweep, and Terminal-Bench 4.1, SMAT surpasses independent runs in aggregate as well as orchestrator-led and fixed-size decentralized teams at no greater cost, beating 32-agent teams by 8.9 points at 43% lower cost on ProgramBench. To test whether agent teams can surpass in hours what human experts build over years, we tasked SMAT with building an SMT solver from scratch: in three hours, it outscored all five SMT-COMP 2026 track winners with up to 147 active agents. As members reorganize the team to fit the work and in turn reshape the work to fit the team, SMAT shows that collective intelligence emerges when organizing becomes as collective as the work itself.</p></details>
-    </div>
-  </article>
-  <article class="card" data-topic="ai4opt" data-score="7" data-date="2026-12-20" data-venue="arXiv cs.LG · KDD 2027"
-           data-text="towards foundation search models for routing problems: a constraint-handling perspective jiayuan ding jieyi bi yining ma zhiguang cao yue-jiao gong arxiv cs.lg · kdd 2027">
-    <div class="score s-mid" title="Relevance 7/10">7</div>
-    <div>
-      <h3><a href="https://arxiv.org/abs/2612.33022" target="_blank" rel="noopener">Towards Foundation Search Models for Routing Problems: A Constraint-Handling Perspective</a></h3>
-<div class="by">Jiayuan Ding, Jieyi Bi, Yining Ma, Zhiguang Cao et al.</div>      <div class="venue">
-        <span class="pub arxiv">arXiv</span>
-        <span>arXiv cs.LG · KDD 2027</span><span class="by">2026-12-20</span>
-<span class="tag">AI for optimisation</span>      </div>
-      <p class="reason">Learning-to-search foundation model for multi-task vehicle routing with constraint handling; neural combinatorial optimisation directly relevant to routing and scheduling.</p>
-      <details><summary>Abstract</summary><p>Recent advances toward foundation models for Vehicle Routing Problems (VRPs) predominantly focus on constructive methods, often overlooking the superior optimality of iterative search backed by decades of heuristic wisdom. While Learning-to-Search (L2S) offers a powerful alternative, its extension to multi-task routing is severely impeded by an inability to handle complex, heterogeneous constraints. To overcome this limitation, we propose a constraint-handling framework that systematically enhances the L2S paradigm across three perspectives. First, to restructure the search space, we introduce an adaptive dimensionless near-feasible region to safely guide exploration across an unmasked landscape. Second, to ensure search operator controllability, we introduce a granular remove-and-reinsert operator to prevent cascading constraint violations. Finally, to advance representation, we shift the policy from reactive to foresighted by equipping it with active constraint-impact awareness, utilizing analytic lookahead features to proactively anticipate the outcomes of candidate moves before execution. Together, these designs enhance the constraint handling of single-task L2S, unlocking its potential as a unified multi-task solver. We validate our framework on the highly complex OVRPBLTW (Open-route VRP with capacity, backhaul, duration, time-window constraints) before scaling it to MT-L2S, the first L2S-based multi-task solver. Evaluated across 16 diverse VRP variants, MT-L2S consistently outperforms state-of-the-art classical and neural baselines in solution quality. Our work establishes a concrete step toward foundational search models for Neural Combinatorial Optimization. The source code is publicly available at https://github.com/MetaEvo/MT-L2S.</p></details>
-    </div>
-  </article>
-  <article class="card" data-topic="ai4opt" data-score="7" data-date="2026-12-21" data-venue="arXiv cs.LG"
-           data-text="urgency: slack-based request scheduling for llm serving with heterogeneous latency slos haoyu gong zhaokang ke david du arxiv cs.lg">
-    <div class="score s-mid" title="Relevance 7/10">7</div>
-    <div>
-      <h3><a href="https://arxiv.org/abs/2612.33869" target="_blank" rel="noopener">Urgency: Slack-Based Request Scheduling for LLM Serving with Heterogeneous Latency SLOs</a></h3>
-<div class="by">Haoyu Gong, Zhaokang Ke, David Du</div>      <div class="venue">
-        <span class="pub arxiv">arXiv</span>
-        <span>arXiv cs.LG</span><span class="by">2026-12-21</span>
-<span class="tag">AI for optimisation</span>      </div>
-      <p class="reason">Slack-based scheduler for LLM serving with heterogeneous SLOs and predicted processing times; scheduling under deadlines closely resembles the researcher&#39;s optimisation methods.</p>
-      <details><summary>Abstract</summary><p>LLM systems support services with heterogeneous service-level objectives (SLOs) for either or both time-to-first-token (TTFT) and end-to-end latency (E2E). For examples, document summarization often requires prompt processing to complete quickly (i.e., TTFT), while tool-using agents can be sensitive to the completion latency of each tool invocation (i.e., E2E). Existing schedulers typically rank waiting requests by either arrival order (FCFS), deadline (EDF), or job size (SJF), therefore, cannot directly address heterogeneous TTFT and E2E SLOs. We proposed and developed Urgency, a scheduler that prioritizes requests with the smallest slacks: the remaining SLO time margin after accounting the predicted remaining processing time. We prioritize requests whose SLOs can still benefit from expedited service and also proposed a bounded aging scheme for the requests missed SLOs to prevent starvation. In addition, Urgency uses an E2E-aware proactive preemption to reclaim capacity for urgent requests. To effectively compute slacks, we developed a lightweight closed-form predictor to efficiently estimate the remaining prefill or/and decode processing time based on the visible states to the predictor. The predictor achieves within 9% median error across all measured configurations and loads. We implement Urgency in vLLM and compare it with FCFS, EDF, EDF-P, SJF, and SJF-P on mixed-service workloads. Our evaluation shows that Urgency improves average TTFT SLO attainment by up to 12 percentage points over the best baseline and reduces average p99 E2E violation time by 76.6-100% compared with SJF and SJF-P.</p></details>
-    </div>
-  </article>
-  <article class="card" data-topic="ai4opt" data-score="6" data-date="2026-12-22" data-venue="Transportation Science"
-           data-text="rural school bus routing and scheduling prabhat hegde vikrant vaze transportation science">
-    <div class="score s-mid" title="Relevance 6/10">6</div>
-    <div>
-      <h3><a href="https://doi.org/10.1287/trsc.2025.0293" target="_blank" rel="noopener">Rural School Bus Routing and Scheduling</a></h3>
-<div class="by">Prabhat Hegde, Vikrant Vaze</div>      <div class="venue">
-        <span class="pub informs">INFORMS</span>
-        <span>Transportation Science</span><span class="by">2026-12-22</span>
-<span class="tag">AI for optimisation</span>      </div>
-      <p class="reason">Rural school bus routing and scheduling with a cluster-then-route heuristic; relevant vehicle routing methods, though not electrified.</p>
-    </div>
-  </article>
-  <article class="card" data-topic="llm" data-score="6" data-date="2026-12-21" data-venue="arXiv cs.AI"
-           data-text="$r^3$ = rsi freedom? one model, three roles, and the ability to improve the improver shenxi wu zihe ji xuansheng wu guanting dong yaojie lu tao gui dahua lin qi zhang yugang jiang bowen zhou zhecan wang arxiv cs.ai">
-    <div class="score s-mid" title="Relevance 6/10">6</div>
-    <div>
-      <h3><a href="https://arxiv.org/abs/2612.35479" target="_blank" rel="noopener">$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver</a></h3>
-<div class="by">Shenxi Wu, Zihe Ji, Xuansheng Wu, Guanting Dong et al.</div>      <div class="venue">
-        <span class="pub arxiv">arXiv</span>
-        <span>arXiv cs.AI</span><span class="by">2026-12-21</span>
-<span class="tag">LLM &amp; agentic AI</span>      </div>
-      <p class="reason">Recursive self-improvement where a model rewrites its own weights and editors; agentic self-improvement loop, adjacent to agent evolution interests but not operational planning.</p>
-      <details><summary>Abstract</summary><p>The Darwin Gödel Machine lets agents rewrite their own code. HyperAgents lets them rewrite how they improve themselves. Weight-space programming lets language models rewrite neural network weights. Can a model rewrite its own weights to become better at rewriting weights? We introduce $R^3$, a framework for recursive self-improvement (RSI) in which one model plays three nested roles -- it solves a task, improves the solver, and improves the improver. $R^3$ turns weight-space programming on itself, making the ability to improve models an explicit target of evolution. The editor that best repairs the solver rewrites its own weights to produce the next generation. We instantiate all three roles with Qwen3.8-27B. Over three generations, mean repair scores on MATH-Hard and BBH rise by 56.8% on the selection panel and by 8.3% with fresh sampling seeds, while the editor&#39;s own thinking-mode accuracy changes by at most 0.5 percentage points. An editor evolved solely on small control networks transfers to an unseen control environment and, more surprisingly, to mathematics. Its edit raises a 9B solver&#39;s accuracy on 490 held-out math problems by 2.24 percentage points, compared with 0.82 for a math specialist that scores higher when solving them directly. Given identical 27B weights to edit, a math-evolved model also produces a better editor than its ancestor does in a one-step test on the math development panel. These results point toward RSI freedom -- the possibility of turning any reliably scored task into an environment for recursive self-improvement. The task defines what counts as progress. The model evolves the ability to keep making it.</p></details>
-    </div>
-  </article>
-  <article class="card" data-topic="llm" data-score="6" data-date="2026-12-20" data-venue="arXiv cs.MA"
-           data-text="a graded delegation architecture for agentic commerce chi-jen wu yun-chien lin ying-hsin lu yi-hsuan wang arxiv cs.ma">
-    <div class="score s-mid" title="Relevance 6/10">6</div>
-    <div>
-      <h3><a href="https://arxiv.org/abs/2612.31368" target="_blank" rel="noopener">A Graded Delegation Architecture for Agentic Commerce</a></h3>
-<div class="by">Chi-Jen Wu, Yun-Chien Lin, Ying-Hsin Lu, Yi-Hsuan Wang</div>      <div class="venue">
-        <span class="pub arxiv">arXiv</span>
-        <span>arXiv cs.MA</span><span class="by">2026-12-20</span>
-<span class="tag">LLM &amp; agentic AI</span>      </div>
-      <p class="reason">Graded delegation architecture for autonomous agents making irreversible decisions with governance and auditing; relevant to agent decision authority and reliability.</p>
-      <details><summary>Abstract</summary><p>Consumer agentic commerce places an autonomous agent between a person and an irreversible payment. Deployments that differ widely in financial exposure are described with one word, although the difference that matters lies in what the surrounding system will let the model commit. We derive an architecture for graded delegation. A deployment is located by three observable axes: decision authority, execution autonomy, and exception authority. The axes order deployments only partially, so two configurations that delegate more control on different axes remain incomparable; six canonical profiles mark recognizable points in that space. We develop three results over this model. First, a policy layer can be built that binds the human principal as well as the agent: widening is allowed only on a governance channel with a deliberate delay and an out-of-band authenticator, which bounds what an adversary obtains by deceiving the principal for less than that delay. Second, a delegation level can be stated as a conjunction of predicates over an issued token and a decision record, so that an auditor decides a level claim by issuing requests, reading logs, and injecting a deviation, against an operator that runs the code it publishes. Third, exception authority bounds the remedies admissible after an irreversible commitment independently of the bound on ordinary action; no single autonomy parameter orders the two. The design is derived one constraint at a time, each stated with the requirement it satisfies and the quality attribute it degrades. A testbed implementing the design certifies level claims, injects outages and deviations, measures the cost of enforcement, and compares four agent arms under live models.</p></details>
-    </div>
-  </article>
-  <article class="card" data-topic="llm" data-score="6" data-date="2026-12-21" data-venue="arXiv cs.AI"
-           data-text="agentic ai in system identification: an extensive benchmark study matteo rufolo dario piga marco forgione arxiv cs.ai">
-    <div class="score s-mid" title="Relevance 6/10">6</div>
-    <div>
-      <h3><a href="https://arxiv.org/abs/2612.35346" target="_blank" rel="noopener">Agentic AI in System Identification: An Extensive Benchmark Study</a></h3>
-<div class="by">Matteo Rufolo, Dario Piga, Marco Forgione</div>      <div class="venue">
-        <span class="pub arxiv">arXiv</span>
-        <span>arXiv cs.AI</span><span class="by">2026-12-21</span>
-<span class="tag">LLM &amp; agentic AI</span>      </div>
-      <p class="reason">LLM agent ASIA automates system identification model design across benchmarks; agentic scientific workflow relevant to simulation calibration.</p>
-      <details><summary>Abstract</summary><p>Agents based on large language models are increasingly used to automate scientific workflows, from literature review to experimentation and data analysis. In system identification, the recently developed Autonomous System Identification Agent (ASIA) has shown promise in automating the design and training of dynamical models. This paper assesses the versatility of ASIA across ten benchmark problems from the Nonlinear Benchmark repository using a fixed search protocol and computational budget. For each benchmark, ASIA adapts its search strategy, proposing architectures and training procedures that range from physics-informed and grey-box models to black-box neural networks. The resulting models achieve performance competitive with the state of the art on nearly all benchmarks, demonstrating ASIA&#39;s ability to address heterogeneous nonlinear system identification problems.</p></details>
-    </div>
-  </article>
-  <article class="card" data-topic="llm" data-score="6" data-date="2026-12-21" data-venue="arXiv cs.AI"
-           data-text="cloudopsbench: evaluating ai agents on real-world cloud operations tasks quinn burke antonio mejia ang chen deepak bhaskaran yinfang chen joey dodds hui guan xiaowei li amber liu xiang liu jingjia peng jayanth srinivasa luyi xing tianyin xu daniel yue zhang arxiv cs.ai">
-    <div class="score s-mid" title="Relevance 6/10">6</div>
-    <div>
-      <h3><a href="https://arxiv.org/abs/2612.35297" target="_blank" rel="noopener">CloudOpsBench: Evaluating AI Agents on Real-World Cloud Operations Tasks</a></h3>
-<div class="by">Quinn Burke, Antonio Mejia, Ang Chen, Deepak Bhaskaran et al.</div>      <div class="venue">
-        <span class="pub arxiv">arXiv</span>
-        <span>arXiv cs.AI</span><span class="by">2026-12-21</span>
-<span class="tag">LLM &amp; agentic AI</span>      </div>
-      <p class="reason">Benchmark of AI agents performing cloud operations tasks with safety and verification; relevant agentic operations evaluation, not transport.</p>
-      <details><summary>Abstract</summary><p>AI agents excel at programming tasks, but whether they can perform DevOps engineering, a coding-adjacent task, remains unclear. We present CloudOpsBench, a benchmark of 45 cloud operations tasks ranging from decommissioning projects, securing access, migrating services, configuring resources and monitoring, to repairing failures. Each attempt runs against a high-fidelity AWS emulator and is programmatically graded on the final state of the environment, action safety, and cost. Our findings show that even the best agents are not yet capable DevOps engineers. Across ten models and six agent harnesses, the best configuration passes 61% of its attempts, most pass fewer than half, and 18% of the attempts that pass take an unsafe action. Of the failed attempts, at most 1.8% arose from missing knowledge of a service, while 84% surveyed only part of the environment and 95% claimed the task was complete, yet only 9% ran a final check that could have revealed the failure. Thus, the gap lies not in what agents know about the cloud, but in how they discover the environment and verify their work. We discuss the implications of this benchmark and release it in open source.</p></details>
-    </div>
-  </article>
-  <article class="card" data-topic="llm" data-score="6" data-date="2026-12-20" data-venue="arXiv cs.CR"
-           data-text="defending llm agents that write to industrial controllers veysel alevcan nuno mateus-coelho luis miguel campos arxiv cs.cr">
-    <div class="score s-mid" title="Relevance 6/10">6</div>
-    <div>
-      <h3><a href="https://arxiv.org/abs/2612.33286" target="_blank" rel="noopener">Defending LLM Agents That Write to Industrial Controllers</a></h3>
-<div class="by">Veysel Alevcan, Nuno Mateus-Coelho, Luis Miguel Campos</div>      <div class="venue">
-        <span class="pub arxiv">arXiv</span>
-        <span>arXiv cs.CR</span><span class="by">2026-12-20</span>
-<span class="tag">LLM &amp; agentic AI</span>      </div>
-      <p class="reason">Defends LLM agents writing to industrial controllers using plant-side checks and simulation; relevant to safe agent operational decisions.</p>
-      <details><summary>Abstract</summary><p>A layered defence that places deterministic process-limit checks and tracking of input origin before a language-model supervisor stopped most of the injected harmful actions that the supervisor alone let through, for an agent that writes to a simulated industrial plant. On a tank-and-heater plant with 137 attack cases, a 4-billion-parameter agent carried out the injected action in 74.5% of cases without defence, 29.9% with the supervisor alone and 10.9% with the layered defence. The layered result held under stress. An attacker that optimised its text against a proxy supervisor raised the misses of the supervisor alone on that proxy from 34.6% to 56.8%, while the layered defence stayed at or below 9.9%, and replacing the supervisor with a model of another family did not change it significantly. Because the supervisor and its instructions were identical in both configurations, the gain comes from the plant-side checks. Per-action checks failed against attacks spread over several writes that are each within limits: the layered defence missed 27 of 36 such attacks. A check that simulates the whole episode on a plant model missed none and blocked no benign task, an upper bound that assumes a correct model structure. Results cover one agent size, a simulated plant and scripted operators.</p></details>
-    </div>
-  </article>
-  <article class="card" data-topic="ai4opt" data-score="6" data-date="2026-12-20" data-venue="arXiv cs.AI · ICLR 2027"
-           data-text="evopart: an open, lightweight, and strong hypergraph partitioner evolved with llm coder yugao zhu zhicheng guo shaobo wang wenkai li jing wang yao lu zhiyao xie arxiv cs.ai · iclr 2027">
-    <div class="score s-mid" title="Relevance 6/10">6</div>
-    <div>
-      <h3><a href="https://arxiv.org/abs/2612.32951" target="_blank" rel="noopener">EvoPart: An Open, Lightweight, and Strong Hypergraph Partitioner Evolved with LLM Coder</a></h3>
-<div class="by">Yugao Zhu, Zhicheng Guo, Shaobo Wang, Wenkai Li et al.</div>      <div class="venue">
-        <span class="pub arxiv">arXiv</span>
-        <span>arXiv cs.AI · ICLR 2027</span><span class="by">2026-12-20</span>
-<span class="tag">AI for optimisation</span>      </div>
-      <p class="reason">LLM coding agent evolves a hypergraph partitioning solver via MAP-Elites harness; LLM-designed heuristics for combinatorial optimisation.</p>
-      <details><summary>Abstract</summary><p>Hypergraph partitioning is a fundamental NP-hard problem in VLSI physical design, scientific computing and, increasingly, LLM infrastructure. Yet the field lacks an open partitioner that is at once lightweight, strong and fast: the most influential tool, hMETIS, is closed-source, and the leading open framework, KaHyPar, spans some 27,000 lines of C++, so recent work typically wraps hMETIS as a black box or replaces a single sub-step of KaHyPar. Coding agents such as AlphaEvolve and its open-source counterpart OpenEvolve offer a way forward, having already found better programs for problems including matrix multiplication. Building on OpenEvolve, we design a harness for evolving a whole solver rather than a single heuristic: it places programs in the MAP-Elites grid by behavior (running time and relative strength across k) rather than text, deduplicates programs by partition fingerprinting, and feeds the measured per-instance cut and wall time back into the prompt. Starting from a round-robin initial program whose cut is 97x KaHyPar&#39;s, a single 200-iteration run yields EvoPart: a lightweight and strong partitioner of 1,186 lines of single-threaded C++ in one file, 22.5x less code than KaHyPar. On the full ISPD98 and Titan23 benchmarks, its cut is 5.5% lower than KaHyPar&#39;s in 70% of KaHyPar&#39;s wall time and 5.1% lower than hMETIS&#39;s at about the same wall time, with 30 of the 40 instances unseen during evolution. It contains a new coarsening technique: racing two coarsenings with opposite net-size priorities inside the restarts. It also re-partitions each pair of final blocks differently from existing partitioners, by combining a V-cycle, flow refinement and a multilevel bisection from scratch. We release the partitioner and the harness at https://hkust-zhiyao.github.io/EvoPart/</p></details>
-    </div>
-  </article>
-  <article class="card" data-topic="ai4opt" data-score="6" data-date="2026-12-21" data-venue="arXiv cs.AI"
-           data-text="exploring theoretical limits and discovering algorithms by optimizing mathematical proofs zhaori bi arxiv cs.ai">
-    <div class="score s-mid" title="Relevance 6/10">6</div>
-    <div>
-      <h3><a href="https://arxiv.org/abs/2612.33860" target="_blank" rel="noopener">Exploring theoretical limits and discovering algorithms by optimizing mathematical proofs</a></h3>
-<div class="by">Zhaori Bi</div>      <div class="venue">
-        <span class="pub arxiv">arXiv</span>
-        <span>arXiv cs.AI</span><span class="by">2026-12-21</span>
-<span class="tag">AI for optimisation</span>      </div>
-      <p class="reason">Treats proofs as optimisation objects and uses power-grid dispatch as a test case; a useful adjacent idea on proof-driven algorithm discovery.</p>
-      <details><summary>Abstract</summary><p>Theoretical performance bounds often lag behind observed behavior in scientific computing, leaving unclear whether a gap reflects an intrinsic problem barrier or a conservative proof. Here we introduce a comparative framework that treats mathematical proofs directly as optimization objects, using fixed-parameter bound tightening, controlled constraint ablation on sparse dual weights, and primal dual witness matching to separate intrinsic system limits from proof conservatism. Applying this workflow without changing optimistic gradient doubles its guaranteed convergence range over extragradient and overturns an impossibility claim. In monotone problems, ablating proof constraints exposes a terminal star structure that guides a constant-memory accelerated method whose all-dimension asymptotic residual constant equals the fifth power of the golden ratio. In power grid dispatch, proof weights identify expensive scenario sweeps to drop without losing acceleration order. On an 82,071-bus synthetic grid with fixed physics and global energy, reallocating proof weights expands the numerically verified stability threshold ninefold.</p></details>
-    </div>
-  </article>
-  <article class="card" data-topic="llm" data-score="6" data-date="2026-12-21" data-venue="arXiv cs.CL"
-           data-text="from design automation to research automation: a thermal modeling case study in advanced packaging zhen hang kuiye ding hongshang liao jack wei wei xing arxiv cs.cl">
-    <div class="score s-mid" title="Relevance 6/10">6</div>
-    <div>
-      <h3><a href="https://arxiv.org/abs/2612.34105" target="_blank" rel="noopener">From Design Automation to Research Automation: A Thermal Modeling Case Study in Advanced Packaging</a></h3>
-<div class="by">Zhen Hang, Kuiye Ding, Hongshang Liao, Jack Wei et al.</div>      <div class="venue">
-        <span class="pub arxiv">arXiv</span>
-        <span>arXiv cs.CL</span><span class="by">2026-12-21</span>
-<span class="tag">LLM &amp; agentic AI</span>      </div>
-      <p class="reason">AI agents autonomously run research loops to build thermal surrogates; agentic research automation that the researcher would find method-relevant.</p>
-      <details><summary>Abstract</summary><p>Thermal surrogates accelerate chiplet design, but developing them requires researchers to decide which models to build, which experiments to run, and which ideas to abandon. We introduce ThermArena, a framework that delegates these research decisions to AI agents. Given a prediction objective, training data, and a four- to eight-hour active-work budget, agents independently formulate hypotheses, design controlled experiments, and refine their models based on experimental evidence. Across 21 autonomous research runs under seven settings, every submitted model outperforms nine human-designed baselines and a four-model ensemble of the strongest baseline on 3,000 held-out temperature fields. Median RMSE and peak-temperature error decrease by 27.0% and 53.0%, respectively, relative to the strongest single-model baseline. Beyond accuracy improvements, the agents converge on effective modeling strategies, such as separating global temperature from spatial variations, and reject seemingly promising designs through controlled comparisons. After retraining, 14 of the 21 model recipes outperform the strongest baselines on both layout and material variation tasks. Although zero-shot generalization to unseen packages remains challenging, changing the validation objective leads agents to favor physics-informed designs. These results suggest that AI agents can assume substantial responsibility for developing EDA models, while researchers retain control over research objectives and evaluation criteria. Code, logs, and model weights are available at https://github.com/Day333/ThermArena.</p></details>
-    </div>
-  </article>
-  <article class="card" data-topic="llm" data-score="6" data-date="2026-12-21" data-venue="arXiv eess.SY"
-           data-text="isl-or-agent: autonomous optimization modeling for traffic engineering in leo satellite networks pengcheng luo bowen zhang arxiv eess.sy">
-    <div class="score s-mid" title="Relevance 6/10">6</div>
-    <div>
-      <h3><a href="https://arxiv.org/abs/2612.34426" target="_blank" rel="noopener">ISL-OR-Agent: Autonomous Optimization Modeling for Traffic Engineering in LEO Satellite Networks</a></h3>
-<div class="by">Pengcheng Luo, Bowen Zhang</div>      <div class="venue">
-        <span class="pub arxiv">arXiv</span>
-        <span>arXiv eess.SY</span><span class="by">2026-12-21</span>
-<span class="tag">LLM &amp; agentic AI</span>      </div>
-      <p class="reason">LLM agent automates optimisation modelling and solver code for satellite traffic engineering; agentic modelling relevant to LLM plus optimisation.</p>
-      <details><summary>Abstract</summary><p>Low Earth orbit satellite networks such as Starlink can relay traffic across satellites to multiple ground gateways, helping sustain broadband service during congestion or outages. Meeting bandwidth and delay guarantees in these networks requires coordinating flow admission, gateway selection, and per-path rates. Most satellite traffic engineering methods assume a predefined formulation, leaving operators to translate new service rules into optimization constraints and solver code. We propose ISL-OR-Agent, a framework that automates mathematical modeling and solving for multi-gateway satellite traffic engineering. A large language model (LLM) agent maps service rules to constraints and uses executable rule checks to refine the model and solver code, yielding a reusable program that produces independently verifiable allocations. In simulations of 256- and 512-satellite networks based on Starlink orbital data, ISL-OR-Agent achieves the highest mean weighted admission for guaranteed traffic among the evaluated state-of-the-art methods under both candidate-path settings. A single generated program also finds optimal allocations in under one second on each of 54 scalability instances, with up to 384 concurrent flows. These results show how automated modeling can help satellite networks accommodate new service rules while maintaining high-quality allocations as the number of flows grows.</p></details>
-    </div>
-  </article>
-  <article class="card" data-topic="llm" data-score="6" data-date="2026-12-21" data-venue="arXiv cs.LG"
-           data-text="llm agents can beat commercial eda tool from scratch ming chen chengrui gao rong-xi tan peng xie ruo-tong chen xi lin haoyuan xu haopu shang siyuan xu mingxuan yuan ke xue chao qian arxiv cs.lg">
-    <div class="score s-mid" title="Relevance 6/10">6</div>
-    <div>
-      <h3><a href="https://arxiv.org/abs/2612.35488" target="_blank" rel="noopener">LLM Agents Can Beat Commercial EDA Tool from Scratch</a></h3>
-<div class="by">Ming Chen, Chengrui Gao, Rong-Xi Tan, Peng Xie et al.</div>      <div class="venue">
-        <span class="pub arxiv">arXiv</span>
-        <span>arXiv cs.LG</span><span class="by">2026-12-21</span>
-<span class="tag">LLM &amp; agentic AI</span>      </div>
-      <p class="reason">LLM agents write placement and routing tools from scratch for chip design; agentic code-writing and optimisation, but outside transport.</p>
-      <details><summary>Abstract</summary><p>In Electronic Design Automation (EDA), physical design largely determines a chip&#39;s power, performance, and area (PPA). While some AI-for-EDA approaches tune flow parameters, we ask whether Large Language Model (LLM) agents can design and implement placement and routing algorithms from scratch without existing EDA engines. To our knowledge, we are the first to show that the resulting tools can outperform both OpenROAD and a leading commercial flow. (1) Surpassing existing EDA tools. Guided solely by PPA and verification feedback, GPT-6.3-Astra develops separate C++ tools for seven RISC-V designs at 45 nm and 7 nm, outperforming both baselines on all five PPA metrics with zero DRC and DRV violations. Our tools meet setup timing in 12 of 14 cases, compared with 10 for the commercial flow. (2) Cross-stage co-optimization. Building the tool in a single codebase allows the agent to jointly optimize placement and routing for each design. (3) Recursive self-improvement and transfer. Across five public designs, the agent continually refines a shared scaffold comprising the tool codebase and a playbook of engineering skills. On an unseen design, the agent uses this scaffold to beat the commercial flow on all five PPA metrics with a $1.81\times$ speedup. All five open-weight models adapt the tool and produce DRC-free layouts for this design. (4) Open contest and 3D stacking. The agent develops a post-placement timing optimizer in eight hours, outperforming the ISPD 2026 human winner on all 12 benchmarks. All eight face-to-face 3D layouts pass verification with a roughly 40% smaller per-die footprint than the commercial 2D baseline. Five match or improve upon it in setup timing, power, and routed wirelength. Together, these results show that LLM agents are closing the gap between academic and commercial EDA and opening a new path toward self-evolving development of industry-level software.</p></details>
-    </div>
-  </article>
-  <article class="card" data-topic="llm" data-score="6" data-date="2026-12-21" data-venue="arXiv cs.AI · NeurIPS 2026"
-           data-text="margent: measuring the marginal value of delegation in agentic systems yuning yang jingxuan li yizhou zhao linfan zhang longhao jin manling li han liu ying nian wu arxiv cs.ai · neurips 2026">
-    <div class="score s-mid" title="Relevance 6/10">6</div>
-    <div>
-      <h3><a href="https://arxiv.org/abs/2612.33775" target="_blank" rel="noopener">MARGENT: Measuring the Marginal Value of Delegation in Agentic Systems</a></h3>
-<div class="by">Yuning Yang, Jingxuan Li, Yizhou Zhao, Linfan Zhang et al.</div>      <div class="venue">
-        <span class="pub arxiv">arXiv</span>
-        <span>arXiv cs.AI · NeurIPS 2026</span><span class="by">2026-12-21</span>
-<span class="tag">LLM &amp; agentic AI</span>      </div>
-      <p class="reason">Trainable manager deciding when to delegate to sub-agents by marginal value; multi-agent LLM decision making relevant to agent reliability and cost.</p>
-      <details><summary>Abstract</summary><p>Agentic systems increasingly rely on specialized agents to improve reasoning, but each additional interaction consumes computation and may leave an answer unchanged or even corrupt a correct one. Existing systems often follow fixed interaction patterns or select calls using query features and model confidence. These signals do not directly establish whether another agent can improve the candidate answer already under consideration. This raises a fundamental question: When is additional intelligence worth it? We introduce MARGENT, a trainable framework for a manager that must either commit to its current answer or delegate to a sub-agent. By comparing commitment and delegation from the same manager-generated state, MARGENT measures the marginal value of a call and distills shortest successful branches into supervision for useful delegation and timely stopping. Re-collecting these branches after manager updates extends the same principle to recursive self-improvement. Across four reasoning benchmarks, the best single-call oracle captures 91.7% of the measured multi-call oracle gain on average. Trained managers improve their own pre-delegation accuracy by 17.1 percentage points with 0.53 sub-agent calls per question. On development data, roughly one selected call matches three forced calls on MMLU-Pro and outperforms them on AQuA-RAT. Iterative experiments further examine how refreshing supervision adapts delegation to a changing manager. These results support allocating additional computation according to its marginal value at the current reasoning state, with both useful calls and timely commitment learned from measured outcomes.</p></details>
-    </div>
-  </article>
-  <article class="card" data-topic="llm" data-score="6" data-date="2026-12-21" data-venue="arXiv cs.AI"
-           data-text="metaeda-bench: can ai agents build the tools that design chips? yi ren zhihang yuan chenhao xue shenglu hua bingzhe wu yuan xie yibo lin guangyu sun arxiv cs.ai">
-    <div class="score s-mid" title="Relevance 6/10">6</div>
-    <div>
-      <h3><a href="https://arxiv.org/abs/2612.35130" target="_blank" rel="noopener">MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?</a></h3>
-<div class="by">Yi Ren, Zhihang Yuan, Chenhao Xue, Shenglu Hua et al.</div>      <div class="venue">
-        <span class="pub arxiv">arXiv</span>
-        <span>arXiv cs.AI</span><span class="by">2026-12-21</span>
-<span class="tag">LLM &amp; agentic AI</span>      </div>
-      <p class="reason">AI agents build EDA tools that design chips and jointly optimise circuits; agents writing optimisation tooling is close to its agentic-optimisation interests.</p>
-      <details><summary>Abstract</summary><p>Designers use existing electronic design automation (EDA) tools to turn specifications into layouts. Can an AI agent build such tools for a given circuit? We call this task MetaEDA. We introduce MetaEDA-Bench, which evaluates agents on the same 15 open-source circuits in 90 standalone tasks and 15 end-to-end tasks. The standalone tasks cover register-transfer level (RTL) design, gate-level netlist construction, placement, clock tree synthesis, detailed routing and repair of design-rule violations. End-to-end tasks span specification to layout. The MetaEDA Score measures delivery and resource use against fixed references. Tools written by GPT-6.3 Astra and DeepSeek-V4.1-Flash-1214 delivered accepted layouts for 15 and seven circuits, respectively. GPT and DeepSeek both delivered RV32IM layouts despite failing to route a fixed implementation of the same specification. Neither used its exported RTL to select gates. On all five circuits with paired commercial results for both agents, commercial tools used less cell area when they started from GPT&#39;s gate-level netlist than when they synthesized its RTL. These results show that AI agents can develop circuit-specific EDA tools and jointly optimize circuits and their implementation tools to explore design alternatives beyond conventional design flows. Detailed benchmark results and design files are available at https://metaeda-bench.com/.</p></details>
-    </div>
-  </article>
-  <article class="card" data-topic="ai4opt" data-score="6" data-date="2026-12-20" data-venue="arXiv eess.SY"
-           data-text="multi-agent routing and scheduling: mitigating the combinatorial complexity of route-dependent and disjunctive constraints dhananjay tiwari srinivasa salapaka arxiv eess.sy">
-    <div class="score s-mid" title="Relevance 6/10">6</div>
-    <div>
-      <h3><a href="https://arxiv.org/abs/2612.32763" target="_blank" rel="noopener">Multi-Agent Routing and Scheduling: Mitigating the Combinatorial Complexity of Route-Dependent and Disjunctive Constraints</a></h3>
-<div class="by">Dhananjay Tiwari, Srinivasa Salapaka</div>      <div class="venue">
-        <span class="pub arxiv">arXiv</span>
-        <span>arXiv eess.SY</span><span class="by">2026-12-20</span>
-<span class="tag">AI for optimisation</span>      </div>
-      <p class="reason">Multi-agent routing and scheduling with travel-time bounds and separation constraints, relevant to transport planning and optimisation methods though not electrified.</p>
-      <details><summary>Abstract</summary><p>Multi-agent transportation planning requires jointly selecting routes and schedules subject to travel-time bounds and temporal separation at shared resources. Enforcing travel-time bounds on unselected routes can create artificial infeasibility. Alternative traversal orders at shared resources give rise to disconnected feasible regions that hinder continuous optimization. To address both challenges, we extend the Parameterized Sequential Decision-Making (Para-SDM) framework based on the maximum entropy principle (MEP). We introduce stage-wise auxiliary speeds with route-independent bounds and penalize discrepancies between scheduled and speed-implied travel times at each transition. When these penalties vanish along a selected route, the original travel-time bounds hold. The additive penalties enable Bellman-type recursions to aggregate costs and compute exact objective gradients under the Markov routing model without explicitly enumerating exponentially many trajectories. An annealing-dependent relaxation connects regions corresponding to alternative traversal orders during exploration and progressively restores the original separation requirements. We use MEP-derived visitation probabilities to prune pairwise separation constraints at nodes that two agents are unlikely to share. A control barrier function - control Lyapunov function (CBF-CLF) optimizer solves the resulting sequence of continuous optimization problems. Experiments show travel times comparable to those obtained with Gurobi&#39;s mixed-integer linear programming solver. On moderate to large instances where Gurobi returned no solution under the tested conditions, our method reduced total travel time by approximately $6\%-26\%$ relative to sequential routing and scheduling heuristics. Within the same MEP framework, it achieved up to a $10\times$ speedup over SLSQP and solved larger instances where SLSQP failed.</p></details>
-    </div>
-  </article>
-  <article class="card" data-topic="llm" data-score="6" data-date="2026-12-21" data-venue="arXiv cs.AI"
-           data-text="multi-agent co-design of numerical algorithms and scientific software xujian wang yuyang wu zexuan wei xingqun gao ilkwon cho runtian gao taoyu niu lei fang yihan shao olexandr isayev junmei wang arxiv cs.ai">
-    <div class="score s-mid" title="Relevance 6/10">6</div>
-    <div>
-      <h3><a href="https://arxiv.org/abs/2612.33868" target="_blank" rel="noopener">Multi-agent co-design of numerical algorithms and scientific software</a></h3>
-<div class="by">Xujian Wang, Yuyang Wu, Zexuan Wei, Xingqun Gao et al.</div>      <div class="venue">
-        <span class="pub arxiv">arXiv</span>
-        <span>arXiv cs.AI</span><span class="by">2026-12-21</span>
-<span class="tag">LLM &amp; agentic AI</span>      </div>
-      <p class="reason">Multi-agent LLM framework co-designing numerical algorithms and simulation software with verification; relevant agentic pipeline for simulation work.</p>
-      <details><summary>Abstract</summary><p>The range of phenomena accessible to numerical simulation depends on the methods available in scientific software and the scales at which they can be applied. We developed ATLAS, a multi-agent framework that uses large language models to co-design numerical algorithms and software around scientific objectives, with independent verification of numerical and physical properties. Across 51 scientific computing tasks, ATLAS completed 82%, against 49-75% for nine standalone coding agents. Combining new functionality with greater computational efficiency revealed the role of solvent reorganization in fluorescence quenching, the contribution of reversible carbon-carbon bond formation to enzymatic regioselectivity, and the amplification of background motion by rotation, which masks extreme vertical drafts in stratified turbulence and invalidates vertical-velocity kurtosis as a diagnostic for them. None of these findings required new theory. Each required an implementation that did not exist and that no community would have built for a single study. Designing, verifying and optimizing software for a single scientific objective therefore changes which questions are open to simulation.</p></details>
-    </div>
-  </article>
-  <article class="card" data-topic="llm" data-score="6" data-date="2026-12-21" data-venue="arXiv cs.AI"
-           data-text="oracle: offline reinforcement learning for agentic rag with cost-aware lyapunov control in education hyojun ahn emily jimin roh hyowoon seo buru chang soyi jung joongheon kim arxiv cs.ai">
-    <div class="score s-mid" title="Relevance 6/10">6</div>
-    <div>
-      <h3><a href="https://arxiv.org/abs/2612.34804" target="_blank" rel="noopener">ORACLE: Offline Reinforcement Learning for Agentic RAG with Cost-Aware Lyapunov Control in Education</a></h3>
-<div class="by">Hyojun Ahn, Emily Jimin Roh, Hyowoon Seo, Buru Chang et al.</div>      <div class="venue">
-        <span class="pub arxiv">arXiv</span>
-        <span>arXiv cs.AI</span><span class="by">2026-12-21</span>
-<span class="tag">LLM &amp; agentic AI</span>      </div>
-      <p class="reason">Offline RL for agentic RAG with Lyapunov cost control under budget constraints; agentic decision-making with cost-aware control, somewhat adjacent.</p>
-      <details><summary>Abstract</summary><p>Operators of agentic retrieval-augmented generation (RAG) tutors need to set an average serving-cost target per query, yet reinforcement-learning controllers for agentic RAG take no such target. We introduce ORACLE (Offline RL for Agentic RAG with Cost-aware Lyapunov control in Education), which updates a Lagrangian cost weight from overrun across queries at deployment through a Lyapunov queue. Trained offline with implicit Q-learning on a classroom tutor&#39;s logs from roughly 1,500 undergraduates, one checkpoint per seed keeps the five-seed mean held-out cost below five budgets from 500 to 1,300 units. Without the update, a matched weight-conditioned policy with a multiplier calibrated on training queries overruns 600 and 700 by 9% on a later-term, student-disjoint split, and a safety margin chosen on one shift overruns another, while the update holds both budgets. Tighter budgets are overrun where the logs rarely answer early; adding early answers lowers the lowest cost from 398 to 314 units. At 700 ORACLE needs 40% less measured serving time than the strongest cost-blind baseline, with audited completeness 1.3 points lower and 6.7 lower at 450. At 600 and 700 the GPT-4o judge used as its reward scores it 0.18 above a per-budget cost-tuned Search-R1 at lower cost.</p></details>
-    </div>
-  </article>
-  <article class="card" data-topic="ai4opt" data-score="6" data-date="2026-12-21" data-venue="arXiv cs.LG"
-           data-text="optimal llm scheduling: what is impossible vs. what is achievable jerry bao arxiv cs.lg">
-    <div class="score s-mid" title="Relevance 6/10">6</div>
-    <div>
-      <h3><a href="https://arxiv.org/abs/2612.35423" target="_blank" rel="noopener">Optimal LLM Scheduling: What Is Impossible vs. What Is Achievable</a></h3>
-<div class="by">Jerry Bao</div>      <div class="venue">
-        <span class="pub arxiv">arXiv</span>
-        <span>arXiv cs.LG</span><span class="by">2026-12-21</span>
-<span class="tag">AI for optimisation</span>      </div>
-      <p class="reason">Theory of LLM request scheduling with near-optimal latency guarantees; relevant scheduling-theory background though not transport or MILP.</p>
-      <details><summary>Abstract</summary><p>Up to now, formulating an LLM scheduling algorithm that approaches the mean end-to-end request latency of the optimal scheduler has remained an open problem. Currently, the strongest-known performance guarantees are achieved by clairvoyant schedulers, which are schedulers that know the output lengths of requests ahead of time. However, even the Smallest Volume First (SVF) scheduling algorithm, a state-of-the-art clairvoyant scheduler, only guarantees that its latency is no more than approximately $3\times$ that of the optimal scheduler -- a relatively loose bound. In this paper, we investigate two fundamental open problems in LLM scheduling theory: 1) Does there exist any non-clairvoyant scheduler that approaches the optimal latency scheduler&#39;s performance? 2) How does one construct a scheduler that approaches the performance of the optimal latency scheduler? We prove that the answer to the first question, as it turns out, is &#34;no&#34;. Subsequently, we introduce a clairvoyant polynomial-time scheduler called Time-Asymmetry, the very first LLM scheduling algorithm to provably approach the optimal latency scheduler&#39;s performance on nontrivial request workloads. Indeed, given that solving for the exact optimal scheduler is known to be strongly NP-hard, polynomial-time asymptotically optimal schedulers like Time-Asymmetry may be the best schedulers one can theoretically hope for. Finally, through simulations, we empirically demonstrate that Time-Asymmetry outperforms contemporary LLM scheduling algorithms that have some of the strongest proven latency guarantees at the time this paper was written. Moreover, the contemporary scheduling algorithms we benchmarked against were themselves clairvoyant, giving Time-Asymmetry no unique informational advantage.</p></details>
-    </div>
-  </article>
-  <article class="card" data-topic="llm" data-score="6" data-date="2026-12-20" data-venue="arXiv cs.LG · ICLR 2027"
-           data-text="quality-blind detection of settling in agentic ai loops shiqiang wang herbert woisetschläger arxiv cs.lg · iclr 2027">
-    <div class="score s-mid" title="Relevance 6/10">6</div>
-    <div>
-      <h3><a href="https://arxiv.org/abs/2612.33758" target="_blank" rel="noopener">Quality-Blind Detection of Settling in Agentic AI Loops</a></h3>
-<div class="by">Shiqiang Wang, Herbert Woisetschläger</div>      <div class="venue">
-        <span class="pub arxiv">arXiv</span>
-        <span>arXiv cs.LG · ICLR 2027</span><span class="by">2026-12-20</span>
-<span class="tag">LLM &amp; agentic AI</span>      </div>
-      <p class="reason">Stopping rule for LLM generator-evaluator agent loops; relevant to agentic loop control and deciding when to stop running agents, though not optimisation-focused.</p>
-      <details><summary>Abstract</summary><p>In an agentic AI loop, a generator proposes a change, an evaluator accepts or rejects it, the accepted change is applied, and the cycle repeats. The loop usually cannot see the true quality of what it produces, so practitioners often give it a fixed budget of rounds. With this practice, the loop may continue running even after it has stopped improving, which wastes compute and may also end up with a worse quality than stopping earlier. In this paper, we propose a stopping algorithm that detects whether a loop has settled based on a quality-blind detector, which sees only the artifact and the evaluator&#39;s accept or reject decision. We first show that no quality-blind detector can tell whether the quality is increasing or decreasing. It can at most tell how much the quality could still change. To measure that change, we hash any artifact into a sketch whose update is a round&#39;s edit. On the path of sketches, a coherence metric measures the share of the recent updates&#39; magnitude that carries a net edit distance in the artifact. Once a loop has settled, its successive edits no longer change the artifact in a common direction. We approximate the value that the coherence takes at that point by a closed-form function. Our algorithm, named LoopStop, scores each change by its coherence relative to that value and accumulates the scores over the rounds that changed the artifact. A rejected round enters the sum as a change of magnitude zero, so that a loop whose evaluator has stopped accepting is covered by the same accumulation. Across multiple families of loops, we find that on average LoopStop achieves higher quality at fewer rounds than adaptive baselines and running to the budget.</p></details>
-    </div>
-  </article>
-  <article class="card" data-topic="llm" data-score="6" data-date="2026-12-20" data-venue="arXiv cs.AI"
-           data-text="recursive autonomous science through self-improving agent harnessing yibo wen maojiang su jiale chen ali elsheikh weimin wu chenwei wu mohit bansal han liu arxiv cs.ai">
-    <div class="score s-mid" title="Relevance 6/10">6</div>
-    <div>
-      <h3><a href="https://arxiv.org/abs/2612.33746" target="_blank" rel="noopener">Recursive Autonomous Science through Self-Improving Agent Harnessing</a></h3>
-<div class="by">Yibo Wen, Maojiang Su, Jiale Chen, Ali ElSheikh et al.</div>      <div class="venue">
-        <span class="pub arxiv">arXiv</span>
-        <span>arXiv cs.AI</span><span class="by">2026-12-20</span>
-<span class="tag">LLM &amp; agentic AI</span>      </div>
-      <p class="reason">Agents that evolve their own harnesses through closed-loop experimentation with replay and simulation; agentic science workflow close to simulation pipelines.</p>
-      <details><summary>Abstract</summary><p>Autonomous scientific discovery depends not only on language models but also on the harnesses of prompts, skills, and code that guide experimental design and predictive modeling. These harnesses are mostly hand-engineered. Recent methods evolve harnesses automatically, but only on software and reasoning tasks with cheap, reliable feedback, not on costly, noisy experimental campaigns. We introduce Recursive Autonomous Science (RAS), in which agents improve their own harnesses through closed-loop experimentation. Each campaign is graded on discovery (what the agent measures) and learning (how well its model predicts), and each step edits the planning or modeling part of the harness for the weaker stage. RAS screens edits by replay, simulation, or new runs, keeping an edit only when separate runs confirm its gain. Harness-owned modeling code lets RAS compare predictive models on identical measurements, and an answer guard keeps memorized designs out, so RAS learns procedures rather than answers. On Autonomous Science Bench, RAS raises the resolution rate of GPT-5.6 Luna from 19% to 67% and of Sonnet 5.5 from 19% to 86%, versus 33% and 64% for a flat control with equal steps that edits only the base harness. Luna matches Opus 5.5, and Sonnet 5.5 exceeds Opus 5.5 and GPT-6 Astra, at about one-thirtieth of the frontier agents&#39; cost per run. On an unseen biology campaign, evolved procedures lift both executors from zero to two of six passing runs without further recursion. These results establish a path toward scientific agents that improve through the very process of discovery. Code and evolved harnesses are available at https://ras.open-ssi.org.</p></details>
-    </div>
-  </article>
-  <article class="card" data-topic="grid" data-score="6" data-date="2026-12-20" data-venue="arXiv physics.app-ph"
-           data-text="sage: synthetic aging for a grid environment stephen j. harris paolo esquivel paul gasper arxiv physics.app-ph">
-    <div class="score s-mid" title="Relevance 6/10">6</div>
-    <div>
-      <h3><a href="https://arxiv.org/abs/2612.32848" target="_blank" rel="noopener">SAGE: Synthetic Aging for a Grid Environment</a></h3>
-<div class="by">Stephen J. Harris, Paolo Esquivel, Paul Gasper</div>      <div class="venue">
-        <span class="pub arxiv">arXiv</span>
-        <span>arXiv physics.app-ph</span><span class="by">2026-12-20</span>
-<span class="tag">Transport-grid integration</span>      </div>
-      <p class="reason">Simulates grid battery fleet operation with a charging schedule trading electricity cost against degradation; close to battery ageing and price-driven scheduling.</p>
-      <details><summary>Abstract</summary><p>Long operating records for grid-scale batteries rarely include publicly available, validated measurements of health and performance. This shortage limits the data available to evaluate financial forecasts and train diagnostic models. We present SAGE, Synthetic Aging for a Grid Environment, which runs on a standard laptop and supplies synthetic records by simulating hourly operation over the entire life (up to decades) of battery energy storage systems. All parameter values are given in an external configuration file. SAGE generates electricity prices with a daily price pattern that can be fixed or variable over the battery lifetime, and it simulates how weather and imperfect forecasts affect charging decisions, temperature, degradation and revenue. One simulated battery, updated as it ages, chooses a charging schedule for the whole fleet, either to minimize electricity costs alone or to account for both electricity costs and degradation. Each module follows that schedule within its own physical limits, and manufacturing variability and temperature differences within a rack give modules different histories. We demonstrate SAGE with two fleets of 1,000 modules, each rated at 1 MW and 6.1 MWh, using a published aging model for lithium iron phosphate cells. With container air near 25 degrees Celsius and retirement at 80% of initial energy capacity, degradation-aware charging increases mean simulated life from 13.4 to 14.4 years compared to price-only charging, while mean lifetime operating revenue falls from \$549,000 to \$536,000. A heating, ventilation and air-conditioning unit that holds container air within 1.0 degrees Celsius of the setpoint in 99% of hours, rather than within 2.2 degrees Celsius, adds 0.047 years of service and \$1,700 of lifetime revenue per module.</p></details>
-    </div>
-  </article>
-  <article class="card" data-topic="grid" data-score="6" data-date="2026-12-20" data-venue="arXiv eess.SY"
-           data-text="swiftdsr: large language model policy learning for efficient distribution system service restoration chenghao yang heqing huang yuzhang lin sai qian zhang arxiv eess.sy">
-    <div class="score s-mid" title="Relevance 6/10">6</div>
-    <div>
-      <h3><a href="https://arxiv.org/abs/2612.32893" target="_blank" rel="noopener">SwiftDSR: Large Language Model Policy Learning for Efficient Distribution System Service Restoration</a></h3>
-<div class="by">Chenghao Yang, Heqing Huang, Yuzhang Lin, Sai Qian Zhang</div>      <div class="venue">
-        <span class="pub arxiv">arXiv</span>
-        <span>arXiv eess.SY</span><span class="by">2026-12-20</span>
-<span class="tag">Transport-grid integration</span>      </div>
-      <p class="reason">LLM policy trained with MILP demonstrations and RL to speed post-disaster distribution restoration dispatch; relevant to grid operations and LLM-for-optimisation.</p>
-      <details><summary>Abstract</summary><p>Post-disaster distribution system restoration (DSR) requires coordinated repair crew (RC) dispatch, mobile power source (MPS) deployment, and network switching. Multi-period mixed-integer linear programming (MILP) captures these coupled decisions, but its computational cost limits timely dispatch on larger feeders. To address this challenge, SwiftDSR, an optimization-guided large language model (LLM) policy for multi-resource restoration, is proposed in this paper. Dispatch actions are generated through a unified structured command language. The policy is initialized by supervised fine-tuning (SFT) on offline MILP demonstrations and refined through closed-loop reinforcement learning (RL) with physical simulation feedback. At deployment, commands can be generated and validated at each decision period without solving an online mathematical program. Test results on the IEEE 13-, 33-, and 123-node feeders show that the proposed SwiftDSR can generate dispatch decisions within seconds to minutes, much faster than an MILP which often cannot find an optimal solution within hours. In addition, it is also shown that the SwiftDSR finds more effective restoration strategies than time-limited MILP and existing multi-agent reinforcement learning (MARL) frameworks, while maintaining a low voltage violation rate.</p></details>
-    </div>
-  </article>
-  <article class="card" data-topic="llm" data-score="6" data-date="2026-12-21" data-venue="arXiv cs.AI"
-           data-text="tripwire: risk-calibrated commitment for tool-using agents zhengtao yao qishi zhan liang he minxuan hu zihan dong zixiang zhou siheng wang junhao dong yan wen arxiv cs.ai">
-    <div class="score s-mid" title="Relevance 6/10">6</div>
-    <div>
-      <h3><a href="https://arxiv.org/abs/2612.33776" target="_blank" rel="noopener">TRIPWIRE: Risk-Calibrated Commitment for Tool-Using Agents</a></h3>
-<div class="by">Zhengtao Yao, Qishi Zhan, Liang He, Minxuan Hu et al.</div>      <div class="venue">
-        <span class="pub arxiv">arXiv</span>
-        <span>arXiv cs.AI</span><span class="by">2026-12-21</span>
-<span class="tag">LLM &amp; agentic AI</span>      </div>
-      <p class="reason">Risk-calibrated escalation for tool-using agents making irreversible actions; relevant to agentic operational decision-making and reliability.</p>
-      <details><summary>Abstract</summary><p>Tool-using agents do more than make predictions: their actions modify external state, so errors with similar likelihood can have sharply different consequences. Existing selective-execution strategies largely rely on model uncertainty or coarse action categories, yet uncertainty reflects predictive difficulty rather than the consequence of allowing an action to take effect. We introduce TRIPWIRE, a framework for risk-calibrated commitment in tool-using agents. TRIPWIRE estimates the commitment risk of a proposed action from predicted failure likelihood and action irreversibility, with an application-dependent severity cost. It then combines this estimate with expected fallback failure risk to obtain avoidable commitment risk, the expected harm that escalation can prevent. We calibrate the resulting policy to a target level of residual irreversible harm among autonomously executed actions. Across multiple agent backbones and tool-use environments, TRIPWIRE reduces realized irreversible harm at matched escalation budgets relative to uncertainty-based routing and mutation gating. Oracle analyses identify failure recognition as the main bottleneck; agent representations also reveal failures beyond scalar confidence during autonomous tool execution.</p></details>
+        <span>Transportation Research Part E</span><span class="by">2026-12-23</span>
+<span class="tag">AI for optimisation</span><span class="tag" title="No abstract in open metadata; scored from the title">title only</span>      </div>
+      <p class="reason">Truck and UGV multi-trip routing with synchronisation is a routing optimisation problem; relevant method family though not electrified or bus-based.</p>
     </div>
   </article>
 </main>
@@ -526,7 +161,8 @@ try { const t = localStorage.getItem("theme"); if (t) document.documentElement.d
 <nav class="archive" aria-label="Previous days">
   <h2>Previous days</h2>
   <ul>
-    <li><a href="archive/2026-12-23.html" class="cur" aria-current="page">2026-12-23 · 32</a></li>
+    <li><a href="archive/2026-12-24.html" class="cur" aria-current="page">2026-12-24 · 4</a></li>
+    <li><a href="archive/2026-12-23.html">2026-12-23 · 32</a></li>
     <li><a href="archive/2026-12-22.html">2026-12-22 · 4</a></li>
     <li><a href="archive/2026-12-21.html">2026-12-21 · 2</a></li>
     <li><a href="archive/2026-12-20.html">2026-12-20 · 5</a></li>
@@ -582,7 +218,7 @@ try { const t = localStorage.getItem("theme"); if (t) document.documentElement.d
 <footer>
   Sources: arXiv; IEEE, Elsevier, INFORMS, Springer Nature and ACM journals (Crossref, OpenAlex); NeurIPS, ICML and ICLR accepted-paper lists; AAAI, IJCAI, AAMAS, KDD, WWW, GECCO and other ACM/AI conferences (OpenAlex).
   Relevance scored by Claude against Renyou Xie, UNSW's research profile (threshold 6/10).
-  Updated 2026-12-23 00:20 UTC · <a href="feed.xml">RSS</a></footer>
+  Updated 2026-12-24 00:08 UTC · <a href="feed.xml">RSS</a></footer>
 </div>
 
 <script>

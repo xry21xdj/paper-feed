@@ -1,0 +1,278 @@
+{
+ "date": "2026-12-24",
+ "fetched": 25506,
+ "sources": {
+  "arXiv": -1,
+  "Transportation Research Part B": 2,
+  "Transportation Research Part C": 6,
+  "Transportation Research Part D": 10,
+  "Transportation Research Part E": 7,
+  "Applied Energy": 25,
+  "European Journal of Operational Research": 6,
+  "Computers & Operations Research": 2,
+  "eTransportation": 2,
+  "IEEE Trans. Intelligent Transportation Systems": 1,
+  "IEEE Trans. Smart Grid": 3,
+  "IEEE Trans. Transportation Electrification": 13,
+  "IEEE Trans. Power Systems": 9,
+  "Transportation Science": 1,
+  "Operations Research": 0,
+  "INFORMS Journal on Computing": 0,
+  "Nature Energy": 2,
+  "Nature Communications": 117,
+  "Public Transport": 0,
+  "OR Spectrum": 0,
+  "Transportation": 0,
+  "ACM Trans. Intelligent Systems and Technology": 1,
+  "ACM Trans. Evolutionary Learning and Optimization": 0,
+  "ACM Trans. Knowledge Discovery from Data": 0,
+  "ACM Trans. Spatial Algorithms and Systems": 1,
+  "ACM Trans. Cyber-Physical Systems": 1,
+  "ACM Trans. Autonomous and Adaptive Systems": 0,
+  "ACM Trans. Modeling and Computer Simulation": 0,
+  "ACM Journal on Autonomous Transportation Systems": 0,
+  "ACM Computing Surveys": 1,
+  "NeurIPS (paper list)": 9273,
+  "ICML (paper list)": 6797,
+  "ICLR (paper list)": 5691,
+  "NeurIPS": 0,
+  "AAAI": 781,
+  "IJCAI": 152,
+  "AAMAS": 325,
+  "ICAPS": 29,
+  "ACM GECCO": 33,
+  "ACL": 681,
+  "EMNLP": 815,
+  "ACM KDD": 337,
+  "ACM WWW": 166,
+  "ACM CIKM": 171,
+  "ACM SIGSPATIAL": 0,
+  "IEEE ITSC": 0,
+  "ACM e-Energy": 19,
+  "ACM BuildSys": 16,
+  "ACM/IEEE ICCPS": 10
+ },
+ "papers": [
+  {
+   "id": "doi:10.1038/s41467-026-80768-2",
+   "title": "SimMOF: AI agent for automated MOF simulations",
+   "url": "https://doi.org/10.1038/s41467-026-80768-2",
+   "venue": "Nature Communications",
+   "publisher": "Springer Nature",
+   "date": "2026-12-22",
+   "authors": [
+    "Jaewoong Lee",
+    "Taeun Bae",
+    "Jihan Kim"
+   ],
+   "abstract": "Metal-organic frameworks (MOFs) offer a vast design space, and as such, computational simulations play a critical role in predicting their structural and physicochemical properties. However, MOF simulations remain difficult to access because reliable analyses require expert decisions for workflow construction, parameter selection, tool interoperability, and the preparation of computation-ready structures. Here, we introduce SimMOF, a large language model-based multi-agent framework that automates end-to-end MOF simulation workflows from natural-language queries. SimMOF translates user requests into dependency-aware plans, generates runnable inputs, orchestrates multiple agents to execute simulations, and summarizes results with analysis aligned to the user query. Through representative case studies, we show that SimMOF enables adaptive and cognitively autonomous workflows that reflect the iterative and decision-driven behavior of human researchers and as such provides a scalable foundation for data-driven MOF research.",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 4,
+   "score": 8,
+   "topic": "llm",
+   "reason": "LLM multi-agent framework that plans, generates inputs, and runs simulation workflows end-to-end, directly matching agentic simulation pipelines the researcher works on.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "doi:10.1109/tpwrs.2026.3766524",
+   "title": "Dispatch-Aware Deep Neural Network for Optimal Transmission Switching",
+   "url": "https://doi.org/10.1109/tpwrs.2026.3766524",
+   "venue": "IEEE Trans. Power Systems",
+   "publisher": "IEEE",
+   "date": "2026-12-22",
+   "authors": [
+    "Minsoo Kim",
+    "Matthew Brun",
+    "Andy Sun",
+    "Jip Kim"
+   ],
+   "abstract": "Optimal transmission switching (OTS) improves optimal power flow (OPF) by selectively opening transmission lines, but its mixed-integer formulation increases computational complexity, especially on large grids. To address this, we propose a dispatch-aware deep neural network (DA-DNN) that accelerates DC-OTS without relying on pre-solved labels, eliminating costly OTS label generation that becomes impractical at scale. DA-DNN predicts line states and passes them through an embedded differentiable DC-OPF layer, using the resulting generation cost as the loss function so that physical network constraints are enforced throughout training and inference. To stabilize training, we adopt a customized weight and bias initialization that keeps the embedded DC-OPF feasible from the first epoch. To improve inference robustness, we incorporate a binary regularization term that reduces ambiguity in the relaxed line-status outputs prior to thresholding. Once trained, DA-DNN produces a feasible topology and dispatch pair with highly predictable computation time comparable to a single DC-OPF solve, while conventional MIP solvers can become intractable. Moreover, the embedded OPF layer enables DA-DNN to generalize to untrained system configurations, such as changes in line flow limits, and to support post-contingency corrective operation. As a result, the proposed method captures the economic advantages of OTS while maintaining scalability and generalization ability.",
+   "topics": [
+    "ai4opt"
+   ],
+   "keyword_hits": 2,
+   "score": 6,
+   "topic": "grid",
+   "reason": "Accelerates DC optimal transmission switching with a differentiable OPF layer; relevant to learning-based optimisation and power-system scheduling, though not transport-specific.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "doi:10.1109/tsg.2026.3766408",
+   "title": "Physics-Guided Data-Driven Scheduling for Distribution Networks under Varying Topology and DG Availability",
+   "url": "https://doi.org/10.1109/tsg.2026.3766408",
+   "venue": "IEEE Trans. Smart Grid",
+   "publisher": "IEEE",
+   "date": "2026-12-21",
+   "authors": [
+    "Yuguang Song",
+    "Shutong Pu",
+    "Haiwang Zhong",
+    "Chongqing Kang"
+   ],
+   "abstract": "To address the limited adaptability of existing data-driven scheduling methods to the varying network topology and varying distributed generator (DG) availability that arise routinely in distribution networks (DNs), this paper proposes a topology- and DG-availability-aware physics-guided (TDA-PG) data-driven method for low-carbon economic scheduling. First, a physics-integrated graph neural network (GNN)-based surrogate power flow model is developed to characterize power flow mappings across multiple network topologies and to serve as a surrogate environment model for reinforcement learning. Second, a safe reinforcement learning framework is established to accommodate both varying network topology and varying DG availability: the graph-structured representation capability of GNNs improves adaptability to topology changes, while a continuous action masking mechanism enables effective decision-making under varying DG availability. Furthermore, a physics-guided decision fusion strategy is proposed, in which the ideal energy trajectory generated by a simplified physical model is used as the decision baseline, and the agent learns corrective adjustments on top of it to reduce ineffective exploration and improve decision rationality. Simulation results on the IEEE 33-bus, IEEE 123-bus, and Iowa 240-bus systems show that the proposed method maintains secure and economic low-carbon operation under unseen topologies and DG availability variations, with benchmark methods incurring 3.6%–13.0% higher operating costs.",
+   "topics": [
+    "grid"
+   ],
+   "keyword_hits": 1,
+   "score": 6,
+   "topic": "grid",
+   "reason": "Safe RL with GNN surrogate power flow for distribution network scheduling under topology and DG variation; useful adjacent method for learning-based scheduling.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "doi:10.1016/j.tre.2026.105454",
+   "title": "Truck–unmanned ground vehicle collaborative multi-trip replenishment routing with handover synchronization",
+   "url": "https://doi.org/10.1016/j.tre.2026.105454",
+   "venue": "Transportation Research Part E",
+   "publisher": "Elsevier",
+   "date": "2026-12-23",
+   "authors": [
+    "Minfang Huang",
+    "Yangyang Zhan",
+    "Yuankai Zhang",
+    "Xinghao Zhang"
+   ],
+   "abstract": "",
+   "topics": [],
+   "keyword_hits": 0,
+   "score": 6,
+   "topic": "ai4opt",
+   "reason": "Truck and UGV multi-trip routing with synchronisation is a routing optimisation problem; relevant method family though not electrified or bus-based.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "doi:10.1016/j.trb.2026.103662",
+   "title": "The breakdown of linear string stability: nonlinear analysis of ACCs and car-following models, and implications on traffic safety",
+   "url": "https://doi.org/10.1016/j.trb.2026.103662",
+   "venue": "Transportation Research Part B",
+   "publisher": "Elsevier",
+   "date": "2026-12-23",
+   "authors": [
+    "Vincenzo Punzo",
+    "Gaetano Zaccaria",
+    "Marcello Montanino"
+   ],
+   "abstract": "",
+   "topics": [],
+   "keyword_hits": 0,
+   "score": 5,
+   "topic": "sim",
+   "reason": "Nonlinear string stability analysis of ACCs and car-following models; adjacent to traffic simulation but not bus or electrification focused.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "doi:10.1016/j.tre.2026.105464",
+   "title": "Strategy-routed mixture-of-experts with conditional weather modulation for interpretable gridded airspace flow prediction",
+   "url": "https://doi.org/10.1016/j.tre.2026.105464",
+   "venue": "Transportation Research Part E",
+   "publisher": "Elsevier",
+   "date": "2026-12-23",
+   "authors": [
+    "Yang Zeng",
+    "Minghua Hu",
+    "Ligang Yuan",
+    "Changcheng Li",
+    "Haiyan Chen",
+    "Jun Guang Andy Lam",
+    "Sameer Alam",
+    "Dabin Xue"
+   ],
+   "abstract": "",
+   "topics": [],
+   "keyword_hits": 0,
+   "score": 4,
+   "topic": "ai4opt",
+   "reason": "Mixture-of-experts flow prediction for airspace with weather; ML forecasting rather than optimisation, only marginally relevant.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "doi:10.1109/tsg.2026.3766050",
+   "title": "Value-Aware Differentiated Privacy Preservation for Residential Load Management: A Learning-Enhanced Distributionally Robust Approach",
+   "url": "https://doi.org/10.1109/tsg.2026.3766050",
+   "venue": "IEEE Trans. Smart Grid",
+   "publisher": "IEEE",
+   "date": "2026-12-21",
+   "authors": [
+    "Xu Jin",
+    "Tao Qian",
+    "Qinran Hu",
+    "Xiaobo Dou"
+   ],
+   "abstract": "Efficient residential load management increasingly relies on fine-grained consumer data, which inevitably raises severe privacy concerns. Traditional privacy-preserving methods often employ statistical error as a proxy for data utility, failing to capture the actual economic impact of privacy preservation on residential load management and potentially resulting in improperly configured privacy preservation levels. This paper proposes a novel value-aware differentiated privacy preservation framework to achieve an optimal privacy-utility trade-off in residential load management. First, leveraging Wasserstein-based distributionally robust optimization, we analytically derive a marginal cost function that explicitly quantifies the impact of individual privacy preservation levels on the data utility in residential load management. Second, an input convex neural network is integrated to learn heterogeneous residential privacy preferences while ensuring optimization-friendly mathematical properties. On this basis, the privacy–utility balancing problem is formulated as a bilevel optimization model, solved via a hypergradient-based solver-in-the-loop algorithm. Case studies demonstrate that the proposed method accurately characterizes residential data utility and privacy preference. Compared with value-blind benchmarks, the proposed value-aware method effectively coordinates privacy preservation and load management requirements through differentiated privacy preservation levels, improving overall social welfare.",
+   "topics": [
+    "ai4opt"
+   ],
+   "keyword_hits": 1,
+   "score": 4,
+   "topic": "grid",
+   "reason": "Privacy-utility trade-off in residential load management with distributionally robust optimisation; only loosely related to bus charging or grid flexibility.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "doi:10.1016/j.trd.2026.105801",
+   "title": "Dynamic life-cycle carbon assessment of urban road operations",
+   "url": "https://doi.org/10.1016/j.trd.2026.105801",
+   "venue": "Transportation Research Part D",
+   "publisher": "Elsevier",
+   "date": "2026-12-23",
+   "authors": [
+    "Tong Yao",
+    "Bingquan Ren",
+    "Zhiquan Yang",
+    "Chen Yang"
+   ],
+   "abstract": "",
+   "topics": [],
+   "keyword_hits": 0,
+   "score": 3,
+   "topic": "grid",
+   "reason": "Life-cycle carbon assessment of urban road operations; environmental accounting with little overlap with electric bus operations.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "doi:10.1016/j.trd.2026.105807",
+   "title": "Assessing road-traffic noise annoyance based on background-to-event noise characteristics",
+   "url": "https://doi.org/10.1016/j.trd.2026.105807",
+   "venue": "Transportation Research Part D",
+   "publisher": "Elsevier",
+   "date": "2026-12-23",
+   "authors": [
+    "Geon-Hee Kim",
+    "Subi Kim",
+    "Jaeyun Jeon",
+    "Taeho Park",
+    "Minghe Bi",
+    "Joo-Young Hong"
+   ],
+   "abstract": "",
+   "topics": [],
+   "keyword_hits": 0,
+   "score": 2,
+   "topic": "sim",
+   "reason": "Road-traffic noise annoyance perception study; no link to bus scheduling, charging, or optimisation methods.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "doi:10.1016/j.trd.2026.105795",
+   "title": "When safety meets sequestration: A cost-benefit analysis of preventive tree clearance and tree-strike risk on Czech railways",
+   "url": "https://doi.org/10.1016/j.trd.2026.105795",
+   "venue": "Transportation Research Part D",
+   "publisher": "Elsevier",
+   "date": "2026-12-23",
+   "authors": [
+    "Petr Procházka",
+    "Giri Prasad Kandel",
+    "Dražan Kozak"
+   ],
+   "abstract": "",
+   "topics": [],
+   "keyword_hits": 0,
+   "score": 2,
+   "topic": "grid",
+   "reason": "Cost-benefit analysis of railway tree clearance and sequestration; outside the researcher's electric bus and optimisation interests.",
+   "scored_by": "llm"
+  }
+ ]
+}
