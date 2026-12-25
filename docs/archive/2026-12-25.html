@@ -1,0 +1,517 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E-Bus &amp; Transport Research Feed</title>
+<meta name="description" content="Daily papers on electric-bus operations, traffic simulation, agentic AI, AI for optimisation and grid integration">
+<link rel="alternate" type="application/rss+xml" title="E-Bus &amp; Transport Research Feed" href="../feed.xml">
+<style>
+:root {
+  --bg: #f7f7f5; --surface: #ffffff; --ink: #1d1f23; --muted: #62666d; --line: #e3e3df;
+  --accent: #2f5bd3; --chip: #eef1f8;
+  --hi: #1f7a4d; --hi-bg: #e3f3ea; --mid: #8a6a12; --mid-bg: #faf1d7; --lo: #62666d; --lo-bg: #ececea;
+  --arxiv: #b31b1b; --elsevier: #e9711c; --ieee: #00629b; --informs: #6a3d9a; --springer: #0f7f74; --acm: #1f5fbf; --conf: #3d6b1f; --other: #62666d;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #15171a; --surface: #1d2024; --ink: #e8e8e6; --muted: #9a9ea6; --line: #2e3238;
+    --accent: #8ea8ff; --chip: #262b35;
+    --hi: #7fd6a6; --hi-bg: #1d3328; --mid: #e6c66b; --mid-bg: #3a3220; --lo: #9a9ea6; --lo-bg: #2a2d31;
+    --arxiv: #ff7a7a; --elsevier: #ffa463; --ieee: #5cb8ec; --informs: #b99ae0; --springer: #5fd0c4; --acm: #8fb4ff; --conf: #a6d97a; --other: #9a9ea6;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #15171a; --surface: #1d2024; --ink: #e8e8e6; --muted: #9a9ea6; --line: #2e3238;
+  --accent: #8ea8ff; --chip: #262b35;
+  --hi: #7fd6a6; --hi-bg: #1d3328; --mid: #e6c66b; --mid-bg: #3a3220; --lo: #9a9ea6; --lo-bg: #2a2d31;
+  --arxiv: #ff7a7a; --elsevier: #ffa463; --ieee: #5cb8ec; --informs: #b99ae0; --springer: #5fd0c4; --acm: #8fb4ff; --conf: #a6d97a; --other: #9a9ea6;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--bg); color: var(--ink);
+  font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+a { color: var(--accent); }
+.wrap { max-width: 880px; margin: 0 auto; padding: 28px 16px 64px; }
+header h1 { font-size: 1.55rem; margin: 0 0 4px; letter-spacing: -0.01em; }
+header p { margin: 0; color: var(--muted); }
+.daybar { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; margin: 22px 0 14px; }
+.daybar h2 { margin: 0; font-size: 1.15rem; }
+.daybar .meta { color: var(--muted); font-size: 0.88rem; }
+.controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 18px; }
+.chip { border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px;
+  padding: 5px 12px; font: inherit; font-size: 0.85rem; cursor: pointer; }
+.chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--bg); }
+.chip .n { opacity: 0.7; margin-left: 4px; }
+.controls input, .controls select { font: inherit; font-size: 0.88rem; padding: 6px 10px; border-radius: 8px;
+  border: 1px solid var(--line); background: var(--surface); color: var(--ink); }
+.controls input { flex: 1 1 180px; min-width: 0; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px;
+  margin-bottom: 10px; display: grid; grid-template-columns: 44px 1fr; gap: 0 14px; }
+.score { width: 44px; height: 44px; border-radius: 10px; display: grid; place-items: center;
+  font-weight: 700; font-size: 1.1rem; font-variant-numeric: tabular-nums; }
+.s-hi { color: var(--hi); background: var(--hi-bg); }
+.s-mid { color: var(--mid); background: var(--mid-bg); }
+.s-lo { color: var(--lo); background: var(--lo-bg); }
+.card h3 { margin: 0 0 3px; font-size: 1.02rem; line-height: 1.35; }
+.card h3 a { color: var(--ink); text-decoration: none; }
+.card h3 a:hover { color: var(--accent); text-decoration: underline; }
+.by { color: var(--muted); font-size: 0.85rem; }
+.venue { font-size: 0.83rem; margin-top: 2px; display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: center; }
+.pub { font-weight: 600; }
+.pub.arxiv { color: var(--arxiv); } .pub.elsevier { color: var(--elsevier); } .pub.ieee { color: var(--ieee); }
+.pub.informs { color: var(--informs); } .pub.springer { color: var(--springer); } .pub.acm { color: var(--acm); } .pub.conf { color: var(--conf); } .pub.other { color: var(--other); }
+.tag { font-size: 0.75rem; background: var(--chip); border-radius: 6px; padding: 1px 7px; color: var(--muted); }
+.reason { margin: 8px 0 0; }
+details { margin-top: 6px; font-size: 0.88rem; color: var(--muted); }
+details summary { cursor: pointer; }
+.empty { color: var(--muted); padding: 28px 0; text-align: center; }
+.archive { margin-top: 40px; border-top: 1px solid var(--line); padding-top: 16px; }
+.archive h2 { font-size: 1rem; margin: 0 0 10px; }
+.archive ul { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.archive a { display: inline-block; padding: 4px 10px; border-radius: 8px; background: var(--surface);
+  border: 1px solid var(--line); font-size: 0.85rem; text-decoration: none; color: var(--ink); }
+.archive a.cur { border-color: var(--accent); color: var(--accent); }
+footer { margin-top: 28px; color: var(--muted); font-size: 0.8rem; }
+.theme { float: right; }
+@media (max-width: 520px) {
+  .card { grid-template-columns: 1fr; }
+  .score { width: auto; height: auto; justify-self: start; padding: 2px 10px; margin-bottom: 6px; font-size: 0.95rem; }
+}
+</style>
+<script>
+try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <button class="chip theme" id="theme" type="button" aria-label="Toggle colour theme">◐</button>
+  <h1>E-Bus &amp; Transport Research Feed</h1>
+  <p>Daily papers on electric-bus operations, traffic simulation, agentic AI, AI for optimisation and grid integration</p>
+</header>
+
+<div class="daybar">
+  <h2>Today · 2026-12-25</h2>
+  <span class="meta">23 relevant of 185 screened · 25869 new papers fetched</span>
+</div>
+
+<div class="controls" role="group" aria-label="Filters">
+  <button class="chip" type="button" data-topic="" aria-pressed="true">All<span class="n">23</span></button>
+<button class="chip" type="button" data-topic="ebus" aria-pressed="false">E-bus scheduling &amp; charging<span class="n">5</span></button><button class="chip" type="button" data-topic="sim" aria-pressed="false">Traffic simulation &amp; calibration<span class="n">1</span></button><button class="chip" type="button" data-topic="llm" aria-pressed="false">LLM &amp; agentic AI<span class="n">8</span></button><button class="chip" type="button" data-topic="ai4opt" aria-pressed="false">AI for optimisation<span class="n">5</span></button><button class="chip" type="button" data-topic="grid" aria-pressed="false">Transport-grid integration<span class="n">4</span></button>  <input id="q" type="search" placeholder="Search title, author, venue…" aria-label="Search">
+  <select id="sort" aria-label="Sort">
+    <option value="score">By relevance</option>
+    <option value="date">By date</option>
+    <option value="venue">By venue</option>
+  </select>
+</div>
+
+<main id="list">
+  <article class="card" data-topic="ebus" data-score="10" data-date="2026-12-24" data-venue="European Journal of Operational Research"
+           data-text="dynamic constraint aggregation for the multiple-depot bus scheduling problem nadia rasouli guy desaulniers mohammed saddoune françois soumis european journal of operational research">
+    <div class="score s-hi" title="Relevance 10/10">10</div>
+    <div>
+      <h3><a href="https://doi.org/10.1016/j.ejor.2026.12.023" target="_blank" rel="noopener">Dynamic constraint aggregation for the multiple-depot bus scheduling problem</a></h3>
+<div class="by">Nadia Rasouli, Guy Desaulniers, Mohammed Saddoune, François Soumis</div>      <div class="venue">
+        <span class="pub elsevier">Elsevier</span>
+        <span>European Journal of Operational Research</span><span class="by">2026-12-24</span>
+<span class="tag">E-bus scheduling &amp; charging</span><span class="tag" title="No abstract in open metadata; scored from the title">title only</span>      </div>
+      <p class="reason">Dynamic constraint aggregation for multiple-depot bus scheduling is a direct match to the MDEVSP-style column generation work.</p>
+    </div>
+  </article>
+  <article class="card" data-topic="ebus" data-score="9" data-date="2026-12-24" data-venue="Transportation Research Part D"
+           data-text="llm-enabled function-aware vehicle-size adjustment for electric bus fleets riyong bao binglin li pu wang dazhi zhao shengnan li qinyu xie transportation research part d">
+    <div class="score s-hi" title="Relevance 9/10">9</div>
+    <div>
+      <h3><a href="https://doi.org/10.1016/j.trd.2026.105810" target="_blank" rel="noopener">LLM-enabled function-aware vehicle-size adjustment for electric bus fleets</a></h3>
+<div class="by">Riyong Bao, Binglin Li, Pu Wang, Dazhi Zhao et al.</div>      <div class="venue">
+        <span class="pub elsevier">Elsevier</span>
+        <span>Transportation Research Part D</span><span class="by">2026-12-24</span>
+<span class="tag">E-bus scheduling &amp; charging</span><span class="tag" title="No abstract in open metadata; scored from the title">title only</span>      </div>
+      <p class="reason">LLM-enabled vehicle-size adjustment for electric bus fleets sits directly on the researcher&#39;s e-bus fleet operations and LLM decision-making interests.</p>
+    </div>
+  </article>
+  <article class="card" data-topic="ebus" data-score="8" data-date="2026-12-23" data-venue="arXiv cs.LG"
+           data-text="a two-stage mcts framework for multi-vibrator routing and activation-time scheduling under td rule constraints li long chunxia zhang shangyi gao jiangshe zhang yan wang long wu arxiv cs.lg">
+    <div class="score s-hi" title="Relevance 8/10">8</div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2612.38432" target="_blank" rel="noopener">A two-stage MCTS framework for multi-vibrator routing and activation-time scheduling under TD rule constraints</a></h3>
+<div class="by">Li Long, Chunxia Zhang, Shangyi Gao, Jiangshe Zhang et al.</div>      <div class="venue">
+        <span class="pub arxiv">arXiv</span>
+        <span>arXiv cs.LG</span><span class="by">2026-12-23</span>
+<span class="tag">E-bus scheduling &amp; charging</span>      </div>
+      <p class="reason">MILP and two-stage MCTS for multi-vehicle routing with activation scheduling and makespan minimisation, closely matching multi-depot routing and scheduling work.</p>
+      <details><summary>Abstract</summary><p>Efficient vibrator routing and activation-time scheduling are central to improving the productivity of vibroseis acquisition. In this problem, the required temporal separation between activations depends on the spatial distance between source points, leading to tightly coupled routing and scheduling decisions. The resulting problem can be viewed as a variant of the multi-depot open vehicle routing problem with additional disjunctive constraints on activation start times. This paper investigates the multi-vibrator routing and activation-time scheduling problem in vibroseis acquisition and formulates a mixed-integer linear programming model to minimize the makespan. To address the computational complexity arising in large-scale scenarios, we develop a two-stage optimization framework. In the first stage, a constrained deterministic annealing (CDA) algorithm is used to decompose the original problem into depot-oriented and workloadbalanced clusters. In the second stage, Monte Carlo tree search (MCTS) is employed to construct localized vibrator routes. To evaluate candidate routes, a TD-aware activation-time scheduling subproblem is solved, and the resulting makespan is incorporated into the MCTS reward function to guide route exploration. Experimental results on field vibroseis acquisition datasets show that the proposed framework significantly reduces both route length and completion time compared with expert-designed routes, demonstrating its effectiveness for large-scale vibroseis acquisition operations.</p></details>
+    </div>
+  </article>
+  <article class="card" data-topic="grid" data-score="8" data-date="2026-12-23" data-venue="arXiv eess.SY"
+           data-text="multi-stage data center-grid co-expansion with interacting decision-dependent uncertainties ruizhang yang hao zhu charalambos konstantinou arxiv eess.sy">
+    <div class="score s-hi" title="Relevance 8/10">8</div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2612.39336" target="_blank" rel="noopener">Multi-Stage Data Center-Grid Co-Expansion with Interacting Decision-Dependent Uncertainties</a></h3>
+<div class="by">Ruizhang Yang, Hao Zhu, Charalambos Konstantinou</div>      <div class="venue">
+        <span class="pub arxiv">arXiv</span>
+        <span>arXiv eess.SY</span><span class="by">2026-12-23</span>
+<span class="tag">Transport-grid integration</span>      </div>
+      <p class="reason">Multi-stage robust data-centre and grid co-expansion with decision-dependent uncertainty; directly addresses transport-free grid planning under uncertainty with methods the researcher would use.</p>
+      <details><summary>Abstract</summary><p>Expanding artificial intelligence (AI) data centers (DCs) changes both computing capacity and the disturbances the grid must accommodate. The planning value of anticipating one disturbance can therefore depend on which other risks influence investment. We develop a multi-stage robust DC--grid co-expansion framework incorporating four interacting channels of decision-dependent uncertainty (DDU). Computing expansion affects future workloads and synchronized power deviations, while renewable investment and progressive interconnection determine potential losses of renewable output and grid access. Investment-dependent affine mappings over a fixed uncertainty polytope enable separate vertex tests for feasibility and worst-case operating cost under the stated linear recourse and boundedness conditions. These results support a feasibility-aware column-and-constraint generation algorithm. We evaluate all 16 channel combinations under common physical mappings and quantify non-additivity through Shapley attribution and grouped interaction contrasts. Relative to planning with frozen exposures, full-DDU planning reduces discounted costs by 40.74% on IEEE RTS-24 and 6.44% on the IEEE 118-bus system. The dominant Shapley contribution shifts from renewable availability to synchronized power deviations. On the 118-bus system, jointly modeling renewable and grid-access risks raises evaluated cost by $1.043~billion when both computing channels are frozen but saves $279~million when both are active. These findings can help utilities and DC developers coordinate the timing and scale of infrastructure investments to accommodate growing AI workloads at lower system-wide costs.</p></details>
+    </div>
+  </article>
+  <article class="card" data-topic="ai4opt" data-score="8" data-date="2026-12-23" data-venue="arXiv cs.AI"
+           data-text="schedagent: towards closing long-standing open instances in job shop scheduling with llm agents kuan xu ni zhang zhiguang cao arxiv cs.ai">
+    <div class="score s-hi" title="Relevance 8/10">8</div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2612.38480" target="_blank" rel="noopener">SchedAgent: Towards Closing Long-Standing Open Instances in Job Shop Scheduling with LLM Agents</a></h3>
+<div class="by">Kuan Xu, Ni Zhang, Zhiguang Cao</div>      <div class="venue">
+        <span class="pub arxiv">arXiv</span>
+        <span>arXiv cs.AI</span><span class="by">2026-12-23</span>
+<span class="tag">AI for optimisation</span>      </div>
+      <p class="reason">LLM agents write programs to improve job shop schedules and lower bounds, closely matching the researcher&#39;s LLM-plus-optimisation and scheduling interests.</p>
+      <details><summary>Abstract</summary><p>Job shop and flexible job shop scheduling underlie production planning in discrete manufacturing, yet even extensively studied benchmarks retain long-standing gaps between the best known schedules and proven lower bounds. These gaps limit how precisely industrial scheduling software can be assessed. Large language model agents can write and run programs to narrow them, but many runs fail, and the failures differ in what they rule out. This article presents SchedAgent, an industrial informatics workflow in which agents develop programs for better schedules and stronger lower bounds under human-defined objectives and computing budgets. Each run is recorded with its outcome and the decisions that it held fixed, which together determine what the next experiment must reopen and whether a bound may change. An independent certification layer checks every schedule and proof before it enters the record. Starting from a frozen snapshot of 150 open benchmark instances, SchedAgent produced 70 strictly better schedules and 25 strictly stronger lower bounds and closed 10 flexible job shop instances, whose schedules now match a valid lower bound. On all 10 Taillard instances with one million operations, it improved both bounds and reduced the optimality gap by 10.3\% to 13.0\%. The workflow also carried over to sequence-dependent setup times, where two agents closed all 9 open instances of the SDST-HUdata benchmark.</p></details>
+    </div>
+  </article>
+  <article class="card" data-topic="ebus" data-score="8" data-date="2026-12-22" data-venue="arXiv cs.AI"
+           data-text="uamcoord: spatiotemporal reinforcement learning for on-demand network-level evtol service scheduling aoyu pang maonan wang chung shue chen zhiwei yang man-on pun arxiv cs.ai">
+    <div class="score s-hi" title="Relevance 8/10">8</div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2612.36439" target="_blank" rel="noopener">UAMCoord: Spatiotemporal Reinforcement Learning for On-Demand Network-Level eVTOL Service Scheduling</a></h3>
+<div class="by">Aoyu Pang, Maonan Wang, Chung Shue Chen, Zhiwei Yang et al.</div>      <div class="venue">
+        <span class="pub arxiv">arXiv</span>
+        <span>arXiv cs.AI</span><span class="by">2026-12-22</span>
+<span class="tag">E-bus scheduling &amp; charging</span>      </div>
+      <p class="reason">RL for coordinating a charging-constrained eVTOL fleet across OD services with action masking; closely analogous to electric fleet dispatch and charging scheduling.</p>
+      <details><summary>Abstract</summary><p>On-demand urban air mobility requires the coordination of a limited fleet of electric vertical takeoff and landing (eVTOL) aircraft across competing origin-destination (OD) services under stochastic demand. Each dispatch serves current passengers while determining when and where the aircraft becomes available after route-dependent flight, turnaround, and charging operations, thus coupling immediate service with future network capacity. We formulate network-level eVTOL dispatching as a constrained intertemporal service-scheduling problem and propose UAMCoord, a structure-aware spatiotemporal reinforcement learning framework. UAMCoord constructs OD-aligned representations of heterogeneous demand, vertiport, and fleet states, uses selective state-space modeling to capture demand dynamics and delayed aircraft recovery, and converts learned service priorities into feasible dispatch decisions through action masking. Experiments on three- and five-vertiport networks under diverse spatiotemporal demand patterns show that UAMCoord achieves full service coverage and consistently reduces passenger delays compared with representative rule-based and learning-based methods. The results demonstrate that explicitly modeling the spatiotemporal effects of service activation enables effective network-level eVTOL coordination. The source code is available at https://github.com/Traffic-Alpha/UAMCoord</p></details>
+    </div>
+  </article>
+  <article class="card" data-topic="ai4opt" data-score="7" data-date="2026-12-22" data-venue="arXiv cs.LG"
+           data-text="neural cellular automata for combinatorial optimization idriss malek abdessalam ed-dib arxiv cs.lg">
+    <div class="score s-mid" title="Relevance 7/10">7</div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2612.37874" target="_blank" rel="noopener">Neural Cellular Automata for Combinatorial Optimization</a></h3>
+<div class="by">Idriss Malek, Abdessalam Ed-dib</div>      <div class="venue">
+        <span class="pub arxiv">arXiv</span>
+        <span>arXiv cs.LG</span><span class="by">2026-12-22</span>
+<span class="tag">AI for optimisation</span>      </div>
+      <p class="reason">Learned neural local rules for combinatorial optimisation with transfer to unseen graphs; directly on learning-to-optimise and neural solver interests.</p>
+      <details><summary>Abstract</summary><p>Popular heuristics for solving combinatorial optimization problems on graphs, such as greedy descent, simulated annealing, and Langevin-based samplers, often rely on local search and sampling methods. These methods use hand-designed rules to explore the space of feasible solutions. In contrast, neural solvers learn a distribution over the space of feasible solutions, with the goal of assigning more mass to low-energy samples. However, they do not consistently outperform strong sampling methods and can show a significant decrease in performance on unfamiliar graph families. In this work, we investigate whether a learned neural local rule can compete with both traditional heuristics and neural solvers while also transferring to unseen graph families. We introduce Neural Cellular Automata for Combinatorial Optimization (NCA-CO), in which each variable updates its state based on its neighbors&#39; states using a small neural network shared across the graph. To train this neural rule without labels, we optimize the expected objective value at the end of a multi-step rollout, allowing worsening moves that contribute to a lower final energy. Across seven benchmarks, NCA-CO achieves the best or joint-best result in 20 of 21 time-matched comparisons with the baselines. The learned rule also transfers better to unseen graph families than other neural solvers. Code and pretrained models: https://github.com/Idriss-Malek/NCACO</p></details>
+    </div>
+  </article>
+  <article class="card" data-topic="llm" data-score="7" data-date="2026-12-22" data-venue="arXiv cs.MA · AAMAS 2027"
+           data-text="threshold-based leader selection in heterogeneous llm agent teams rongzhi zhang x. jessie yang cong shi arxiv cs.ma · aamas 2027">
+    <div class="score s-mid" title="Relevance 7/10">7</div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2612.37485" target="_blank" rel="noopener">Threshold-Based Leader Selection in Heterogeneous LLM Agent Teams</a></h3>
+<div class="by">Rongzhi Zhang, X. Jessie Yang, Cong Shi</div>      <div class="venue">
+        <span class="pub arxiv">arXiv</span>
+        <span>arXiv cs.MA · AAMAS 2027</span><span class="by">2026-12-22</span>
+<span class="tag">LLM &amp; agentic AI</span>      </div>
+      <p class="reason">Threshold-based leader selection for multi-agent LLM teams with guarantees, a clear multi-agent decision-making method relevant to transit disruption coordination.</p>
+      <details><summary>Abstract</summary><p>Recent studies suggest that leadership structures can improve coordination in teams of large language model (LLM) agents, but appointing the wrong leader can significantly degrade team performance. This raises a key organizational question: not only who should lead, but when the evidence is strong enough to justify appointing a leader at all. However, in many existing LLM-based frameworks, leader selection is driven by episode-local judgments or unstructured long-horizon memory, which can be brittle under prompt variability and growing interaction histories. We propose a framework for robust leader selection in heterogeneous LLM-agent teams operating over repeated episodes. After each episode, an LLM Evaluator summarizes every agent&#39;s leadership-related behavior into a Leadership Performance Index (LPI), which supports aggregation across episodes. A threshold-based appointment rule then commits to a leader only when the accumulated evidence is sufficiently strong. We provide theoretical guarantees that, under mild assumptions, our framework identifies the best agent with high probability and avoids costly appointments when no agent is a suitable leader. We evaluate the proposed framework in the Blocks World for Teams (BW4T) environment. The framework improves coordination efficiency and reduces task completion time compared with leaderless coordination and with ablations that remove cross-episode aggregation or thresholding, and it matches raw trajectory concatenation at substantially lower context overhead.</p></details>
+    </div>
+  </article>
+  <article class="card" data-topic="ebus" data-score="6" data-date="2026-12-24" data-venue="Transportation Science"
+           data-text="transportation and production planning for open-pit coal mines lu zhen zheyi tan linying yang transportation science">
+    <div class="score s-mid" title="Relevance 6/10">6</div>
+    <div>
+      <h3><a href="https://doi.org/10.1287/trsc.2025.0501" target="_blank" rel="noopener">Transportation and Production Planning for Open-Pit Coal Mines</a></h3>
+<div class="by">Lu Zhen, Zheyi Tan, Linying Yang</div>      <div class="venue">
+        <span class="pub informs">INFORMS</span>
+        <span>Transportation Science</span><span class="by">2026-12-24</span>
+<span class="tag">E-bus scheduling &amp; charging</span>      </div>
+      <p class="reason">Route-based MILP with branch-and-price for autonomous truck fleet sizing in mining; close to fleet scheduling methods the researcher uses, though not electric or bus-focused.</p>
+    </div>
+  </article>
+  <article class="card" data-topic="llm" data-score="6" data-date="2026-12-23" data-venue="arXiv astro-ph.IM"
+           data-text="camsper: a governed agentic ai platform for data-intensive science a. molaeinezhad m. riello n. a. walton r. daniels f. de angeli e. a. gonzález-solares d. bressan g. d&#39;ago l. smith t. whitmarsh p. burgess arxiv astro-ph.im">
+    <div class="score s-mid" title="Relevance 6/10">6</div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2612.39236" target="_blank" rel="noopener">CAMSPER: a governed agentic AI platform for data-intensive science</a></h3>
+<div class="by">A. Molaeinezhad, M. Riello, N. A. Walton, R. Daniels et al.</div>      <div class="venue">
+        <span class="pub arxiv">arXiv</span>
+        <span>arXiv astro-ph.IM</span><span class="by">2026-12-23</span>
+<span class="tag">LLM &amp; agentic AI</span>      </div>
+      <p class="reason">Governed agentic platform where agents plan, run scientific tools and computing jobs; relevant agentic system architecture for operational workflows.</p>
+      <details><summary>Abstract</summary><p>We present CAMSPER, the Cambridge Scientific Platform for Exploration and Research, a governed agentic AI platform for data-intensive scientific research. It serves both data-oriented scientists and the engineers who build and run the infrastructure of large projects and surveys, with tools for each. CAMSPER agents plan multi-step work, reason over a project&#39;s documents, code and data, run scientific tools and computing jobs, and support software development, using models on our own processors, in the Zenith LLM library provided by the Research Computing Services of the University of Cambridge and from commercial providers. Project knowledge is drawn from repositories, documents and team discussions, and models are managed in a Model Studio. Agents work across the projects a user belongs to, and the platform improves through reviewed project memory and lessons. They work within a project-defined governance framework that controls which knowledge, models and tools are available to each user, and records what was done. The platform is reached through web, command-line and embedded interfaces. Originally developed for large astronomical surveys, it is now being deployed by several data-intensive scientific projects, including multidisciplinary work in cancer research. We describe its main capabilities, current research deployments and an evaluation of what project knowledge and tools add to a model.</p></details>
+    </div>
+  </article>
+  <article class="card" data-topic="llm" data-score="6" data-date="2026-12-22" data-venue="arXiv cs.AI"
+           data-text="catpaw: an agentic system for computational catalysis through graph engineering situo zhang xuanze lin lu chen xianyang zhang zichen zhu hanqi li bo chen xueqing gong yuqiang li xin chen kai yu arxiv cs.ai">
+    <div class="score s-mid" title="Relevance 6/10">6</div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2612.37106" target="_blank" rel="noopener">CatPaw: an agentic system for computational catalysis through graph engineering</a></h3>
+<div class="by">Situo Zhang, Xuanze Lin, Lu Chen, Xianyang Zhang et al.</div>      <div class="venue">
+        <span class="pub arxiv">arXiv</span>
+        <span>arXiv cs.AI</span><span class="by">2026-12-22</span>
+<span class="tag">LLM &amp; agentic AI</span>      </div>
+      <p class="reason">Multi-agent system executing DAG-based computational workflows with validation and memory; agentic scientific pipeline relevant to the researcher&#39;s agent interests.</p>
+      <details><summary>Abstract</summary><p>Catalysis research increasingly employs density functional theory to uncover atomistic mechanisms and accelerate catalyst discovery, yet translating scientific questions into reliable computational studies still requires substantial expertise and manual coordination. Here we introduce CatPaw, an autonomous multi-agent system for end-to-end computational studies in catalysis. CatPaw integrates 30 scientific and computational tools that support structure modeling, first-principles computation, validation, and analysis. Its hierarchical architecture organizes each study as an executable directed acyclic graph, coordinates dependent calculations through staged validation, and distills prior outcomes, failures, and recovery strategies into reusable memory. To evaluate these capabilities, we introduce CatBench, an expert-curated benchmark comprising 72 tasks spanning structural optimization, electronic characterization, and reaction modeling. Evaluation on CatBench demonstrates that CatPaw consistently outperforms existing agent frameworks across diverse computational tasks in scientific accuracy and task completion. Two case studies in heterogeneous catalysis further assess CatPaw&#39;s ability to address scientific questions concerning defect-induced electron localization and surface reaction mechanisms. Together, these capabilities establish CatPaw as a practical agentic infrastructure for augmenting chemists and accelerating reliable catalyst discovery.</p></details>
+    </div>
+  </article>
+  <article class="card" data-topic="ai4opt" data-score="6" data-date="2026-12-23" data-venue="arXiv cs.NE"
+           data-text="co-evolving large language model with vehicle routing solver: an llm-evolved hybrid genetic search zihao guo yiding shi xia jiang yaoxin wu jie gao andrea araldo awais hussain sani nassima ould-ouali mounîm el-yacoubi arxiv cs.ne">
+    <div class="score s-mid" title="Relevance 6/10">6</div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2612.39417" target="_blank" rel="noopener">Co-Evolving Large Language Model with Vehicle Routing Solver: An LLM-Evolved Hybrid Genetic Search</a></h3>
+<div class="by">Zihao Guo, Yiding Shi, Xia Jiang, Yaoxin Wu et al.</div>      <div class="venue">
+        <span class="pub arxiv">arXiv</span>
+        <span>arXiv cs.NE</span><span class="by">2026-12-23</span>
+<span class="tag">AI for optimisation</span>      </div>
+      <p class="reason">LLM-evolved operators for Hybrid Genetic Search on VRPs; relevant to AI for optimisation and routing metaheuristics, though not electric or bus-specific.</p>
+      <details><summary>Abstract</summary><p>Vehicle Routing Problems (VRPs) are a fundamental class of combinatorial optimization problems aimed to find high-quality routes for vehicles under operational constraints. Despite decades of study in operations research, VRPs remain computationally challenging due to their NP-hardness, with additional difficulty introduced by the diverse constraint structures that arise across different variants. Hybrid Genetic Search (HGS) has emerged as a state-of-the-art metaheuristic framework for many VRP variants. However, its performance still depends heavily on manually designed search operators and empirical parameter tuning, limiting its ability to adapt automatically to complex and diverse problem settings. To address the limitation, we propose EvoHGS, a large language model (LLM)-guided evolutionary framework that automatically improves HGS across the VRP family. EvoHGS integrates LLM-based heuristic generation with evolutionary search, allowing candidate HGS operators to be generated, evaluated, selected, and refined through an iterative optimization process. To further align generation with downstream search performance, EvoHGS uses feedback collected during evolution to finetune the LLM via reinforcement learning. This enables the model to progressively produce operators that are better adapted to the search dynamics of HGS across VRP variants. Experiments on multiple VRP variants show that EvoHGS consistently outperforms the original HGS baseline at the scale used for evolution, remains competitive when the evolved operators are applied to larger instances, and demonstrates promising zero-shot generalization to unseen VRP variants.</p></details>
+    </div>
+  </article>
+  <article class="card" data-topic="grid" data-score="6" data-date="2026-12-22" data-venue="arXiv eess.SY"
+           data-text="distributed clearing of electric aircraft charging under pll synchronization constraints ziqi zhang arxiv eess.sy">
+    <div class="score s-mid" title="Relevance 6/10">6</div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2612.36269" target="_blank" rel="noopener">Distributed Clearing of Electric Aircraft Charging Under PLL Synchronization Constraints</a></h3>
+<div class="by">Ziqi Zhang</div>      <div class="venue">
+        <span class="pub arxiv">arXiv</span>
+        <span>arXiv eess.SY</span><span class="by">2026-12-22</span>
+<span class="tag">Transport-grid integration</span>      </div>
+      <p class="reason">Joint electric aircraft charging and feeder scheduling with stability constraints; charging scheduling on a weak grid with V2G, close to the grid-integration interests.</p>
+      <details><summary>Abstract</summary><p>Flight schedules determine where electric aircraft can charge and which chargers can supply reactive power. On a weak feeder, these decisions also affect the ability of grid-following converters to synchronize. We formulate joint fleet and feeder scheduling as a second-order cone program with a sufficient stability condition for a reduced model of phase-locked loops (PLLs) with common proportional and integral gains. The condition bounds each pairwise interaction over a continuous interval of voltage angle differences. A scaled diagonally dominant decomposition then couples these bounds to the squared voltages and power flows used in dispatch. A two-block alternating direction method of multipliers separates the fleet and network decisions. On a public 33-bus feeder with four synthetic airports, imposing the synchronization condition raises system cost by 0.22%. At the selected stiffness requirement, disabling reactive support makes the constrained problem infeasible even with vehicle-to-grid discharge available. The distributed method meets both stopping tolerances in 71 iterations. Independent AC power-flow recovery confirms steady-state feasibility for the reported feasible policies. The stability guarantee applies at the scheduled voltage magnitudes and uniformly over the prescribed angle intervals of the reduced model.</p></details>
+    </div>
+  </article>
+  <article class="card" data-topic="ai4opt" data-score="6" data-date="2026-12-22" data-venue="arXiv cs.AI"
+           data-text="evolutionary-potential-aware iterative preference learning for llm-based automatic heuristic design jiawei xu zhuo-yong huang feng-feng wei wei-neng chen arxiv cs.ai">
+    <div class="score s-mid" title="Relevance 6/10">6</div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2612.37335" target="_blank" rel="noopener">Evolutionary-Potential-Aware Iterative Preference Learning for LLM-Based Automatic Heuristic Design</a></h3>
+<div class="by">Jiawei Xu, Zhuo-Yong Huang, Feng-Feng Wei, Wei-Neng Chen</div>      <div class="venue">
+        <span class="pub arxiv">arXiv</span>
+        <span>arXiv cs.AI</span><span class="by">2026-12-22</span>
+<span class="tag">AI for optimisation</span>      </div>
+      <p class="reason">LLM-based automatic heuristic design with MCTS and preference learning; relevant to learned heuristics for combinatorial optimisation, but tested on ACO rather than scheduling.</p>
+      <details><summary>Abstract</summary><p>Automatic Heuristic Design (AHD) uses large language models (LLMs) to construct heuristics for complex optimization problems. Existing LLM adaptation methods largely learn from the immediate performance of generated heuristics, overlooking the longer-term evolutionary potential revealed by their descendants. Search trees naturally preserve parent--descendant relationships and the outcomes of subsequent exploration, providing preference supervision. We propose an evolutionary-potential-aware iterative preference learning framework for LLM-based AHD that converts this information into search-feedback signals. After each MCTS expansion, newly observed descendants update the Evolutionary Potential Score (EPS) of their ancestors; pairwise order reversals in local rankings then yield search-feedback preference pairs. These pairs encode future search value and complement adjacent on-policy preferences for the immediate quality of newly generated candidates. We use both signals to fine-tune a local LLM through direct preference optimization. The updated LLM subsequently guides MCTS exploration, closing the iterative search--learning loop. With shared operator weights and a quantized 7B model, MCTS-EPPL achieves the best LLM-based AHD result in eight of nine ACO task--scale settings and converges rapidly across all four tasks. Code is available at https://github.com/xu-0502/MCTS-EPPL.</p></details>
+    </div>
+  </article>
+  <article class="card" data-topic="sim" data-score="6" data-date="2026-12-23" data-venue="arXiv eess.SY"
+           data-text="field calibration of a multibody simulation model of a forwarder operating in rough terrain arvid fälldin sofi nordström andreas grönlund mikael lundbäck håkan grahn morgan rossander erik wallin viktor wiberg tommy löfstedt martin servin arxiv eess.sy">
+    <div class="score s-mid" title="Relevance 6/10">6</div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2612.38806" target="_blank" rel="noopener">Field calibration of a multibody simulation model of a forwarder operating in rough terrain</a></h3>
+<div class="by">Arvid Fälldin, Sofi Nordström, Andreas Grönlund, Mikael Lundbäck et al.</div>      <div class="venue">
+        <span class="pub arxiv">arXiv</span>
+        <span>arXiv eess.SY</span><span class="by">2026-12-23</span>
+<span class="tag">Traffic simulation &amp; calibration</span>      </div>
+      <p class="reason">Multibody vehicle simulator calibrated with staged Bayesian optimisation on logged field data; close to the calibration methodology though for forwarders, not buses.</p>
+      <details><summary>Abstract</summary><p>Field data offer a way to calibrate heavy-vehicle simulators when access to the machines and details of their design and control is limited. What those measurements reveal depends on which mechanisms dominate the vehicle response under different terrain, loading, and driving conditions. We develop a multibody simulation model of a forestry forwarder to predict vehicle motion and fuel consumption in rough terrain. We calibrate the model by staged Bayesian optimization using routinely logged signals from an open field dataset. The procedure splits calibration into lower-dimensional subproblems based on differences between speed-controlled and torque- or power-limited operation. At a comparable simulation budget, it achieves a lower validation loss than fitting all parameters simultaneously. On held-out on- and off-road runs, the relative mean absolute errors are 9% in driving speed and 12% in fuel consumption rate. Across the 51 min 9 s validation set, the net relative errors in the corresponding totals are 1.6% and 2.8%, respectively.</p></details>
+    </div>
+  </article>
+  <article class="card" data-topic="grid" data-score="6" data-date="2026-12-22" data-venue="arXiv cs.AI"
+           data-text="guardrails against herding and oscillation of large language model home energy agents in iot demand response hanwen zhang dusit niyato yinqiu liu wei zhang arxiv cs.ai">
+    <div class="score s-mid" title="Relevance 6/10">6</div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2612.37185" target="_blank" rel="noopener">Guardrails against herding and oscillation of large language model home energy agents in IoT demand response</a></h3>
+<div class="by">Hanwen Zhang, Dusit Niyato, Yinqiu Liu, Wei Zhang</div>      <div class="venue">
+        <span class="pub arxiv">arXiv</span>
+        <span>arXiv cs.AI</span><span class="by">2026-12-22</span>
+<span class="tag">Transport-grid integration</span>      </div>
+      <p class="reason">LLM home energy agents for EV charging under time-of-use pricing and demand response; touches charging flexibility and grid peaks.</p>
+      <details><summary>Abstract</summary><p>Large language model (LLM)-based Internet of Things (IoT) agents can schedule home electricity consumption based on dynamic prices, operating constraints of energy consumption units, and user preferences. However, when many homes use similar LLMs, their IoT agents can exhibit suboptimal behaviors. Under time-of-use pricing, simultaneous consumption scheduled by the IoT agents can create a new demand peak. Under real-time pricing, the peak can fluctuate between hours on consecutive days. To mitigate these effects, this paper proposes guardrails for IoT agents on home energy gateways. First, we measure how each IoT agent selects among equally priced hours and responds to energy price changes. We use these measurements to analyze the stability of price feedback and the effect on aggregate demand. Second, we develop gateway controls that randomize EV charging among schedules of similar cost and regulate how often agents revise their plans. Third, we evaluate these controls in a software testbed with 100 simulated homes and schedules generated by two LLMs. Under time-of-use pricing, randomizing EV charging among schedules of similar cost reduces the mean daily peak demand by 13% to 31% without increasing the mean household energy cost. The randomization and replanning controls require no LLM retraining and take approximately 14 and 3 us per schedule, respectively, in our Python implementation.</p></details>
+    </div>
+  </article>
+  <article class="card" data-topic="llm" data-score="6" data-date="2026-12-22" data-venue="arXiv cs.AI · NeurIPS 2026"
+           data-text="learning to surpass: training tool-using agents with anchored feedback john gkountouras fengjun wang angelantonio castelli satendra kumar arxiv cs.ai · neurips 2026">
+    <div class="score s-mid" title="Relevance 6/10">6</div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2612.36912" target="_blank" rel="noopener">Learning to Surpass: Training Tool-Using Agents with Anchored Feedback</a></h3>
+<div class="by">John Gkountouras, Fengjun Wang, Angelantonio Castelli, Satendra Kumar</div>      <div class="venue">
+        <span class="pub arxiv">arXiv</span>
+        <span>arXiv cs.AI · NeurIPS 2026</span><span class="by">2026-12-22</span>
+<span class="tag">LLM &amp; agentic AI</span>      </div>
+      <p class="reason">Trains tool-using travel-planning agents with GRPO and comparative judge feedback; relevant agentic planning method, though not operational optimisation.</p>
+      <details><summary>Abstract</summary><p>Training tool-using agents for planning is challenging when high-quality demonstrations exist only as final outcomes without the intermediate tool traces that produced them. A common response is to impute traces and apply imitation learning, but this approach is indirect and structurally limited to matching the reference rather than improving upon it. We propose anchored comparative feedback: rather than imitating a reference plan, we train agents to surpass it under a comparative LLM judge while satisfying hard constraints. The anchor provides a stable optimization target, and comparing two identically rendered plans neutralizes surface-level judge biases. On TripTailor, a tool-augmented travel planning benchmark, anchored GRPO achieves 80.1% final success rate compared to 43.7% for imitation learning on imputed traces, with gains on both constraint satisfaction and LLM-judged preference that persist across judge families, rubrics, and a held-out reward model. Gains generalize beyond TripTailor, with a fivefold improvement on the held-out TravelPlanner benchmark. These results suggest that anchored comparative feedback offers an effective approach for learning transferable tool-using planners from outcome-only supervision.</p></details>
+    </div>
+  </article>
+  <article class="card" data-topic="llm" data-score="6" data-date="2026-12-22" data-venue="arXiv cs.AI"
+           data-text="lightspeed: trustworthy feedback for agentic improvement loops, tested on cuda kernel optimization sicheng zhao arxiv cs.ai">
+    <div class="score s-mid" title="Relevance 6/10">6</div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2612.37458" target="_blank" rel="noopener">Lightspeed: Trustworthy Feedback for Agentic Improvement Loops, Tested on CUDA Kernel Optimization</a></h3>
+<div class="by">Sicheng Zhao</div>      <div class="venue">
+        <span class="pub arxiv">arXiv</span>
+        <span>arXiv cs.AI</span><span class="by">2026-12-22</span>
+<span class="tag">LLM &amp; agentic AI</span>      </div>
+      <p class="reason">LLM-steered tree search with trustworthy evaluation for agentic code optimisation; relevant to LLM-driven optimisation loops and reliability.</p>
+      <details><summary>Abstract</summary><p>Agentic systems increasingly improve their own outputs, and in some cases their own code, by repeatedly proposing a change, evaluating it automatically, and keeping the better version. Such a loop can be no more reliable than its evaluator, because an optimizer capable of real progress is also capable of shifting its own measurement. We study this problem in CUDA kernel optimization, where the objective is physical, late gains amount to fractions of a percent, and spurious gains leave measurable traces. We present Lightspeed, an agentic kernel optimizer that treats the evaluator as part of the system under design. Lightspeed pins GPU clocks, accepts a change only after an interleaved paired comparison with a 3-sigma test, checks outputs against a float64 reference, restores device state before each reference run, and isolates every agent call in a sandbox. A language model steers a tree search over kernels, and each round targets the workload on which the parent kernel is slowest, with up to three separately judged edits that are recombined by code ownership. We also catalogue ten ways in which feedback was distorted during development, together with the safeguard that each one prompted. On a VAE ResNet block from SOL-ExecBench (20 workloads, RTX 5090), none of 15 comparisons of a kernel with itself was accepted, and searches steered by MCTS, combined with several manual edits, produced a kernel 2.14x faster than the fastest PyTorch implementation we could construct. In a later batch steered by a language model and seeded mostly with published kernels, six-hour searches outperformed the PyTorch reference on all 14 problems, by 4.24x in geometric mean. The search improves kernels rather than itself. We argue that such safeguards are a precondition for systems that do modify themselves, and we identify the experiments needed to test this claim.</p></details>
+    </div>
+  </article>
+  <article class="card" data-topic="llm" data-score="6" data-date="2026-12-22" data-venue="arXiv cs.AI"
+           data-text="opal: opponent-aware planning with beliefs over hidden preferences for llm agents under incomplete information li yunfan yu zhao jiatang luo jiawei wang bingbing xu huawei shen arxiv cs.ai">
+    <div class="score s-mid" title="Relevance 6/10">6</div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2612.36504" target="_blank" rel="noopener">OPAL: Opponent-Aware Planning with Beliefs over Hidden Preferences for LLM Agents under Incomplete Information</a></h3>
+<div class="by">Li Yunfan, Yu Zhao, Jiatang Luo, Jiawei Wang et al.</div>      <div class="venue">
+        <span class="pub arxiv">arXiv</span>
+        <span>arXiv cs.AI</span><span class="by">2026-12-22</span>
+<span class="tag">LLM &amp; agentic AI</span>      </div>
+      <p class="reason">Planning under hidden opponent types for LLM agents with robust worst-case action selection; relevant decision-making under uncertainty, though not transport-focused.</p>
+      <details><summary>Abstract</summary><p>Large language model (LLM) agents have progressed from generating responses to making multi-step decisions, yet most planning frameworks assume complete information: participants are truthful and all decision-relevant information is exposed. Real interaction is often incomplete-information, as in negotiation, auctions, and strategic dialogue, where other participants&#39; payoff-relevant attributes form a hidden type and public behavior may deliberately mislead. Our analysis shows that conventional methods degrade sharply in such settings, with ReAct losing over 20% of its performance. Directly querying the LLM for the opponent&#39;s hidden state proves inaccurate, overconfident, and unstable as evidence accumulates. Furthermore, an accurate belief is in itself insufficient, since supplying it as prompt text typically collapses it to the most likely type at decision time, leaving remaining uncertainty unused in action selection. We therefore propose Opponent-Aware Planning (OPAL) to provide both an informative belief and a plan that remains sound while the type is in doubt. Rather than eliciting absolute probabilities, OPAL asks the LLM only for relative comparisons between adjacent values and aggregates them under an explicit bounded update, yielding a stable belief as evidence accrues. OPAL then transfers this belief into a compact set of plausible types and evaluates each candidate action by its worst case across the set, turning residual uncertainty into a robust decision instead of committing to a single state. Across incomplete-information environments, OPAL achieves substantial gains over the strongest baselines under both standard and strategically misleading settings, with extensive controls and ablations confirming the contributions of its belief and planning design.</p></details>
+    </div>
+  </article>
+  <article class="card" data-topic="llm" data-score="6" data-date="2026-12-22" data-venue="arXiv cs.SE"
+           data-text="one session or many? comparing how llm agents search code for specification violations lev zyurikov maria khodorchenko arxiv cs.se">
+    <div class="score s-mid" title="Relevance 6/10">6</div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2612.37939" target="_blank" rel="noopener">One Session or Many? Comparing How LLM Agents Search Code for Specification Violations</a></h3>
+<div class="by">Lev Zyurikov, Maria Khodorchenko</div>      <div class="venue">
+        <span class="pub arxiv">arXiv</span>
+        <span>arXiv cs.SE</span><span class="by">2026-12-22</span>
+<span class="tag">LLM &amp; agentic AI</span>      </div>
+      <p class="reason">Multi-session versus single-session LLM agents searching code for violations; agent workflow design with a planner, relevant to agentic pipeline evaluation.</p>
+      <details><summary>Abstract</summary><p>A software specification describes in natural language what a program should do and how it is built, from user scenarios and functional requirements to interfaces and architecture. Checking code against such a document differs from reviewing a pull request. A pull request comes with a diff that shows which code to read, while an automated reviewer that receives a specification and a repository has to find the relevant source files and tests for each requirement on its own. We build an LLM reviewer agent for this task and compare six workflows, each a different configuration of its pipeline. The agent extracts requirements from the specification and looks for violations in the code, either in one tool-using LLM session for all requirements or in separate sessions for groups of requirements formed by a planner. Optional stages rewrite requirements as acceptance criteria, add a code-aware mapper that points each requirement to the code worth inspecting, and add a critic that re-checks candidate findings without seeing the target issue. We evaluate the agent on 87 SWE-bench instances from six Python projects whose specifications cover the behavior broken by a historical issue, and an LLM judge decides whether a review finds that issue. Separate sessions per requirement group found the issue in 26 of 87 instances, against 18 for a single session, and left the fewest reviews incomplete, at the highest token cost. The mapper cut token use by about a fifth and the critic removed 11 to 21\% of candidate findings, with no significant change in detection. The six workflows found partly different issues and together covered 34 of 87. On the current versions of the projects, which the specifications describe, the agent never reported the fixed issues and produced 82\% fewer findings.</p></details>
+    </div>
+  </article>
+  <article class="card" data-topic="grid" data-score="6" data-date="2026-12-23" data-venue="arXiv eess.SY"
+           data-text="recovering secure ac operating points for operational simulation in large-scale power systems min yang jiaxin wang xiao cai runpu tang ning zhang chongqing kang arxiv eess.sy">
+    <div class="score s-mid" title="Relevance 6/10">6</div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2612.38466" target="_blank" rel="noopener">Recovering Secure AC Operating Points for Operational Simulation in Large-Scale Power Systems</a></h3>
+<div class="by">Min Yang, Jiaxin Wang, Xiao Cai, Runpu Tang et al.</div>      <div class="venue">
+        <span class="pub arxiv">arXiv</span>
+        <span>arXiv eess.SY</span><span class="by">2026-12-23</span>
+<span class="tag">Transport-grid integration</span>      </div>
+      <p class="reason">Recovers AC-feasible secure operating points from DC solutions for large power system simulation; adjacent to grid operations and optimisation but not transport-focused.</p>
+      <details><summary>Abstract</summary><p>A comprehensive analysis of operational simulation for large-scale power systems is fundamentally grounded in operating points that satisfy both power flow equations and security constraints. As renewable penetration increases, operating patterns become increasingly complex and diversified, significantly complicating the efficient acquisition of solutions that are simultaneously AC-feasible and operationally valid. Such operating points are referred to as secure AC operating points. To efficiently obtain secure AC operating points, this paper proposes a two-stage recovery framework. In stage I, an AC-feasibility recovery (AFR) problem is formulated and solved to convert the original DC-based solutions into AC-feasible operating points. In stage II, a secure-region recovery (SRR) model is developed to steer the AC-feasible solutions obtained in stage I back into the admissible operating region by evolving them within the power flow manifold. By introducing Riemannian descent directions and projected Newton retraction, the proposed two-stage method is theoretically supported by a rigorous descent guarantee. In addition, extensive numerical experiments are conducted on test systems ranging from 24 to 3012 buses, which demonstrate the effectiveness and computational efficiency of the proposed method.</p></details>
+    </div>
+  </article>
+  <article class="card" data-topic="llm" data-score="6" data-date="2026-12-22" data-venue="arXiv cs.AI"
+           data-text="small language models as autonomous operational agents ahmed elmokashfi usama ahmed arxiv cs.ai">
+    <div class="score s-mid" title="Relevance 6/10">6</div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2612.38017" target="_blank" rel="noopener">Small Language Models as Autonomous Operational Agents</a></h3>
+<div class="by">Ahmed Elmokashfi, Usama Ahmed</div>      <div class="venue">
+        <span class="pub arxiv">arXiv</span>
+        <span>arXiv cs.AI</span><span class="by">2026-12-22</span>
+<span class="tag">LLM &amp; agentic AI</span>      </div>
+      <p class="reason">Small LLM as planner in a production incident-response pipeline; agentic operational decision-making, though not transport-specific.</p>
+      <details><summary>Abstract</summary><p>Small language models are usually cast as executors inside agentic systems: they call tools, follow procedures, and defer anything hard to a frontier model. We ask whether an 8B model can instead hold the \emph{planning} role in a production incident-response pipeline, for a domain absent from public pretraining corpora. Our method combines continued pretraining over roughly 100{,}000 internal domain documents with Reinforcement Learning with Verifiable Rewards (RLVR) via GRPO against a reference-grounded judge, preceded by a diagnostic establishing that reward, rather than further imitation, is the instrument the model&#39;s deficit calls for: across 337 incident reports the domain-adapted model&#39;s deficit tracks how much it must infer rather than what it knows, and its shortfalls are failures of precision rather than direction. Trained on 9{,}400 expert trajectories and evaluated as the planner in a live workflow over 160 paired incidents, the model raises mean end-to-end quality from 5.72 to 6.53 out of 10 ($p = 1.1\times10^{-5}$) and lifts the share of incidents clearing the actionable bar from 37\% to 60\%. A planner ablation over 561 incidents postdating the training cutoff detects no difference between the 8B model, invoked once with retrieval withheld, and a retrieval-augmented frontier planner on cause identification and next-action accuracy ($p = 0.073$ and $p = 0.628$); these tests bound a difference rather than establish equivalence. Stratification localizes the residual deficit to one operation --- resolving an aggregate descriptor into the elements it currently contains --- which is dynamic state that does not belong in model weights. Our run settles at a KL divergence of ${\sim}0.10$ without degenerating.</p></details>
+    </div>
+  </article>
+  <article class="card" data-topic="ai4opt" data-score="6" data-date="2026-12-23" data-venue="arXiv cs.AI"
+           data-text="towards optimal rule-compliant legal decisions: pairing large language models with numerical solvers ramy atawia arxiv cs.ai">
+    <div class="score s-mid" title="Relevance 6/10">6</div>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2612.38286" target="_blank" rel="noopener">Towards Optimal Rule-Compliant Legal Decisions: Pairing Large Language Models with Numerical Solvers</a></h3>
+<div class="by">Ramy Atawia</div>      <div class="venue">
+        <span class="pub arxiv">arXiv</span>
+        <span>arXiv cs.AI</span><span class="by">2026-12-23</span>
+<span class="tag">AI for optimisation</span>      </div>
+      <p class="reason">LLM translates rules into MILP constraints for exact solver; a close LLM plus solver pattern, applied to legal budget allocation.</p>
+      <details><summary>Abstract</summary><p>Many legal decisions allocate a limited budget under hard rules: which patents to analyse for freedom to operate, which patents to maintain, which positions to take in a negotiation, which contracts to review in due diligence and which attorneys to staff. A decision is usable only if it satisfies every rule and makes the best use of the budget. We compare two ways of using a large language model (LLM) for such decisions: answering directly (LLM only) and translating each rule into a constraint for an exact mixed-integer solver (LLM + solver). We build a benchmark of 270 legal allocation problems with solver-certified optima, including clauses from contracts filed with the US Securities and Exchange Commission and impossible, paraphrased and implicit-rule briefs. With one commercial LLM, the LLM + solver met every rule and reached the optimum in 92.5% of runs (95% CI 89.9-95.1%), against at most 50.0% and 10.6% for the LLM only with three prompts of increasing engineering effort; a dual check that solves two independent translations reached 98.3%. Prompt engineering raised LLM only compliance by 13 points at 2.9 times the cost, whereas the solver with an untuned prompt added 49 points at 1.3 times the cost, and a code-only baseline without a solver reached 62.5% and 28.8%. The gap widens with the number of rules, and on impossible briefs the LLM + solver flagged the conflict in 95% of runs. The remaining errors are omitted or misread rules, which shifts the lawyer&#39;s role from checking the search to reviewing the translated rules.</p></details>
+    </div>
+  </article>
+</main>
+<p class="empty" id="none" hidden>No papers match this filter.</p>
+
+<nav class="archive" aria-label="Previous days">
+  <h2>Previous days</h2>
+  <ul>
+    <li><a href="../archive/2026-12-25.html" class="cur" aria-current="page">2026-12-25 · 23</a></li>
+    <li><a href="../archive/2026-12-24.html">2026-12-24 · 4</a></li>
+    <li><a href="../archive/2026-12-23.html">2026-12-23 · 32</a></li>
+    <li><a href="../archive/2026-12-22.html">2026-12-22 · 4</a></li>
+    <li><a href="../archive/2026-12-21.html">2026-12-21 · 2</a></li>
+    <li><a href="../archive/2026-12-20.html">2026-12-20 · 5</a></li>
+    <li><a href="../archive/2026-12-19.html">2026-12-19 · 10</a></li>
+    <li><a href="../archive/2026-12-18.html">2026-12-18 · 16</a></li>
+    <li><a href="../archive/2026-12-17.html">2026-12-17 · 2</a></li>
+    <li><a href="../archive/2026-12-16.html">2026-12-16 · 45</a></li>
+    <li><a href="../archive/2026-12-14.html">2026-12-14 · 8</a></li>
+    <li><a href="../archive/2026-12-13.html">2026-12-13 · 0</a></li>
+    <li><a href="../archive/2026-12-12.html">2026-12-12 · 2</a></li>
+    <li><a href="../archive/2026-12-11.html">2026-12-11 · 20</a></li>
+    <li><a href="../archive/2026-12-10.html">2026-12-10 · 11</a></li>
+    <li><a href="../archive/2026-12-09.html">2026-12-09 · 24</a></li>
+    <li><a href="../archive/2026-12-08.html">2026-12-08 · 19</a></li>
+    <li><a href="../archive/2026-12-07.html">2026-12-07 · 0</a></li>
+    <li><a href="../archive/2026-12-06.html">2026-12-06 · 1</a></li>
+    <li><a href="../archive/2026-12-05.html">2026-12-05 · 18</a></li>
+    <li><a href="../archive/2026-12-04.html">2026-12-04 · 14</a></li>
+    <li><a href="../archive/2026-12-03.html">2026-12-03 · 17</a></li>
+    <li><a href="../archive/2026-12-01.html">2026-12-01 · 20</a></li>
+    <li><a href="../archive/2026-11-30.html">2026-11-30 · 0</a></li>
+    <li><a href="../archive/2026-11-29.html">2026-11-29 · 1</a></li>
+    <li><a href="../archive/2026-11-28.html">2026-11-28 · 10</a></li>
+    <li><a href="../archive/2026-11-27.html">2026-11-27 · 5</a></li>
+    <li><a href="../archive/2026-11-26.html">2026-11-26 · 11</a></li>
+    <li><a href="../archive/2026-11-25.html">2026-11-25 · 18</a></li>
+    <li><a href="../archive/2026-11-24.html">2026-11-24 · 18</a></li>
+    <li><a href="../archive/2026-11-23.html">2026-11-23 · 11</a></li>
+    <li><a href="../archive/2026-11-22.html">2026-11-22 · 4</a></li>
+    <li><a href="../archive/2026-11-21.html">2026-11-21 · 11</a></li>
+    <li><a href="../archive/2026-11-20.html">2026-11-20 · 22</a></li>
+    <li><a href="../archive/2026-11-19.html">2026-11-19 · 12</a></li>
+    <li><a href="../archive/2026-11-18.html">2026-11-18 · 20</a></li>
+    <li><a href="../archive/2026-11-17.html">2026-11-17 · 3</a></li>
+    <li><a href="../archive/2026-11-16.html">2026-11-16 · 0</a></li>
+    <li><a href="../archive/2026-11-15.html">2026-11-15 · 2</a></li>
+    <li><a href="../archive/2026-11-14.html">2026-11-14 · 22</a></li>
+    <li><a href="../archive/2026-11-13.html">2026-11-13 · 3</a></li>
+    <li><a href="../archive/2026-11-12.html">2026-11-12 · 13</a></li>
+    <li><a href="../archive/2026-11-11.html">2026-11-11 · 17</a></li>
+    <li><a href="../archive/2026-11-10.html">2026-11-10 · 10</a></li>
+    <li><a href="../archive/2026-11-09.html">2026-11-09 · 392</a></li>
+    <li><a href="../archive/2026-11-08.html">2026-11-08 · 2</a></li>
+    <li><a href="../archive/2026-11-07.html">2026-11-07 · 2</a></li>
+    <li><a href="../archive/2026-11-06.html">2026-11-06 · 5</a></li>
+    <li><a href="../archive/2026-11-05.html">2026-11-05 · 3</a></li>
+    <li><a href="../archive/2026-11-04.html">2026-11-04 · 33</a></li>
+    <li><a href="../archive/2026-11-03.html">2026-11-03 · 3</a></li>
+    <li><a href="../archive/2026-11-02.html">2026-11-02 · 10</a></li>
+  </ul>
+</nav>
+
+<footer>
+  Sources: arXiv; IEEE, Elsevier, INFORMS, Springer Nature and ACM journals (Crossref, OpenAlex); NeurIPS, ICML and ICLR accepted-paper lists; AAAI, IJCAI, AAMAS, KDD, WWW, GECCO and other ACM/AI conferences (OpenAlex).
+  Relevance scored by Claude against Renyou Xie, UNSW's research profile (threshold 6/10).
+  Updated 2026-12-25 00:05 UTC · <a href="../feed.xml">RSS</a></footer>
+</div>
+
+<script>
+(() => {
+  const btn = document.getElementById("theme");
+  btn.addEventListener("click", () => {
+    const root = document.documentElement;
+    const dark = root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+    root.dataset.theme = dark ? "light" : "dark";
+    try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
+  });
+
+  const list = document.getElementById("list");
+  if (!list) return;
+  const cards = [...list.querySelectorAll(".card")];
+  const chips = [...document.querySelectorAll(".chip[data-topic]")];
+  const q = document.getElementById("q"), sort = document.getElementById("sort"), none = document.getElementById("none");
+  let topic = "";
+
+  function apply() {
+    const term = q.value.trim().toLowerCase();
+    let shown = 0;
+    for (const c of cards) {
+      const ok = (!topic || c.dataset.topic === topic) && (!term || c.dataset.text.includes(term));
+      c.hidden = !ok; shown += ok;
+    }
+    none.hidden = shown > 0;
+  }
+  chips.forEach(ch => ch.addEventListener("click", () => {
+    topic = ch.dataset.topic;
+    chips.forEach(x => x.setAttribute("aria-pressed", String(x === ch)));
+    apply();
+  }));
+  q.addEventListener("input", apply);
+  sort.addEventListener("change", () => {
+    const key = sort.value;
+    const cmp = {
+      score: (a, b) => b.dataset.score - a.dataset.score,
+      date: (a, b) => b.dataset.date.localeCompare(a.dataset.date) || b.dataset.score - a.dataset.score,
+      venue: (a, b) => a.dataset.venue.localeCompare(b.dataset.venue) || b.dataset.score - a.dataset.score,
+    }[key];
+    cards.sort(cmp).forEach(c => list.appendChild(c));
+  });
+})();
+</script>
+</body>
+</html>
