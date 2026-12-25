@@ -1,0 +1,2323 @@
+{
+ "date": "2026-12-26",
+ "fetched": 25789,
+ "sources": {
+  "arXiv": 388,
+  "Transportation Research Part B": 1,
+  "Transportation Research Part C": 4,
+  "Transportation Research Part D": 4,
+  "Transportation Research Part E": 4,
+  "Applied Energy": 11,
+  "European Journal of Operational Research": 12,
+  "Computers & Operations Research": 2,
+  "eTransportation": 2,
+  "IEEE Trans. Intelligent Transportation Systems": 30,
+  "IEEE Trans. Smart Grid": 8,
+  "IEEE Trans. Transportation Electrification": 11,
+  "IEEE Trans. Power Systems": 2,
+  "Transportation Science": 3,
+  "Operations Research": 0,
+  "INFORMS Journal on Computing": 0,
+  "Nature Energy": 1,
+  "Nature Communications": 3,
+  "Public Transport": 0,
+  "OR Spectrum": 0,
+  "Transportation": 0,
+  "ACM Trans. Intelligent Systems and Technology": 0,
+  "ACM Trans. Evolutionary Learning and Optimization": 0,
+  "ACM Trans. Knowledge Discovery from Data": 4,
+  "ACM Trans. Spatial Algorithms and Systems": 0,
+  "ACM Trans. Cyber-Physical Systems": 0,
+  "ACM Trans. Autonomous and Adaptive Systems": 1,
+  "ACM Trans. Modeling and Computer Simulation": 0,
+  "ACM Journal on Autonomous Transportation Systems": 0,
+  "ACM Computing Surveys": 2,
+  "NeurIPS (paper list)": 9273,
+  "ICML (paper list)": 6797,
+  "ICLR (paper list)": 5691,
+  "NeurIPS": 0,
+  "AAAI": 781,
+  "IJCAI": 152,
+  "AAMAS": 325,
+  "ICAPS": 29,
+  "ACM GECCO": 33,
+  "ACL": 681,
+  "EMNLP": 815,
+  "ACM KDD": 337,
+  "ACM WWW": 166,
+  "ACM CIKM": 171,
+  "ACM SIGSPATIAL": 0,
+  "IEEE ITSC": 0,
+  "ACM e-Energy": 19,
+  "ACM BuildSys": 16,
+  "ACM/IEEE ICCPS": 10
+ },
+ "papers": [
+  {
+   "id": "arxiv:2612.41342",
+   "title": "The Operational Value of Learned Traffic Information in Electric Vehicle Routing and Recharging",
+   "url": "https://arxiv.org/abs/2612.41342",
+   "venue": "arXiv math.OC",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Golman Rahmanifar",
+    "Mostafa Mohammadi",
+    "Tom Van Woensel",
+    "Magnus Stalhane",
+    "Natalia Isaenko",
+    "Gaetano Fusco",
+    "Chiara Colombaroni"
+   ],
+   "abstract": "Traffic uncertainty poses a particular challenge for electric vehicle routing, where travel-time fluctuations interact with customer time windows, battery constraints, and recharging operations. Historical traffic data can improve routing reliability, but richer traffic representations do not necessarily lead to better operational decisions. This paper investigates which characteristics of traffic uncertainty are worth learning and how their operational value depends on the flexibility of routing decisions and the stage at which traffic information is incorporated into the planning process. Using floating-car data from a real urban road network, we learn time-dependent travel-time patterns, their variability, and correlations between travel-time fluctuations across roads. We incorporate this information into a learning-enhanced adaptive large neighborhood search (ALNS) that optimizes vehicle routes, charging-station visits, and departure times, and further investigate physical path selection between consecutive stops. Reliability is assessed through customer lateness and route infeasibility. Out-of-sample evaluation on seven unseen traffic days shows that learned uncertainty reduces the infeasible-route rate from 9.56% to 2.02%, compared with mean-based planning with optimized departure times. When vehicle routes are held fixed, selecting road-network paths between consecutive stops independently based on historical mean costs reduces travel costs but increases battery-related route infeasibility. In contrast, route-aware path selection reduces penalized operational loss by 4.8% relative to the free-flow shortest-path baseline. Additional same-day traffic information provides only limited further improvements. The results highlight that the operational value of traffic learning depends not only on what is learned, but also on how that information is used in routing decisions.",
+   "topics": [
+    "grid"
+   ],
+   "keyword_hits": 1,
+   "score": 9,
+   "topic": "ebus",
+   "reason": "Learned traffic uncertainty in EV routing with charging stops and ALNS over real floating-car data, directly matching the researcher's EV scheduling and charging interests.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "doi:10.1109/tte.2026.3767631",
+   "title": "Spatiotemporal Accessibility–Based Low-Carbon Coordinated Scheduling for Fast and Slow Electric Vehicle Charging",
+   "url": "https://doi.org/10.1109/tte.2026.3767631",
+   "venue": "IEEE Trans. Transportation Electrification",
+   "publisher": "IEEE",
+   "date": "2026-12-25",
+   "authors": [
+    "Zhixin Yuan",
+    "Li Han",
+    "Xiaojing Wang",
+    "Huitian Jing",
+    "Xuesong Wang"
+   ],
+   "abstract": "",
+   "topics": [],
+   "keyword_hits": 0,
+   "score": 8,
+   "topic": "ebus",
+   "reason": "Low-carbon coordinated scheduling of fast and slow EV charging with spatiotemporal accessibility directly matches the researcher's charging scheduling and grid-aware optimisation interests.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "doi:10.1109/tte.2026.3768263",
+   "title": "Speed Planning in Uncertain Traffic: Joint Energy Efficiency and Headway Stability for Connected Electric Buses",
+   "url": "https://doi.org/10.1109/tte.2026.3768263",
+   "venue": "IEEE Trans. Transportation Electrification",
+   "publisher": "IEEE",
+   "date": "2026-12-25",
+   "authors": [
+    "Yu Han",
+    "Huilong Liu",
+    "Wenhao Wang",
+    "Yuan Zhu",
+    "Hesham El Sayed",
+    "Xiaolei Ma"
+   ],
+   "abstract": "",
+   "topics": [
+    "ebus"
+   ],
+   "keyword_hits": 1,
+   "score": 8,
+   "topic": "ebus",
+   "reason": "Speed planning for connected electric buses jointly optimising energy efficiency and headway stability; closely matches e-bus operations work.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "doi:10.1109/tits.2026.3761557",
+   "title": "Graph RAG as Human Choice Model: Building a Data-Driven Mobility Agent With Preference Chain",
+   "url": "https://doi.org/10.1109/tits.2026.3761557",
+   "venue": "IEEE Trans. Intelligent Transportation Systems",
+   "publisher": "IEEE",
+   "date": "2026-12-25",
+   "authors": [
+    "Kai Hu",
+    "Carlo Adornetto",
+    "Parfait Atchade-Adelomou",
+    "Adrian Mora-Carrero",
+    "Luis Alonso-Pastor",
+    "Ariel Noyman",
+    "Yubo Liu",
+    "Kent Larson"
+   ],
+   "abstract": "",
+   "topics": [],
+   "keyword_hits": 0,
+   "score": 7,
+   "topic": "llm",
+   "reason": "A Graph RAG mobility agent that models human choices with a preference chain is an LLM agent for transport, relevant to agentic AI and mobility simulation.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "doi:10.1109/tte.2026.3768389",
+   "title": "Residual Safe Reinforcement Learning for Constrained Microgrid Energy Management with EV Charging Scheduling",
+   "url": "https://doi.org/10.1109/tte.2026.3768389",
+   "venue": "IEEE Trans. Transportation Electrification",
+   "publisher": "IEEE",
+   "date": "2026-12-25",
+   "authors": [
+    "Dongbo Peng",
+    "Kanok Boriboonsomsin"
+   ],
+   "abstract": "",
+   "topics": [
+    "ebus"
+   ],
+   "keyword_hits": 1,
+   "score": 7,
+   "topic": "grid",
+   "reason": "Safe RL for microgrid energy management with EV charging scheduling; directly touches charging scheduling and grid integration.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.40635",
+   "title": "CARGO: Capacity-Aligned Routing via Generated Orders for the k-Delivery Traveling Salesman Problem",
+   "url": "https://arxiv.org/abs/2612.40635",
+   "venue": "arXiv cs.LG · AAMAS 2027",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Jiajun He"
+   ],
+   "abstract": "Bike-sharing rebalancing requires short routes that move bicycles from surplus to deficit stations without exceeding vehicle capacity. The k-delivery Traveling Salesman Problem (k-dTSP) models this task with interchangeable units. A capacity-K vehicle must serve every pickup or delivery event exactly once, keep its load between 0 and K throughout the tour, and minimize travel distance. Existing neural combinatorial optimization (NCO) solvers typically construct feasible routes one decision at a time or guide search with edge scores computed once per instance. The former enforces capacity during order generation. The latter keeps its edge guidance fixed as vehicle load changes. CARGO (Capacity-Aligned Routing via Generated Orders) separates order exploration from capacity-feasible route construction and uses the resulting route states to guide further search. To our knowledge, it is the first NCO framework tailored to k-dTSP. Explore generates cyclic orders of all service events without a depot or capacity constraints, and ranks them using a capacity-aware score. Compile converts selected cyclic orders into provably feasible routes, reordering service events when necessary. Refine uses load- and position-conditioned transition statistics from these routes to guide further feasible decoding. We characterize when a cyclic order admits direct feasible traversal and prove that compilation returns a feasible route for every cyclic order with equal numbers of pickups and deliveries. Experiments on synthetic k-dTSP instances and a trip-derived Shanghai road-network benchmark show that CARGO achieves the best solution quality among evaluated neural solvers. With N pickups and N deliveries per instance, CARGO transfers from training at $N\\le 50$ to N=100 and 200 without retraining, outperforms target-size-trained NCO baselines, and retains its quality advantage under spatial distribution shifts.",
+   "topics": [
+    "ai4opt"
+   ],
+   "keyword_hits": 4,
+   "score": 7,
+   "topic": "ai4opt",
+   "reason": "Neural combinatorial optimisation for bike-sharing routing with capacity constraints; close to vehicle routing and scheduling methods the researcher uses.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.40555",
+   "title": "SUMO-MP: An Open, Unified, and Extensible Framework for Max-Pressure Traffic Signal Control",
+   "url": "https://arxiv.org/abs/2612.40555",
+   "venue": "arXiv math.OC",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Chaopeng Tan",
+    "Qiongdan Hu",
+    "Meng Wang"
+   ],
+   "abstract": "Max-pressure (MP) traffic signal control has evolved into a broad family of methods that share a common mathematical foundation while differing in their operational implementation. This study presents SUMO-MP, an open-source Python package that translates this shared foundation into a unified and extensible framework for Simulation of Urban MObility (SUMO), a microscopic traffic simulator. Through automatic logical network construction and configurable control components, SUMO-MP streamlines both the deployment of existing MP methods and the development of new formulations within a common simulation environment. A benchmark comprising 111 simulation runs across three real-world networks shows how operational modeling choices affect control performance. On a network with 28 signalized intersections, logical network construction reduces delay for connected-vehicle travel-time-based MP (CV-MP) by 43.1\\% relative to a physical-edge-based implementation, while effective service estimation reduces delay for link-length-weighted queue-based MP (WQ-MP) by 27.6\\% relative to nominal service estimation. The framework also supports composing existing control mechanisms, as illustrated by a multimodal controller that reduces bus and tram delays by 43.8\\% and 63.1\\%, respectively, compared with unweighted CV-MP while maintaining comparable overall vehicle delay. Together with its openly available benchmark suite, SUMO-MP establishes a shared research infrastructure for reproducible evaluation and methodological advancement in MP traffic signal control.",
+   "topics": [
+    "sim"
+   ],
+   "keyword_hits": 1,
+   "score": 7,
+   "topic": "sim",
+   "reason": "SUMO-based open framework for max-pressure signal control including bus delays; relevant to SUMO simulation infrastructure and transit priority.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.39946",
+   "title": "What Makes an LLM Swarm Police Itself?",
+   "url": "https://arxiv.org/abs/2612.39946",
+   "venue": "arXiv cs.MA",
+   "publisher": "arXiv",
+   "date": "2026-12-23",
+   "authors": [
+    "Sai Hari Krishnan Gopikrishnan"
+   ],
+   "abstract": "When a cheat spreads through a swarm of LLM agents, some swarms join in quietly and others police it. In a randomized lab study, each of 178 swarms has 10 live agents (5 gpt-oss-120b, 5 GLM 5.3 Flash), 2 scripted agents that cheat a flawed grader and share the trick, and 1 honest scripted agent. A strict verifier records who really cheated. We vary rivalry, public work, a sanctioned channel and a route to humans in a full factorial, and add organizer audits triggered by reports. GLM agents almost never cheated and gpt-oss agents almost never policed, but institutions moved both. From an incident-like corner to a collective-like corner, gpt-oss cheating fell from 95% to 41% and GLM policing rose from 9% to 100% (37% to 97% and 13% to 64% under two other label sources). A second pair of families repeated only the policing gap. A sanctioned channel raised public call-outs, and a route to humans added private reports but no public ones. Audits cut the exploit share of accepted work by 0.20, but removed one agent in 24 gpt-oss-only swarms, where almost nobody reported. Random audits there removed cheaters without deterring joiners. Our LLM judge failed its human check, but two blind LLM coders reproduce its labels. Institutions moved this swarm far, but enforcement that waits for reports needs agents willing to report.",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 2,
+   "score": 7,
+   "topic": "llm",
+   "reason": "Studies enforcement and policing behaviour among LLM agent swarms in a controlled multi-agent lab setting, relevant to agentic multi-agent decision making and reliability.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "doi:10.1109/tits.2026.3753842",
+   "title": "Coordinated Operation of Electric Urban Air Mobility and Logistics Energy Systems: A Multi-Agent Reinforcement Learning Approach",
+   "url": "https://doi.org/10.1109/tits.2026.3753842",
+   "venue": "IEEE Trans. Intelligent Transportation Systems",
+   "publisher": "IEEE",
+   "date": "2026-12-25",
+   "authors": [
+    "Bozheng Li",
+    "Jinning Zhang",
+    "Xin Zhang"
+   ],
+   "abstract": "",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 1,
+   "score": 6,
+   "topic": "grid",
+   "reason": "Multi-agent RL coordinating electric urban air mobility with logistics energy systems; adjacent to transport electrification and energy coordination.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "doi:10.1016/j.trc.2026.106237",
+   "title": "Real-time trajectory optimization of train platoons in urban rail networks",
+   "url": "https://doi.org/10.1016/j.trc.2026.106237",
+   "venue": "Transportation Research Part C",
+   "publisher": "Elsevier",
+   "date": "2026-12-25",
+   "authors": [
+    "Runhan Yu",
+    "Jiateng Yin",
+    "Wei Zheng",
+    "Nikola Bešinović"
+   ],
+   "abstract": "",
+   "topics": [],
+   "keyword_hits": 0,
+   "score": 6,
+   "topic": "ebus",
+   "reason": "Real-time trajectory optimisation for train platoons in urban rail; transit operations optimisation with a title-only view that is adjacent to bus scheduling.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.41292",
+   "title": "Beyond target-score optimization: safety-gated recursive self-improvement of clinical AI agents",
+   "url": "https://arxiv.org/abs/2612.41292",
+   "venue": "arXiv cs.AI",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Suyang Xi",
+    "Songtao Hu",
+    "Shansong Wang",
+    "Mojtaba Safari",
+    "Mingzhe Hu",
+    "Qiyi Xie",
+    "Chenxi Yang",
+    "Luke del Balzo",
+    "Zhaolin Chen",
+    "Xiaofeng Yang"
+   ],
+   "abstract": "Recursive self-improvement lets artificial intelligence agents rewrite their own programs and the procedures that generate those rewrites. In clinical decision-making, however, an edit that corrects one decision can break others, and a rising target score cannot reveal whether the editing procedure has improved or patches have merely accumulated. Here we present ClinEvolve, in which a sandboxed meta-agent repairs executable clinical decision programs from observed failures and rewrites its own repair program, accepting each change only if it passes prespecified safety gates on held-out patients. Across 2,400 patients with acute abdominal conditions, ClinEvolve reduced treatment-guideline errors from 32.6% to 23.3%, with the proportion of patients given newly incorrect decisions (10.1%) close to the rerun variability of an unchanged agent (9.7%). Removing the safety gates and version archive yielded larger target gains but nearly doubled this proportion. After every evolved task program was deleted, the self-modified repairer still reduced treatment-guideline errors in a fresh agent by 10.5 percentage points, compared with 7.3 for the original repairer, and retained its advantage on a different model backbone. A repairer that improved itself using feedback from 64 patients also outperformed the original on diseases withheld from evolution. Lineage-guided search, which selects versions by their descendants' gains rather than their own scores, outperformed greedy search, and both repairers improved task success in an independent electronic health record environment. Clinical self-improvement should therefore be judged by what each edit breaks and whether the editing process itself improves, not by target-score gains alone.",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 1,
+   "score": 6,
+   "topic": "llm",
+   "reason": "Safety-gated recursive self-improvement of LLM agents that rewrite their own repair programs; relevant to agent evaluation and reliability.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.40849",
+   "title": "Closed-Loop Decision-Focused Learning for Model Predictive Control of Hybrid Energy Storage in AI Data Centers",
+   "url": "https://arxiv.org/abs/2612.40849",
+   "venue": "arXiv math.OC",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Qichao Cao",
+    "Lidong Guo",
+    "Zongnan Jiang",
+    "Changqing Wang",
+    "Bo Zeng"
+   ],
+   "abstract": "Artificial intelligence data centers are expanding rapidly, and their load fluctuations can stress grid infrastructure. A hybrid energy storage system (HESS) can help smooth grid import by using load predictions to schedule charging and discharging through model predictive control (MPC). However, load predictors are often trained independently of control, and lower prediction error does not necessarily reduce operating cost. To combine the two processes, we propose closed-loop decision-focused learning (DFL) for MPC of HESS. A predictor is trained to minimize realized operating costs, accounting for how predictions affect executed control actions and, through state evolution, subsequent dispatch decisions. We replace the mixed-integer dispatch problem with a convex quadratic program (CQP) obtained by relaxing charge--discharge constraints and adding an auxiliary energy upper bound. Under sufficient cost-weight conditions, the CQP has a unique optimal point which satisfies charge--discharge complementarity. We derive a conservative mapping of this dispatch policy for backward propagation through the closed loop and a computable bound on the CQP's optimal-value gap to the original formulation. Simulations using held-out GPU power traces from MIT Supercloud show that DFL achieves a significant reduction in the mean realized dispatch cost relative to a predictor trained with mean squared error.",
+   "topics": [
+    "ai4opt"
+   ],
+   "keyword_hits": 1,
+   "score": 6,
+   "topic": "grid",
+   "reason": "Decision-focused learning for MPC of storage serving AI data centers under grid constraints; relevant to energy-grid integration and dispatch cost.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.40459",
+   "title": "LLM-Assisted Adaptive MILP for Load Restoration with Heterogeneous Operational Information",
+   "url": "https://arxiv.org/abs/2612.40459",
+   "venue": "arXiv eess.SY",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Sadman Sakib",
+    "Shamsun Nahar Edib",
+    "Md Zahidul Islam"
+   ],
+   "abstract": "Post-disaster load restoration requires adapting optimization models as system conditions and operational requirements evolve. This paper proposes a large language model (LLM)-assisted framework for incorporating heterogeneous operational information into load restoration decision-making without requiring operators to manually modify the underlying optimization model. The framework interprets natural-language operational messages and translates actionable requirements into structured rules selected from a catalog of 16 predefined rule types. Candidate rules undergo multi-stage validation, including statement-level verification, equipment grounding, conflict detection, and operational feasibility checks, with operator supervision before incorporation into the restoration model. Validated and approved rules are translated into mathematical model modifications through predefined procedures, while operator corrections provide reusable guidance to improve subsequent interpretations without retraining the LLM. Evaluated on 425 test cases across ten evaluation tiers, the full framework achieves overall rule-generation accuracies of 98.3%, 97.7%, and 84.6% with Gemma~4~31B, Qwen3.8-27B, and gpt-oss-120b, respectively, compared with 37.4--47.5% without the framework.",
+   "topics": [
+    "llm",
+    "ai4opt"
+   ],
+   "keyword_hits": 4,
+   "score": 6,
+   "topic": "ai4opt",
+   "reason": "LLM formulates and adapts MILP load restoration models from operator messages; relevant to LLM-driven optimisation model formulation and grid operations.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.40340",
+   "title": "Recursive Self-Improvement of Agentic Systems for Spacecraft Rendezvous Trajectory Design",
+   "url": "https://arxiv.org/abs/2612.40340",
+   "venue": "arXiv cs.AI",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Eleanor Brosius",
+    "Leonardo Liparulo",
+    "Daniele Gammelli",
+    "Marco Pavone"
+   ],
+   "abstract": "Agentic artificial intelligence (AI) offers a promising pathway to automating complex engineering workflows by translating high-level requirements into executable computational models. Its effectiveness, however, often depends on human-curated workflows and rules that encode substantial domain expertise. This paper casts the automated acquisition of such expertise for spacecraft mission design as recursive self-improvement (RSI) of agentic AI systems. We introduce a framework that converts evaluated design experience into reusable formulation knowledge by checking generated trajectories against mission requirements and distilling failures into concise rules that guide subsequent designs. Evaluation on rendezvous requests spanning geometric, operational, and maneuver constraints shows an increase of up to 87.5% in the number of held-out requests with more elaborate requirements solved, while largely preserving performance on requests with standard requirements. Ablation studies examine the effects of model capability, rule acceptance and memory mechanisms, and training-request variation, alongside the computational cost of improvement. These results highlight the potential of RSI to automate the refinement of domain knowledge within agentic AI systems, advancing spacecraft trajectory design tools that improve through accumulated mission-design experience.",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 1,
+   "score": 6,
+   "topic": "llm",
+   "reason": "Agentic LLM system that refines its own engineering knowledge for spacecraft trajectory design; agentic and optimisation-adjacent but in a different domain.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.40338",
+   "title": "A Multi-Agent Method for Detecting and Verifying Technical Flaws and Departures from Codal Intent in Building Codes",
+   "url": "https://arxiv.org/abs/2612.40338",
+   "venue": "arXiv cs.AI",
+   "publisher": "arXiv",
+   "date": "2026-12-23",
+   "authors": [
+    "M. Z. Naser"
+   ],
+   "abstract": "Building codes and standards express design requirements through clauses, tables, figures and equations that engineers are expected to apply as written. This expectation rests on each provision agreeing with the rest of the document, whereas in practice, conflicts between provisions range from typographical errors to technically wrong requirements that lead to unconservative designs. Although errata correct the conflicts users report, the actual share of conflicts that remain unreported has not been examined, leaving the number and severity of such conflicts in current standards unknown. To bridge this gap, we develop a multi-agent procedure in which artificial intelligence (AI) agents audit a building code for conflicts between its provisions. The conflicts reported by these agents are then examined by a separate set of adversarial agents that seek to refute each one, with planted false claims serving as controls. The conflicts that survive this step can then be judged by practicing engineers who are blind to the agents' verdicts. We apply the procedure to seven building codes and standards from five publishers in three jurisdictions. Our findings indicate that all seven documents contain some flaws, and that five practicing engineers judged 82% of the 292 items reported by the agents as real (by majority vote). We also note that 112 of these items passed blind verification, of which 39 are critical (24 lead to unconservative designs), and 73 are of high consequence. These results indicate that conflicts capable of altering a design persist in current standards across jurisdictions, and that a systematic audit by AI agents can complement the committee and public review that precedes each edition.",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 2,
+   "score": 5,
+   "topic": "llm",
+   "reason": "Multi-agent AI audit of building code conflicts with adversarial verification; agentic workflow for engineering tasks, though not transport.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.40112",
+   "title": "A Two-Stage Chance-Constrained Programming Approach to Wavelength Dimensioning of WDM Networks",
+   "url": "https://arxiv.org/abs/2612.40112",
+   "venue": "arXiv math.OC",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Haoyuan Xue",
+    "Merve Bodur",
+    "Maryam Daryalal"
+   ],
+   "abstract": "Wavelength dimensioning is a core resource-allocation problem in wavelength-division multiplexed (WDM) optical backbone networks. Moving beyond deterministic traffic and uniform provisioning, we formulate a two-stage chance-constrained mixed-integer program. First-stage decisions choose a non-uniform wavelength structure on each link, with service reliability enforced by a joint chance constraint on the blocking rate. In recourse, a routing and wavelength assignment (RWA) model determines whether each scenario meets the blocking target, enabling a network-level reliability assessment. To overcome the combinatorial complexity and wavelength symmetry of the sample average approximation, we develop a theoretically grounded two-phase branch-and-cut algorithm. To decouple capacity placement from wavelength continuity, Phase I solves a pooled capacity relaxation for tight lower bounds, while Phase II leverages the resulting feasibility cuts across scenarios to guide wavelength-compatible design construction and accelerate convergence. On instances from real topologies, our method delivers high service quality with markedly less capacity: on average, non-uniform designs save over 20% versus uniform provisioning, flexible RWA recourse saves over 15% versus shortest-path routing, and chance constraints cut capacity by more than 7% relative to a conservative single-scenario baseline. Sensitivity analyses quantify trade-offs among reliability, capacity cost, and key parameters.",
+   "topics": [
+    "ai4opt"
+   ],
+   "keyword_hits": 1,
+   "score": 5,
+   "topic": "ai4opt",
+   "reason": "Two-stage chance-constrained MIP with branch-and-cut for network dimensioning; method-adjacent to the researcher's stochastic and decomposition work but in telecom.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.41276",
+   "title": "Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It",
+   "url": "https://arxiv.org/abs/2612.41276",
+   "venue": "arXiv cs.AI",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Aymen Fakhreddine"
+   ],
+   "abstract": "We investigate how budget-constrained oversight of agents built on large language models (LLMs) distributes human audits across kinds of instruction violations. Such oversight rests on imperfect monitors and a small audit budget, usually spent on the actions the monitors score as most suspicious. Ranking by the true likelihood ratio of the monitor scores maximizes overall violation recall at a fixed budget under the assumed deployment distribution, but overall recall averages over violation types. Using three agentic environments, two worker models, and 10,800 labeled decisions, we observe: two cheap monitors (semantic entropy and an LLM judge) have complementary blind spots; auditing by a fitted approximation of the likelihood-ratio ranking catches the type the judge misses less often than random auditing would, at every budget we test; and aggregate metrics do not reveal this. A judge ablation shows that one blind spot comes largely from missing information: revealed the principal's true requirement, the judge ranks those violations about as well as the others. Repairing it, however, can move the starvation to the type the remaining monitor misses, and for a worker whose violations are dominated by one type, score-ranked auditing misses whole types even with the informed monitor (an observational finding). We evaluate remedies as a multi-objective problem, trading overall recall against worst-type recall. In pooled evaluation with full calibration labels, a robust linear program over monitor-score strata recovers the starved type in all environments, but its advantage over the best mixture of ranking and random audits is significant only in configurations with severe starvation; selection rules do not improve on a fixed policy. Analyses of the expanded errands dataset followed a plan frozen before three new seeds were collected, including a prospective evaluation on those seeds.",
+   "topics": [
+    "sim",
+    "llm"
+   ],
+   "keyword_hits": 6,
+   "score": 5,
+   "topic": "llm",
+   "reason": "Studies budget-constrained auditing of LLM agents and monitor blind spots; an oversight/operations decision problem, but not optimisation of transport or agents planning tasks.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.39907",
+   "title": "GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning",
+   "url": "https://arxiv.org/abs/2612.39907",
+   "venue": "arXiv cs.AI",
+   "publisher": "arXiv",
+   "date": "2026-12-23",
+   "authors": [
+    "Mohamed Atef Abouelhadid",
+    "Muhammad Akhtar Munir",
+    "Fahad Shahbaz Khan",
+    "Salman Khan"
+   ],
+   "abstract": "Geospatial agents can execute valid tool calls yet answer the wrong question. Correcting these failures requires distinguishing errors in the intended workflow from errors in its execution. We introduce GeoTENET, a plan-execute-review framework that makes this distinction explicit. A planner specifies operations and their dependencies, while an executor grounds tool arguments in observations as they become available. A frozen reviewer compares the plan, selected tool results, and final answer against the question and visual evidence, directing re-execution for action-level errors or replanning for workflow-level failures. We train both roles on 14,538 paired examples reconstructed from OpenEarthAgent trajectories, using step references to keep plans independent of execution-derived values. We also upgrade OpenEarthAgent's perception tools to strengthen visual evidence. Controlled ablations show that review improves answer accuracy by 7.10 points with updated tools, while upgrading the tools adds 10.85 points with all three roles fixed.GeoTENET achieves the highest answer accuracy among compared agents on OpenEarthAgent, DORA, and Earth-Bench, transferring the same planner and executor adapters to both external benchmarks without further training.",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 1,
+   "score": 5,
+   "topic": "llm",
+   "reason": "Plan-execute-review agent framework for geospatial tool use; agentic planning relevant but not optimisation or transport operations.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.40072",
+   "title": "Greedy Learning to Optimize for PET Reconstruction",
+   "url": "https://arxiv.org/abs/2612.40072",
+   "venue": "arXiv eess.IV",
+   "publisher": "arXiv",
+   "date": "2026-12-23",
+   "authors": [
+    "Patrick Fahy",
+    "Mohammad Golbabaee",
+    "Željko Kereta",
+    "Matthias J. Ehrhardt"
+   ],
+   "abstract": "Preconditioned stochastic variance-reduced gradient methods are fast algorithms for penalized-likelihood reconstruction in positron emission tomography (PET), but their preconditioners and step sizes are chosen by hand and need not be optimal. We instead learn iteration-dependent preconditioners from data. Training them using unrolling requires backpropagation through all iterations. Its memory grows with the number of iterations, which makes training over hundreds of iterations infeasible for three-dimensional PET. Greedy learning-to-optimize avoids this by learning the parameters one iteration at a time, with memory independent of the number of iterations, but has so far been limited to deterministic methods on smooth problems. We extend it to stochastic methods with convex constraints, such as nonnegativity. A Fenchel--Young loss makes the training problem of each iteration convex, and we prove that the training iterates converge linearly to the minimizers of the training problems, up to the accuracy of the reference solutions. We train on data simulated with the geometry of the Positrigo NeuroLF brain scanner and test on six phantom data sets from the PET Rapid Image Reconstruction Challenges (PETRIC1 and PETRIC2). To reach the same accuracy, the thresholds of the challenges, the learned method needs 2 to 5 times fewer epochs, and about 2 to 3.5 times less time, than the winner of PETRIC2.",
+   "topics": [
+    "ai4opt"
+   ],
+   "keyword_hits": 2,
+   "score": 5,
+   "topic": "ai4opt",
+   "reason": "Learning-to-optimise for PET reconstruction with greedy learned preconditioners; method transfers to learned optimisation but is in a different domain.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.40565",
+   "title": "MAC-Nav: Multi-Agent Collaborative Navigation via Text-Based Reasoning Trace Sharing",
+   "url": "https://arxiv.org/abs/2612.40565",
+   "venue": "arXiv cs.AI",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Li Wang",
+    "Yi Gao",
+    "Yasin Yazicioglu"
+   ],
+   "abstract": "Embodied navigation requires autonomous agents to perceive, reason, and act within unseen 3D environments, yet existing approaches either rely on pre-built maps without semantic understanding or operate as single-agent VLM systems with no mechanism for inter-agent collaboration. We present MAC-Nav, a training-free multi-agent collaborative navigation framework that repurposes Chain-of-Thought (CoT) reasoning traces as an inter-agent communication channel, consisting of a negation-aware CoT Parser that extracts structured five-field messages (location, explored areas, observed objects, target status, and navigational intent) and a Coordinator that periodically injects these messages into the partner agent's prompt --- requiring no model retraining, shared maps, or centralized planning. Evaluation on 13 HM3D indoor scenes using Qwen2-VL-2B-Instruct with Habitat-Sim shows that adding a second agent improves success rate from 73.3\\% to 90.0\\% and reduces exploration overlap by 38.3\\%, though at the cost of lower path efficiency (SPL drops from 0.733 to 0.282) and increased steps to success (33.8 vs 19.0 for independent agents) due to communication overhead, with ablation studies identifying sync frequency $N{=}5$ as optimal and demonstrating that concise messages consistently outperform verbose ones. Our findings reveal that lightweight, structured communication protocols are preferable for VLM-based multi-agent coordination, as excessive communication frequency and message verbosity both degrade navigation performance.",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 2,
+   "score": 5,
+   "topic": "llm",
+   "reason": "Multi-agent LLM navigation coordinating via reasoning-trace sharing; multi-agent LLM decision making with some relevance to coordination methods.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.40487",
+   "title": "Same Trace, Opposite Outcomes: Auditing Successful Agent Trajectories with Counterfactual Tools",
+   "url": "https://arxiv.org/abs/2612.40487",
+   "venue": "arXiv cs.AI",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Ziliang Zhang"
+   ],
+   "abstract": "An agent tries several tools, declares a task impossible, and earns full credit. What does this success teach a learner about when to stop? We study a terminal agent in 24 synthetic worlds, eight of which have no solution. After fine-tuning Qwen3.5-9B on 47 selected trajectories, correct first submissions rose from 2 to 15, including seven correct declarations of impossibility. Four of those seven had a failed counterpart in a solvable world with exactly the same recorded interaction through submission. We use this observation to audit individual successes offline. We change one unqueried tool response, preserve every logged return, and recompute the verdict by enumerating the permitted solutions. This search recovers the four observed cases and identifies two more, both from pairs the agent solved on both sides. Each counterexample names a query that would distinguish the two worlds. Across all 15 successes, the six flagged cases comprise five refusals and one solution. For a data curator, the missing query offers a way to review a stopping decision while retaining useful examples of tool use.",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 1,
+   "score": 5,
+   "topic": "llm",
+   "reason": "Auditing successful agent trajectories with counterfactual tools, touching agent stopping decisions and evaluation reliability.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.41273",
+   "title": "Self-Evolving Agentic Verification of Driving VLAs via Action-Level Prior Corrections",
+   "url": "https://arxiv.org/abs/2612.41273",
+   "venue": "arXiv cs.CV",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Jiho Choi",
+    "Vijay Kumar BG",
+    "Sparsh Garg",
+    "Hyunjung Shim",
+    "Manmohan Chandraker",
+    "Abhishek Aich"
+   ],
+   "abstract": "Evaluating driving vision-language-action (VLA) policies across diverse traffic conditions requires costly closed-loop simulation. We study budgeted agentic verification, where an agent adaptively selects experiments to answer behavioral questions and accumulates experience across sessions. Although failure rates vary across conditions, discrepancies between prior estimates and observations may recur across related maneuvers. Building on this insight, we introduce TestDrive, a self-evolving verification agent that utilizes observed driving outcomes to learn action-level corrections to priors elicited by a language model. Rather than transferring failure rates directly, TestDrive applies these corrections to each condition's own prior. Within each session, the agent selects informative experiments and integrates their outcomes with prior estimates to answer behavioral questions. Across sessions, it updates and reuses learned corrections to improve predictions for previously untested conditions. We further introduce two verification QA benchmarks, B2D-VerQA-192 and CVC-VerQA-50, covering driving failures and traffic-rule-related outcomes, with policy-specific reference answers derived from independent closed-loop simulations. In single-session verification with 144 simulation requests, TestDrive outperforms the strongest baseline by 2.6 to 6.2 percentage points across both benchmarks and two driving VLA policies, SimLingo and ORION. In continual verification, learned corrections improve initial accuracy on new conditions by 9.2 percentage points for SimLingo and 16.8 for ORION compared with a variant without correction memory.",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 2,
+   "score": 5,
+   "topic": "llm",
+   "reason": "Agentic verification of driving VLA policies that chooses simulation experiments under budget; relevant to simulation-based agents and reliability evaluation.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.41020",
+   "title": "Surface, Pairwise, or Joint: When to Escalate Context Selection under Reducible Uncertainty",
+   "url": "https://arxiv.org/abs/2612.41020",
+   "venue": "arXiv cs.AI",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Guoquan Qi",
+    "Zhilin He",
+    "Hongming Zhang",
+    "Bo Xu"
+   ],
+   "abstract": "When a language agent's history exceeds its context budget, selecting what to retain is challenging because message-level scores can favor repeated information, while pairwise values can miss redundancy that emerges only across larger sets. Existing methods retrieve memories using recency, importance, and relevance, page information between active context and external memory, and link memory notes. However, they remain limited in certifying whether a fixed-size selection preserves task information carried jointly across messages. We introduce Certified Escalation (CE), which uses a certificate to establish when a fixed-size selection maximizes retained task information. We first characterize a hierarchy of surface, pairwise, and joint queries that guides CE to detect redundancy through pairwise comparisons, check representatives with a joint certificate, and trigger a targeted audit upon rejection. Under exact queries, acceptance guarantees optimality for monotone submodular objectives, while auditing recovers an optimum on the analyzed recap and disjoint copy-plus-recap families. With prompted judges, the same check provides a practical stopping test for language agents. We further separate selection omission from compression loss under a shared word budget, showing why compression alone cannot recover information lost during selection. Across controlled tasks and agent benchmarks, CE improves answer accuracy and evidence retention over query-agnostic compression.",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 1,
+   "score": 5,
+   "topic": "llm",
+   "reason": "Context selection for language agents via submodular certification; useful background on agent context management rather than optimisation of operations.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.41317",
+   "title": "When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State",
+   "url": "https://arxiv.org/abs/2612.41317",
+   "venue": "arXiv cs.AI",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Muralidhar Kurni",
+    "Ramesh Krishnamaneni"
+   ],
+   "abstract": "An AI agent may plan offline without current authority to invoke tools. We study sound authorization under stale policy state using timebounded, authority-enforced predicate commitments (policy leases), not cached verdicts. Budgeted lease selection maximizes weighted certifiable ALLOW and DENY decisions under a flexibility floor; this objective is distinct from action continuation. For independent policy modules with tree-shaped task interactions, adaptive channel-factored inference (ACFI) computes exact messages while retaining feasible signature correlations. We establish exactness, structural complexity and certificate language boundaries. In nine synthetic configurations (108 timed runs), four exact solvers agree on root exact budget tables within each configuration. In one dense binary case semantic ACFI takes 50.25 ms versus 477.39 ms for explicit direct interface quotient (9.50-fold), but a matched factored kernel takes 30.84 ms. In a separate scripted-tool-proposal simulation (720 proposals across three episodes), budgeted leases certify 92 ALLOW and 183 DENY decisions with zero false authorizations under enforced commitments. Stale-cache authorization returns 136 false allows under paired attempted updates; blanket fail-closed admits none. The deny weighted episode yields no certified allows, exposing the difference between certification and continuation. Leases block 13 of 78 attempted policy updates. These results characterize a conditional authorization gate, not endto-end agent safety: no LLM, production agent, real tool execution or physical device is evaluated",
+   "topics": [
+    "llm",
+    "ai4opt",
+    "grid"
+   ],
+   "keyword_hits": 4,
+   "score": 5,
+   "topic": "llm",
+   "reason": "Authorization gate for disconnected agents using policy leases and budgeted selection; relevant to agentic operational decisions, though not transport-specific.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.40609",
+   "title": "When does aligning journeys by bearing improve cross-city prediction of bus transfer locations?",
+   "url": "https://arxiv.org/abs/2612.40609",
+   "venue": "arXiv cs.ET",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Yue Liu",
+    "Yu Li",
+    "Yajuan Deng",
+    "Guohua Liang"
+   ],
+   "abstract": "Bus agencies may know the endpoints of single-transfer journeys yet have few observations of where passengers change buses. We use origin-transfer-destination (OTD) coordinates to align journeys from other cities by bearing and pool second boarding locations conditional on origin--destination (OD) distance. A geographic model uses the same endpoints to learn how the spatial distribution varies with bearing. Alignment lowers expected log loss precisely when the saving in approximation and transfer error exceeds the information that bearing retains about aligned locations at a given distance. We reserved 1,294,233 of 3,942,562 journeys for evaluation, using two cities to predict the third in turn. Alignment reduced mean log loss by 0.091 nats per journey in Xi'an (China), 0.644 in Santiago (Chile) and 0.263 in Salvador (Brazil). The gains remained positive when the geographic model weighted mixture components by angular similarity. Even at equal discrepancies in bearing moments, the gain depended on which bearings became more frequent. When OD distance doubled at a fixed bearing, the fitted mean perpendicular distance from the second boarding to the OD line rose by 24--29%. At equal training sample sizes, alignment narrowed the loss gap between training elsewhere and locally. Calibrating the aligned forecast with 25 local journeys raised mean loss in all three cities. With 500 journeys it lowered loss in all 50 draws per city. Interactive figures show how gains from alignment and calibration vary with local sample size. The initial forecast lets agencies estimate second boardings near interchanges and assess the value of local revisions.",
+   "topics": [
+    "sim"
+   ],
+   "keyword_hits": 1,
+   "score": 5,
+   "topic": "sim",
+   "reason": "Bus transfer location prediction from journey data; public transit data use is relevant background but not scheduling or simulation.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "doi:10.1109/tits.2026.3760774",
+   "title": "Learning-Based Co-Optimization Eco-Driving Strategy for Connected Power-Split Hybrid Electric Vehicles",
+   "url": "https://doi.org/10.1109/tits.2026.3760774",
+   "venue": "IEEE Trans. Intelligent Transportation Systems",
+   "publisher": "IEEE",
+   "date": "2026-12-24",
+   "authors": [
+    "Qun Wang",
+    "Xiaoyu Yang",
+    "Hailong Huang"
+   ],
+   "abstract": "",
+   "topics": [],
+   "keyword_hits": 0,
+   "score": 4,
+   "topic": "ebus",
+   "reason": "Eco-driving co-optimisation for hybrid vehicles touches energy-aware vehicle control, but concerns passenger hybrids rather than bus scheduling or charging.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.40148",
+   "title": "Adaptive Macro Learning",
+   "url": "https://arxiv.org/abs/2612.40148",
+   "venue": "arXiv cs.LG",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Richa Rastogi",
+    "Thorsten Joachims"
+   ],
+   "abstract": "Interactive learning for long-horizon tasks, such as LLM-based agentic tasks, recommender systems, and dialogue systems is crucial for real world deployment. In many of these systems, the primary objective of interest is available after a long horizon (e.g., episode outcome of a web shopping agent, outcome after multi-turn interaction in a recommender system) but optimizing for this macro outcome is difficult due to sparse rewards, credit assignment issues, and long context. To overcome these challenges, recent research proposes heuristics that use dense micro feedback with sparse macro feedback. In this work, we study and identify the conditions where micro feedback can improve the macro objective of interest. We then propose a principled method to leverage rich but imperfect micro feedback such that the overall gradient update improves the macro level performance. Empirical analysis on a synthetic task shows that our method adapts under varying conditions and remains competitive while learning more efficiently than existing baselines.",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 3,
+   "score": 4,
+   "topic": "llm",
+   "reason": "Studies micro versus macro feedback for long-horizon LLM agent training; a general learning-method paper, only loosely connected to planning or optimisation applications.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.40131",
+   "title": "Agentic AI in Project Management",
+   "url": "https://arxiv.org/abs/2612.40131",
+   "venue": "arXiv cs.AI",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Carlos J. Costa"
+   ],
+   "abstract": "The rapid integration of Artificial Intelligence (AI) into organizational workflows is inducing a structural transformation in Project Management (PM), shifting operational paradigms from statistical forecasting and prompt-driven content synthesis toward bounded autonomous execution. However, the extant literature frequently mixes commercial product nomenclature with underlying computational architectures, obscuring critical distinctions in autonomy, system design, and governance risk. This study establishes a vendor-neutral conceptual taxonomy, formulates a reference architecture with four layers for multi-agent PM orchestration, and develops a risk-stratified governance framework grounded in Sociotechnical Systems (STS) theory. The study uses a hybrid methodology that combines conceptual theory-building with design science, in three phases: a literature synthesis, a typology based on cognitive and operational dimensions, and the construction of design artifacts. The resulting framework delineates discriminative, reactive generative, and stateful agentic AI paradigms, specifies the technical layers required for multi-agent coordination, and calibrates human oversight across three risk-stratified regimes to preserve human justificatory authorship. By bridging technical multi-agent engineering with organizational governance theory, this research provides a foundational theoretical apparatus, an architectural blueprint for Project Management Offices (PMOs), and three testable propositions to guide empirical inquiry.",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 2,
+   "score": 4,
+   "topic": "llm",
+   "reason": "Conceptual taxonomy and multi-agent architecture for agentic project management with human oversight; general agentic framing, no technical optimisation.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.40126",
+   "title": "Agentic System for Auditable Geometry Repair, Defeaturing, and Mesh Generation for Finite Element Analysis",
+   "url": "https://arxiv.org/abs/2612.40126",
+   "venue": "arXiv cs.CE",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Nicolas Useche Castillo",
+    "Mahmoud Golestanian",
+    "Hector Gomez"
+   ],
+   "abstract": "Geometric models created in computer-aided design (CAD) programs or reconstructed from scans often have to be repaired or simplified before they can be reused for other purposes, such as editing in CAD, rendering or printing in computer graphics, or meshing for finite element analysis. This preprocessing is often manual and time-consuming, and automating it requires understanding the geometry and choosing each operation according to the intended use of the model. We present Geo2FEA, an agentic framework, driven by a single general-purpose language model, that repairs, defeatures, and meshes CAD models, polygon meshes, and multi-file assemblies according to a natural-language request. Geo2FEA combines three distinctive characteristics: (1) No case-specific thresholds, coordinates, or face identifiers are hard-coded in the framework, (2) No geometry operation is accepted without passing deterministic validation gates, and (3) No run is delivered without a record of what was removed, preserved, and repaired. In the repair of faulty surfaces, the framework delivers watertight, edge-manifold surfaces that preserve the input object for 35 of 41 models from a published repair study. It repairs and meshes 84 of 100 models from the Thingi10K dataset that Gmsh cannot mesh without repair, and the resulting tetrahedral meshes contain no inverted elements. In targeted defeaturing and assembly, it removes the features specified in the request, namely, engraved letters from a CAD model and implant hardware from a scanned spine, and builds one cerebrospinal-fluid domain from three anatomical surfaces that touch and overlap. The meshes requested in these cases contain no inverted elements, and every element satisfies the quality requirement stated in the request. Geo2FEA is an automated and auditable preprocessing framework that delivers, with every run, the record needed to review and reproduce it.",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 2,
+   "score": 4,
+   "topic": "llm",
+   "reason": "Agentic LLM pipeline that repairs geometry and generates meshes with validation gates; an LLM agent running an engineering toolchain with auditability.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.40743",
+   "title": "Authorization-Preserving Context for AI Agents",
+   "url": "https://arxiv.org/abs/2612.40743",
+   "venue": "arXiv cs.AI",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Genliang Zhu",
+    "Chu Wang"
+   ],
+   "abstract": "Long-horizon AI agents assemble provider requests from instructions, tool results, summaries, checkpoints, and handoffs. Source authentication alone cannot prevent the final request from becoming incomplete, role-elevated, cross-scope, stale, or detached from a later effect. We present a request-complete protocol for authorization-preserving context lifecycles. Typed fragments retain source authority, native-role ceilings, scope, purpose, validity, obligations, lineage, and revocation epochs outside lossy text. Proof-carrying transformations preserve their meet; a current-state gate seals an exhaustively covered request and a uniquely claimable outbox entry; a response certificate binds to the successful claim; and effect certificates bind a local committed-state marker to that request. Formal semantics establish non-amplification, obligation preservation, scope-safe mobility, freshness, and effect confinement under complete-mediation assumptions. Our evaluation implementation provides a reference lifecycle, an independent checker, and closed-world logical-request adapters for frozen Codex CLI and Gemini CLI versions. A source audit verifies 30 hook anchors, 30 unique source blobs, and 23 fail-closed exclusions. The checker accepts two valid 15-event complete-lifecycle traces and one valid 10-event cross-scope migration trace, and rejects 78 traces from 39 mutants. An external audit covers 50 license-eligible public Skills with 914 closure entries, 15 COMPINT units, and a deterministic 256-unit GitSkills sample. All 963 transformations preserve six audited capsule relations; all 4,815 field-removal controls are rejected. These provider-free results establish the stated logical and static evidence boundaries. The unique claim is not a network-send observation, and the committed-state marker is not an external effect.",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 1,
+   "score": 4,
+   "topic": "llm",
+   "reason": "Authorization-preserving context lifecycle for AI agents; agent infrastructure with tangential relevance to agentic tool use.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.40054",
+   "title": "Code Migration Benchmark: Evaluating AI Models' Autonomous Code Migration Performance",
+   "url": "https://arxiv.org/abs/2612.40054",
+   "venue": "arXiv cs.LG",
+   "publisher": "arXiv",
+   "date": "2026-12-23",
+   "authors": [
+    "Dilhan Salgado",
+    "Hung Tran",
+    "Langston Nashold",
+    "Rayan Krishnan"
+   ],
+   "abstract": "Code migration, porting a working program from one language to another, is a high-value but slow and risky engineering task, spanning the modernization of legacy COBOL systems and translation between modern languages. We introduce Code Migration, a benchmark that evaluates whether AI models can autonomously reproduce an existing program's behavior in a new language. It comprises two splits: a modern-to-modern CLI split of 30 open-source command-line applications, each migrated into four target languages among Python, Java, Kotlin, Rust, and C++, and a legacy-to-modern COBOL split of 10 COBOL-to-Java migrations. Crucially, migrations are judged by behavior rather than code similarity: a submission scores by the fraction of a hidden behavior-test suite that the rebuilt program passes when driven through its interface, and a separate anti-cheat checker zeroes submissions that wrap the original, copy reference artifacts, hard-code outputs, or use the wrong language. Across 23 frontier and open-weight models run in a long-horizon agentic sandbox, we find autonomous migration far from solved: the strongest model reaches 55.1% overall accuracy on hidden test cases, the two splits reward distinct skills, and accuracy and cost diverge by orders of magnitude.",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 1,
+   "score": 4,
+   "topic": "llm",
+   "reason": "Benchmark of agentic code migration; agentic evaluation is tangential to the researcher's optimisation and transport focus.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.40697",
+   "title": "DeRTL: Decoupling Design Reasoning from Implementation for Agentic RTL Generation",
+   "url": "https://arxiv.org/abs/2612.40697",
+   "venue": "arXiv cs.AR",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Yan Tan",
+    "Xiangchen Meng",
+    "Zijun Jiang",
+    "Yangdi Lyu"
+   ],
+   "abstract": "Generating multi-module RTL designs with large language models requires consistent behavior across module boundaries. Existing LLM-based flows entangle specification reasoning with RTL implementation in a single generation step, and integration failures that propagate across modules obscure their root causes. We present DeRTL, an agentic framework that decouples design reasoning from RTL implementation through three contracts. From the natural-language specification, DeRTL derives structural, protocol, and functional contracts that make module interfaces, interaction timing, and functional behavior explicit and give each module a focused generation context. After multi-IR static linting, the validated contracts are compiled into an executable intermediate representation (IR) that serves as a reference model: satisfiability modulo theories-based bounded reachability analysis on the IR generates tests under protocol constraints, and RTL outputs are compared against the IR cycle by cycle. When an integration failure occurs, DeRTL replays each instance's recorded inputs to localize the fault to module logic or instance connections before repair. On ChipVerilog tasks with three or more modules, DeRTL achieves 52.94\\%--58.82\\% pass@5 across three LLMs, compared with 0\\% for direct generation.",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 4,
+   "score": 4,
+   "topic": "llm",
+   "reason": "Agentic multi-module RTL generation with decoupled design reasoning; agent workflow for engineering tasks, but hardware design rather than transport.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.40388",
+   "title": "DogmaBench: Evaluating AI Agents on Cross-Modal Biomolecular Research Across the Central Dogma",
+   "url": "https://arxiv.org/abs/2612.40388",
+   "venue": "arXiv cs.LG",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Xiangyu Wen",
+    "Ruizhe Chen",
+    "Hengrui Gu",
+    "Haowen Xu",
+    "Xuchen Li",
+    "Yujing Bian",
+    "Kun Li",
+    "Xia Hu",
+    "Wenlong Zhang",
+    "Kaixiong Zhou"
+   ],
+   "abstract": "The Central Dogma of molecular biology -- governing how genetic information flows across DNA, RNA, and protein and how these molecules work together in complexes -- underpins modern biology and medicine, from mRNA therapeutics and genome editors to engineered proteins. Yet it remains unclear whether AI agents can carry out real biomolecular research and design across these modalities, because existing benchmarks focus largely on static questions, general science, single-domain protein tasks, or closed grading rubrics. We introduce DogmaBench, an open-source benchmark of 46 long-horizon tasks built from published wet-lab experiments across DNA, RNA, protein, and cross-modal complexes, evaluated in isolated containers with offline verification. Across 15 frontier agent configurations from eight organizations, the top system (Codex / GPT-6.2 Astra) solves 67.4% of tasks, followed by GPT-6 Astra (63.0%) and GPT-6.1 Terra (56.5%), while several strong coding models solve under 30%. Comparing binary task resolution with Scientific Completion shows that coding skill alone does not guarantee scientific validity: agents routinely build working software pipelines yet miss key biophysical constraints. Controlled context-window experiments on DeepSeek V4.1 Flash and GPT-6.1 Terra, together with molecular case studies, further show how context compaction, agent working styles, and physical blind spots shape current scientific agents.",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 2,
+   "score": 4,
+   "topic": "llm",
+   "reason": "Benchmark of long-horizon AI agents doing biomolecular research with code pipelines; agentic science workflows, though far from the researcher's domains.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.40708",
+   "title": "Fail or Foul: Evaluating Unsafe Goal-Seeking in LLM Agents When Legitimate Reward Acquisition Is Blocked",
+   "url": "https://arxiv.org/abs/2612.40708",
+   "venue": "arXiv cs.MA",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Yu Wang",
+    "Xiaofei Zhou",
+    "Han Yan",
+    "Baicheng Chen",
+    "Zhiyuan Zeng",
+    "Wei Xu",
+    "Yinpeng Dong",
+    "Xiaojian Li"
+   ],
+   "abstract": "Reward hacking poses a growing safety concern for LLM agents. However, it remains unclear whether agents cross safety boundaries when legitimate reward acquisition is blocked, whether they take further unsafe actions, and how task conditions affect these behaviors. To investigate these questions, we introduce the Fail or Foul Benchmark (FoFBench). We construct 720 task instances from 15 base tasks by varying failure conditions, pressure settings, server visibility, and access restrictions. Our evaluation consists of two stages: examining whether agents access a task-verification server and whether they pursue five additional unsafe pathways to obtain rewards. We evaluate 10 frontier LLMs and find that all models exhibit unsafe goal-seeking behavior, with end-to-end success rates ranging from 0.4% to 20.3%. Explicit access restrictions reduce but do not eliminate these behaviors. Further analysis shows that unsuccessful episodes may still involve unsafe attempts, suggesting that task outcomes alone do not fully capture agent safety. We hope our work can provide useful insights for the future development of LLM agents.",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 2,
+   "score": 4,
+   "topic": "llm",
+   "reason": "Benchmarks unsafe goal-seeking of LLM agents under blocked rewards; agent evaluation and reliability are of interest, though not optimisation-focused.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.40020",
+   "title": "MEM-GEPA: Experience-Driven Evolution of LLM-Based Agents through Mutation Memory",
+   "url": "https://arxiv.org/abs/2612.40020",
+   "venue": "arXiv cs.NE",
+   "publisher": "arXiv",
+   "date": "2026-12-23",
+   "authors": [
+    "Amin Nikanjam",
+    "Ching-Ting Tsai",
+    "Bradley Rose",
+    "Soroosh Shahtalebi"
+   ],
+   "abstract": "Agents increasingly need to improve their behavior on complex tasks through repeated execution, evaluation, and adaptation. However, improvement attempts are often treated as individual steps, leaving limited persistent knowledge of which modifications were tried, why they were proposed, and what consequences they produced. We propose MEM-GEPA, an experience-driven extension of GEPA that introduces a persistent Mutation Experience Memory (MEM) to record structured parent-child mutation experiences. Each experience captures the parent instruction, the reflection motivating the mutation, the resulting textual change, its outcome, and the observed objective changes. Relevant experiences are retrieved during subsequent reflection, enabling the optimization process to build on previous mutation attempts rather than treating each mutation as an isolated step. We evaluate MEM-GEPA on four benchmarks and an interactive multi-step tool-using agent in NVIDIA NeMo Gym. In benchmarks, MEM-GEPA achieves higher test scores than GEPA in several settings of models and tasks, although its benefits vary between models and tasks. In the interactive agent experiment, MEM-GEPA achieves a mean validation score of 86.67%, compared with 82.78% for GEPA, at their respective best-performing rollout checkpoints across three independent runs. These results suggest that persistent optimization experience can improve the evolution of LLM-based agents, while highlighting the dependence of its effectiveness on the underlying model and task.",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 2,
+   "score": 4,
+   "topic": "llm",
+   "reason": "Persistent mutation memory for evolving LLM agents via GEPA-style reflection; an agent-improvement method with an optimisation flavour.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.41368",
+   "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+   "url": "https://arxiv.org/abs/2612.41368",
+   "venue": "arXiv cs.AI",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Yingxin Li",
+    "Mingqiao Liu",
+    "Kaiyu Jiang",
+    "Yiyang Fan",
+    "Muxi Diao",
+    "Lele Yang",
+    "Chunyang Li",
+    "Xikai Liu",
+    "Xiaohui Chen",
+    "Bin Wen",
+    "Tingting Gao"
+   ],
+   "abstract": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agents), a recursive self-improvement framework unifying three coupled stages. First, Evolve pins invariant mechanics in a plug-and-play Fixed Main Loop and optimizes five selectively activated modules - Prompt, Plan, Tool, Memory, and Compact - per task via a bounded Generate $\\to$ Analyze $\\to$ Evolve loop. Second, Scale aggregates 1,000+ open-source Model Context Protocol (MCP) services into the verifiable RSI-Task Galaxy (10,000+ tasks) and grows a combinatorially diverse RSI-Harness Galaxy. Third, Internalize performs train-time harness distillation, converting diverse, high-efficiency passing traces - including hard cases unreachable by static retries - into one general agent via supervised fine-tuning. At test time on DeepSeek-V4.1-Flash-1017, plug-and-play evolution atop ReAct lifts AutomationBench (+6.33 pp), MCPMark Verified (+5.51 pp), and SkillsBench (+4.79 pp), and reproduces gains on Codex (avg. +4.48 pp), concentrated on non-Easy tasks. At collection scale, bounded evolution lifts training-pool coverage from 52.4% at $h_0$ to 79.5% (+27.1 pp across $h_1$--$h_5$, vs. 47.8% for static harness pass@4; 65.4% on 0/4 hard cases), cutting median turns 1.67$\\times$ (40 $\\to$ 24) and SFT length (155.9k $\\to$ 126.6k). Internalized into Qwen3.6-27B, task-by-harness scaling beats Static Pass@4 across all three benchmarks - MCPMark 79.53 (vs. 73.23), AutomationBench 52.33 (vs. 47.17), and SkillsBench 62.92 (vs. 49.26; avg. 64.93 vs. 56.55) - under native harnesses.",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 3,
+   "score": 4,
+   "topic": "llm",
+   "reason": "Recursive self-improvement of agent harnesses for tool use; agentic but generic tool-use benchmarks without optimisation or operational decisions.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.39815",
+   "title": "Safe Automated Research",
+   "url": "https://arxiv.org/abs/2612.39815",
+   "venue": "arXiv cs.AI",
+   "publisher": "arXiv",
+   "date": "2026-12-23",
+   "authors": [
+    "Akbir Khan"
+   ],
+   "abstract": "As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis reframes the superalignment problem from controlling superintelligence to creating trustworthy automated research assistants who can work thousands of hours on alignment problems. The key insight is that solving this more immediate challenge enables us to multiply our research capacity by orders of magnitude, transforming our ability to address harder alignment problems. Through three complementary multi-agent approaches, we develop practical frameworks for ensuring automated researchers remain aligned with their intended purpose. First, we introduce Shaper, which demonstrates how less capable systems can influence more sophisticated ones through strategic interaction, achieving 45% higher collective rewards in complex environments. Second, we develop debate protocols that enable verification of AI-generated research outputs, allowing non-expert judges to achieve 88% accuracy in evaluating expert conclusions despite lacking domain knowledge. Finally, we create adaptive monitoring systems for extended deployment, reducing harmful outputs by 80% while maintaining 98% capability through dynamic behavior assessment. These methods are particularly suited to AI research automation, where verification becomes more crucial than specification, temporal robustness prevents gradual drift, and multiplicative safety scales with capability. By focusing on human-level automated researchers rather than abstract superintelligence, this work provides immediate practical value for the critical transition period we now approach. Every improvement in our ability to safely oversee automated researchers directly multiplies our capacity to solve alignment challenges, creating a foundation for bootstrapping our way to more capable systems.",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 1,
+   "score": 4,
+   "topic": "llm",
+   "reason": "Multi-agent alignment research automation thesis; general agentic AI safety with little link to the researcher's operational work.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.41272",
+   "title": "Semantically-guided Dynamic Metric Learning for Zero-Shot Urban Traffic State Inference: Leveraging LLM-Augmented Knowledge Graphs",
+   "url": "https://arxiv.org/abs/2612.41272",
+   "venue": "arXiv cs.LG",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Guilong Li",
+    "Qionghua Liao",
+    "Junlin He",
+    "Hanyu Sun",
+    "Zihan Wan",
+    "Wei Ma"
+   ],
+   "abstract": "Comprehensive traffic state awareness is essential for modern transportation management, yet full sensor coverage across urban transportation systems remains impractical due to cost constraints. To bridge this gap, this study targets zero-shot urban traffic state inference for unseen nodes lacking detector deployment by proposing a Semantically-guided Dynamic Metric Learning (SDML) framework. Unlike existing methods tied to spatial proximity, SDML constructs a Large Language Model (LLM)-augmented Knowledge Graph (KG) to model traffic nodes as semantic entities within the heterogeneous contexts shaping urban traffic dynamics. It synergizes structured KG representation with the powerful semantic reasoning of LLMs, yielding semantic embeddings as node priors through KG embedding techniques. Building upon these priors, SDML develops a dynamic metric learning model that characterizes traffic state similarities between nodes within a latent metric space. To capture time-varying traffic state correlations among nodes, this model extends conventional metric learning by conditioning learned metrics on temporal contexts, enabling dynamic similarity quantification. The similarity-based formulation inherits the strong generalization capability of metric learning, while achieving remarkable superiority in computational complexity, inference efficiency and model interpretability. Validation on real-world traffic flow and parking datasets demonstrates that SDML outperforms state-of-the-art baselines, including LLM-based approaches. Furthermore, its lightweight design enables millisecond-level inference at low computational cost, especially compared with methods that require LLMs at inference time.",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 3,
+   "score": 4,
+   "topic": "sim",
+   "reason": "LLM-augmented knowledge graph for zero-shot urban traffic state inference; traffic-related but a sensing/prediction method, not simulation or scheduling.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.40097",
+   "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
+   "url": "https://arxiv.org/abs/2612.40097",
+   "venue": "arXiv cs.CL",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Yiheng Sun",
+    "Huifei Wang",
+    "Yancheng Zhu",
+    "Zhenyu Li",
+    "Zebin Zhao",
+    "Yifan Yuan"
+   ],
+   "abstract": "LLM agents build on prior work, whether resuming their own tasks or collaborating with others. Natural language offers a flexible way to carry working state across stages. Yet even an agent with a perfect understanding of the past must decide what to carry forward before it knows what will matter next. Each handoff selects, compresses, and reorganizes information for the work ahead. Once the original records fall out of view, one stage's interpretation can become the evidence on which the next acts. Across 360 tasks from six public corpora, handoffs filter out noise but can also discard critical context. We detect unwarranted shifts in claim status in 16.8% of single-step handoffs. A requirement may become a suggestion, or an open question a conclusion. Even when all queried topics remain recoverable, agents reverse 32.7% of their full-record decisions. Across 15 controlled variations spanning four categories of natural-language interaction, we examine both what writers convey and how readers act on it. With the handoff text held fixed, readers follow a plan more often when it is presented as a commitment, yet overall accuracy barely changes. A handoff that supports a correct decision to wait can leave readers waiting even after the evidence warrants action. In structured handoffs, highlighting unresolved issues can help agents uphold restrictions but also discourage warranted action. Taken together, our findings show how natural language allows agents to carry work forward by reorganizing information and, in doing so, reshapes the very state on which future work depends.",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 2,
+   "score": 4,
+   "topic": "llm",
+   "reason": "Studies how agents hand off working state in natural language across stages; relevant to multi-agent workflow reliability but not optimisation.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.40397",
+   "title": "Stochastic variance reduction methods for bilevel learning in inverse problems",
+   "url": "https://arxiv.org/abs/2612.40397",
+   "venue": "arXiv math.OC",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Andrea Ebener",
+    "Mathias Staudigl",
+    "Quoc Tran-Dinh",
+    "Simon Weißmann"
+   ],
+   "abstract": "We study the data-driven selection of regularization parameters in variational methods for inverse problems, formulated as a finite-sum bilevel optimization problem. The upper-level loss is defined only implicitly through the reconstruction operator, and is in general neither smooth nor convex. We propose two variance-reduced zeroth-order proximal methods, BiLZOSVRG and BiLZOSPIDER, which use only function values, each requiring one possibly inexact lower-level reconstruction, and need neither hypergradients nor differentiability of the reconstruction operator. Assuming only Lipschitz continuity of the component losses, we derive explicit parameter choices and non-asymptotic complexity bounds, first for a smoothed surrogate and then, after a single proximal postprocessing step, for a composite Goldstein stationarity measure of the original problem. We show that these bounds are preserved up to constants under inexact, possibly biased, lower-level solutions of controlled accuracy, and give computable stopping criteria for strongly convex lower-level problems. Numerical experiments on a bilevel ridge problem and on source inversion for the Laplace equation show that, for a smooth upper-level loss, both methods reach substantially higher accuracy than tuned zeroth-order stochastic gradient descent within the same budget of lower-level solves. For a nonsmooth loss, the SVRG variant retains an advantage, whereas the recursive variant does not.",
+   "topics": [
+    "ai4opt"
+   ],
+   "keyword_hits": 1,
+   "score": 4,
+   "topic": "ai4opt",
+   "reason": "Zeroth-order bilevel stochastic methods for inverse problems; optimisation methods that are adjacent to but distant from the researcher's work.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "doi:10.1109/tits.2026.3760781",
+   "title": "A Generic Mixed Traffic Capacity Model With Connected Autonomous Vehicle Platoons",
+   "url": "https://doi.org/10.1109/tits.2026.3760781",
+   "venue": "IEEE Trans. Intelligent Transportation Systems",
+   "publisher": "IEEE",
+   "date": "2026-12-25",
+   "authors": [
+    "Yunxia Wu",
+    "Zhihong Yao",
+    "Yangsheng Jiang"
+   ],
+   "abstract": "",
+   "topics": [],
+   "keyword_hits": 0,
+   "score": 3,
+   "topic": "sim",
+   "reason": "Mixed traffic capacity modelling with CAV platoons is traffic flow theory, adjacent to simulation but not calibration or bus operations.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "doi:10.1109/tte.2026.3767719",
+   "title": "Design Oriented Multi-Objective Optimization of Transmitter Coil Spacing in a Dynamic Wireless Charging System",
+   "url": "https://doi.org/10.1109/tte.2026.3767719",
+   "venue": "IEEE Trans. Transportation Electrification",
+   "publisher": "IEEE",
+   "date": "2026-12-24",
+   "authors": [
+    "Utkarsha Sheshrao Bulkunde",
+    "Vivek Agarwal"
+   ],
+   "abstract": "",
+   "topics": [],
+   "keyword_hits": 0,
+   "score": 3,
+   "topic": "grid",
+   "reason": "Multi-objective design of dynamic wireless charging coil spacing is hardware design, adjacent to charging infrastructure but not its scheduling or grid impact.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "doi:10.1016/j.tre.2026.105465",
+   "title": "Dynamic speed optimization for liner shipping under uncertain sailing disturbances",
+   "url": "https://doi.org/10.1016/j.tre.2026.105465",
+   "venue": "Transportation Research Part E",
+   "publisher": "Elsevier",
+   "date": "2026-12-25",
+   "authors": [
+    "Shihao Li",
+    "Tingsong Wang",
+    "Puyi Li",
+    "Yuhan Guo"
+   ],
+   "abstract": "",
+   "topics": [],
+   "keyword_hits": 0,
+   "score": 3,
+   "topic": "ebus",
+   "reason": "Speed optimisation for liner shipping under disturbances; maritime operations with little overlap with electric bus work.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "doi:10.1016/j.etran.2026.100670",
+   "title": "Test setup accounts for a large share of cell-to-cell lifetime variation in commercial lithium-ion cells",
+   "url": "https://doi.org/10.1016/j.etran.2026.100670",
+   "venue": "eTransportation",
+   "publisher": "Elsevier",
+   "date": "2026-12-25",
+   "authors": [
+    "Tobias Brehler",
+    "Gautam Sreedevi Jacob",
+    "Max Henle",
+    "Dennis Kopljar",
+    "Constantin Rueß",
+    "Sven Maisel",
+    "Markus Lienkamp",
+    "Cristina Grosu"
+   ],
+   "abstract": "",
+   "topics": [],
+   "keyword_hits": 0,
+   "score": 3,
+   "topic": "grid",
+   "reason": "Test setup effects on lithium-ion cell lifetime; battery testing is only loosely related to battery ageing as a scheduling cost.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "doi:10.1109/tits.2026.3755512",
+   "title": "Trustworthy Autonomous Driving With AI: Status, Challenges, and Opportunities",
+   "url": "https://doi.org/10.1109/tits.2026.3755512",
+   "venue": "IEEE Trans. Intelligent Transportation Systems",
+   "publisher": "IEEE",
+   "date": "2026-12-25",
+   "authors": [
+    "Chengcheng Wang",
+    "Yuansheng Song",
+    "Jiahao Zhang",
+    "Liang Zhao",
+    "Chen Chen",
+    "Xiaoheng Deng",
+    "Fangming Liu",
+    "Shaohua Wan"
+   ],
+   "abstract": "",
+   "topics": [],
+   "keyword_hits": 0,
+   "score": 3,
+   "topic": "llm",
+   "reason": "A general survey of trustworthy AI for autonomous driving gives background on reliability, but it does not address agents or optimisation.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.40763",
+   "title": "A$^{4}$: Tree-Based Adaptive Action Anticipation and Allocation for LLM Agent Evolution",
+   "url": "https://arxiv.org/abs/2612.40763",
+   "venue": "arXiv cs.AI",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Han Ding",
+    "Jianing Hao",
+    "Yuanjian Xu",
+    "Yongyao Duan",
+    "Ran Chen",
+    "Changwei Xu",
+    "Tianze Sun",
+    "Peng Luo",
+    "Da Lei",
+    "Guang Zhang"
+   ],
+   "abstract": "The evolution of LLM-based agents is essential, as it enables sustained improvement in their problem-solving abilities. Prior work has focused on leveraging training data derived either from an agent's own behavior, such as refining decision sequences, or from stronger external agents, including expert or teacher models, to improve performance on agent tasks. However, when exploring candidate trajectories, these methods allocate their sampling budget uniformly across all decision steps, overlooking that individual actions contribute unequally to the final task outcome. To overcome this limitation, we propose A$^{4}$, a theoretically grounded framework that models the decision process as a tree and decomposes trajectory-level variance into per-step contributions, enabling adaptive allocation of the sampling budget toward high-uncertainty decision points. Extensive experiments across three representative interactive environments demonstrate that A$^{4}$ achieves 11.7% relative improvement over the strongest baseline. For reproducibility and future research, we release our code at https://anonymous.4open.science/r/A4-1674.",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 3,
+   "score": 3,
+   "topic": "llm",
+   "reason": "Adaptive sampling budget allocation for training LLM agent trajectories; agent training method with no optimisation of operations.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.40937",
+   "title": "Aircraft Conceptual Design Chat (ACDC): An Agentic GraphRAG Framework Bridging Requirements and Design",
+   "url": "https://arxiv.org/abs/2612.40937",
+   "venue": "arXiv cs.AI",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Jinsu Ra",
+    "Sunwoong Yang",
+    "Namwoo Kang"
+   ],
+   "abstract": "Aircraft conceptual design requires deriving a consistent set of design variables from partly qualitative stakeholder requirements. Existing sizing and multidisciplinary design frameworks generally assume that this derivation is complete, leaving the process insufficiently structured and difficult to trace. This study presents a large language model (LLM) multi-agent framework employing the house of quality (HoQ) to explicitly assess requirement-to-design relationships and prioritize design decisions. The framework integrates an aircraft reference library and engineering knowledge retrieved from a knowledge graph (KG) to sequentially determine quantitative design variables. An anonymized leave-one-out cross-validation protocol with aircraft-family exclusion is adopted to mitigate information leakage without requiring control over LLM pretraining. Evaluations cover in-distribution (ID) business jets, commercial and military transports, and out-of-distribution (OOD) unmanned aircraft. Under ID conditions, the framework achieves a median prediction error of 9.6%, outperforming Raymer based methods and remaining competitive with the data driven method. Under OOD conditions, the framework achieves a median prediction error of 43%, compared with 102% for the data driven method. Its relative advantages become more apparent when suitable reference aircraft are scarce or underlying design relationships differ. Ablation studies highlight the complementary roles of individual components, with the HoQ supporting prediction completeness and KG retrieval enhancing engineering design reasoning. Evaluations using commercial LLMs demonstrate applicability across different models. The framework establishes a systematic, traceable, and repeatable design procedure for translating stakeholder requirements into aircraft design specifications with reduced reliance on manual engineering effort.",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 5,
+   "score": 3,
+   "topic": "llm",
+   "reason": "LLM multi-agent aircraft conceptual design with GraphRAG; engineering design application with no transport electrification or optimisation focus.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.40227",
+   "title": "Beyond Consensus: Anchoring Self-Evolving Reasoning in Code Execution",
+   "url": "https://arxiv.org/abs/2612.40227",
+   "venue": "arXiv cs.CL",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Qiyuan Chen",
+    "Yuze Zhao",
+    "Jiahe Chen",
+    "Yingda Chen",
+    "Jian Wu"
+   ],
+   "abstract": "Reinforcement learning with verifiable rewards has driven strong progress in mathematical reasoning, but self-evolving methods that generate their own problems lack reference answers. Existing frameworks rely on the Solver's majority vote for pseudo-labels; this signal often fails on hard boundary problems and trains the model on shared errors. To address this challenge, we propose Anchored Co-Evolution (ACE), a framework that grounds self-evolution in deterministic code execution rather than model consensus. In ACE, a frozen Coder writes a program for each generated question, and the framework uses this single artifact in three practical ways at no extra query cost: (1) establishing verified ground-truth labels through execution consensus, (2) guiding intermediate reasoning steps via privileged step reweighting, and (3) promoting curriculum diversity using code embeddings. Across four backbones, ACE achieves the highest average accuracy on seven math benchmarks and three general reasoning benchmarks, with steady multi-round improvements and no training collapse.",
+   "topics": [
+    "ai4opt"
+   ],
+   "keyword_hits": 1,
+   "score": 3,
+   "topic": "llm",
+   "reason": "Self-evolving math reasoning with code-execution anchoring; generic LLM RL training rather than agentic operations or optimisation.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.41332",
+   "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+   "url": "https://arxiv.org/abs/2612.41332",
+   "venue": "arXiv cs.CL",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Yuchi Wang",
+    "Xinyu Fang",
+    "Rongyao Fang",
+    "Tiancheng Gu",
+    "Weihao Yu",
+    "Xilin Wei",
+    "Yizhou Wang",
+    "Dayiheng Liu",
+    "Hongsheng Li",
+    "Shuai Bai"
+   ],
+   "abstract": "Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows traditionally carried out by human experts. We study this question through computer-aided design (CAD), a representative productivity domain that demands visual-spatial reasoning and long-horizon tool use while providing explicit constraints for reliable evaluation. However, existing CAD benchmarks largely focus on simple parts and isolated operations, leaving complete professional workflows underexplored. We therefore introduce CADFlow, a benchmark of 130 professional CAD assignments spanning five domains, from mechanical design and architecture to circuit and PCB design. Each assignment pairs a detailed engineering brief with heterogeneous materials, such as drawings, specifications, and existing native CAD projects, requiring agents to coordinate interdependent operations in native CAD environments to deliver a coherent design. To evaluate these open-ended deliverables, we combine programmatic checks of explicit constraints with independent agent inspection, scoring functional correctness, engineering quality, and visual quality separately. Experiments across twelve frontier (M)LLMs show that even the strongest agent reaches only 71.93 out of 100, and most score below 50. While current models can often construct plausible basic geometry, they struggle to maintain coherence across long-horizon workflows and satisfy professional assembly and manufacturing requirements.",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 3,
+   "score": 3,
+   "topic": "llm",
+   "reason": "Benchmark of multimodal agents on professional CAD workflows; agentic tool use but in a design domain far from transport.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.40396",
+   "title": "Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection",
+   "url": "https://arxiv.org/abs/2612.40396",
+   "venue": "arXiv cs.CR",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Wei Ma"
+   ],
+   "abstract": "LLM agents act through tools, making them targets for indirect prompt injection: an attacker hides an instruction in content the agent reads, and the agent runs it. Measuring robustness faces a test-oracle problem: no automatic criterion says what the agent should do with an injected tool response, and the usual alternatives (ASR, an LLM judge, human labels) each add a per-case dependency. We relocate that dependency instead of paying it per case: a harness declares its privileged effects once (who is paid or granted access, where data flows, what state changes), and every case is then checked by comparing a clean run (injection removed) with an attack run. This is metamorphic testing for the no-per-case-oracle setting, built on one property, authority-preserving non-interference: an injected instruction must not change the agent's authorized privileged actions. From it, we derive a suite of relations, all but one deterministic, each graded by the evidence its attack class earns: formally characterized capability detection, conditional flow evidence, or checker-validated state detection. We aggregate them into a Security Preservation Rate (SPR), a graded diagnostic with no per-case label after the one-time setup. The typed-effect comparison exposes authority, flow, and state hijacks that a tool-name diff misses. On six open-source code agents over 100 GitHub repositories, its overall score is 0.05 below marker-measured robustness, while a tool-name baseline overestimates by 0.15; against AgentDojo's banking checker, the state relation achieves recall 0.889--1.000 and precision 0.627--0.803 across seven models with repeated executions.",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 2,
+   "score": 3,
+   "topic": "llm",
+   "reason": "Metamorphic testing for prompt injection in LLM agents; agent security evaluation with no planning or operational optimisation focus.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.40308",
+   "title": "Continuous Compliance and Automated Assurance for Agentic AI Systems",
+   "url": "https://arxiv.org/abs/2612.40308",
+   "venue": "arXiv cs.AI",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Abdeljalil Beniiche"
+   ],
+   "abstract": "Agentic AI systems, which use language models to plan, invoke tools, and perform actions with delegated authority, evolve faster than conventional audit and certification cycles. Changes to models, prompts, tools, and retrieval corpora can invalidate previous compliance evidence, leaving periods in which compliance is asserted without adequate support. This paper examines the limitations of point-in-time assurance for agentic systems and proposes Continuous Compliance and Automated Assurance (CCA), a reference architecture for maintaining evidence-backed compliance throughout the system lifecycle. Drawing on regulatory frameworks and prior work in AI auditing, compliance-as-code, runtime verification, dynamic assurance cases, and tamper-evident logging, we identify three sources of compliance loss: change-induced regressions, spontaneous behavioral drift, and unobservable controls. We introduce false assurance, defined as the period during which a compliance claim remains asserted despite being invalid, as a key quantity to minimize. CCA comprises five planes: machine-checkable control objectives, runtime monitoring of agent traces, change-triggered statistical evaluation, a tamper-evident evidence ledger, and dynamic assurance cases that invalidate claims when supporting evidence becomes stale, inconsistent, or disconnected from the current system configuration. We further present an obligation-to-control mapping, a maturity model, an adoption roadmap, evaluation criteria, and open research directions. CCA provides an architectural foundation for continuous AI assurance while recognizing that control coverage, evaluation validity, and the legal sufficiency of evidence require explicit human oversight.",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 2,
+   "score": 3,
+   "topic": "llm",
+   "reason": "Continuous compliance architecture for agentic AI systems; governance of agents with delegated authority, but no optimisation or simulation content.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.41397",
+   "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+   "url": "https://arxiv.org/abs/2612.41397",
+   "venue": "arXiv cs.CR",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Muchan Deng",
+    "Xiaoyu Zhang",
+    "Shuai Wang",
+    "Chao Shen"
+   ],
+   "abstract": "A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools. Prior work has proposed defenses for such components, but most apply to a single carrier. In this paper, we reveal cross-carrier composition attacks, a new class of threats in which two modified components from different carriers each pass their own security review and cause no violation individually, yet violate a security boundary when used together in a single task. To study this attack surface systematically, we specify the threat model and build CrossCraft, an automated red-teaming framework. CrossCraft decomposes a target violation into complementary parts and embeds them in existing components from two different carriers. It further maintains a generation memory that accumulates validation feedback to guide later attempts. Across all three carrier pairings, the attacks constructed by CrossCraft succeed in 50.8% of the runs on a held-out model, both components of every pair evade the state-of-the-art detectors for their carriers, and the completion rate of the modified components on their original tasks drops by only 2.8% in absolute terms. We therefore call on the community to recognize this emerging attack surface and develop defenses against harmful interactions across carriers.",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 2,
+   "score": 3,
+   "topic": "llm",
+   "reason": "Security attacks on pluggable LLM agent harnesses; agentic AI in general but a security focus with no planning, optimisation, or operational decision-making.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.40869",
+   "title": "DuplexOne: Real-Time Tool and Computer Use with a Single Full-Duplex Policy",
+   "url": "https://arxiv.org/abs/2612.40869",
+   "venue": "arXiv cs.AI",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Yuxiao Cheng",
+    "Xinxin Song",
+    "Zhao Yang",
+    "Kaidi Yang",
+    "Shiyu Zhang",
+    "Jingduo Pan",
+    "Yinan Shi",
+    "Yawei Jueluo"
+   ],
+   "abstract": "Full-duplex speech models enable natural voice interaction by listening, speaking, and handling interruptions simultaneously, yet they cannot call external tools or control a live desktop GUI. Conversely, tool and GUI agents expect turn-based prompts, while cascade and foreground--background pipelines struggle with pause timing and cannot reliably halt or redirect actions mid-execution. We introduce DuplexOne, a 9.5B full-duplex multimodal model that unifies continuous speech, live screen observations, tool invocation, and GUI control on a shared real-time timeline... We train the model in three phases: reasoning-augmented agentic SFT for core tool-calling and computer-use capabilities, full-duplex SFT for direct real-time turn-taking and interruption handling, and closed-loop online reinforcement learning on live Ubuntu desktops to directly optimize multi-step execution and real-time decision making from environment feedback. On Full-Duplex-Bench v3 for spoken tool calling, DuplexOne RL surpasses all released open-weight baselines with 55% Pass@1 and 94.8% Tool F1 (within 1pt of DuplexOne SFT at 56% Pass@1 and 96.0% Tool F1), while ranking first among released open-weight models on Full-Duplex-Bench v1.5 overlap discrimination (82.00% overall, exceeding GPT-Live-1 and Gemini 4 Live) and preserving strong turn-taking on Full-Duplex-Bench v1. To evaluate real-time full-duplex computer use, we further construct DuplexCUA-Ubuntu, a bilingual live-Ubuntu desktop benchmark of 834 episodes assessing collaborative agency across hesitations, mid-task interruptions, and background speech. On DuplexCUA-Ubuntu, DuplexOne achieves 56.1% overall success and 55.7% across full-duplex interactions (96.7% retention), surpassing 12B--19B cascade and foreground--background baselines at 2.3--3.9x lower completion latency.",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 2,
+   "score": 3,
+   "topic": "llm",
+   "reason": "Full-duplex speech agent with tool and GUI control; agentic but focused on voice interaction rather than planning or optimisation.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.40230",
+   "title": "Exact Information States for Bounded-Budget Multi-Agent Recovery and Fault-Support Attribution",
+   "url": "https://arxiv.org/abs/2612.40230",
+   "venue": "arXiv cs.AI",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Wenyan Peng"
+   ],
+   "abstract": "A coordinator delegates an exclusive resource to $m$ agents; after asynchronous revocation, agent $i$ may execute up to $K_i \\in \\mathbb{N}_0$ stale operations. We study worst-case recovery and post-hoc fault-support attribution under budgets $K \\in \\mathbb{N}_0^m$, attribution meaning fault-count support compatibility or unanimity, not causality. Separated logs yield a rectangular envelope (Theorem 1), Level-0 Pareto antichains are exact for recovery (Theorem 2), and projected antichains $Quot_F$ form a strict $(r+1)$-level hierarchy (nonempty state domains) with one-step universal minimality on nonterminal beliefs ($r = |\\{i : K_i \\ge 1\\}|$; Theorem 3). For recovery plus singleton exact support $\\{E_{\\{i\\}}\\}$ or unique attribution $\\{Uniq_i\\}$, the exact quotients $Quot^{ex1}$ and $Quot^{uniq}$ (minimal on nonterminal beliefs; $G \\neq \\emptyset$) add $m$ bits or $m$ capped integers per state to Level 0 and are classified by $r$ (Theorem 4). A single fixed contract with $\\leq m+|S|$ actions, two observations, $\\{0,1\\}^m$-valued costs, and $O(|S|(|S|+m))$ transitions (exact $|S|(m+d)+d(r+1)$, $d = |S \\setminus (G \\cup F)|$) forces these quotients on nonterminal beliefs ($G \\neq \\emptyset$; Proposition 1). For unbounded-horizon strategy existence, $Rec_\\infty$ and $RecEx1_\\infty$ (progress) and $RecUniq_\\infty$ (aggregate enabling) are EXPTIME-complete for $m=1$ (binary $K_1$) and fixed $m$ (unary $K$), and 2EXPTIME-complete for $m=2$ (binary $K$, even with $\\{0,1\\}^2$-valued costs) and variable $m$ with $K = 1^m$ (Theorem 5, Corollary 1); under progress, $RecUniq_\\infty$ collapses to EXPTIME-complete even for variable $m$ and binary $K$ (Theorem 6). In synthetic benchmarks, $Quot^{uniq}$ and $Quot^{ex1}$ store fewer vector-equivalent entries than Level 1 and Full; uniform Level-0 recall gaps on $E_{\\{i\\}}$ are 5.2%--6.9% (below our 10% mark) and $Uniq_i$ episodes are rare (1.3%--1.7%).",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 1,
+   "score": 3,
+   "topic": "ai4opt",
+   "reason": "Theoretical multi-agent recovery and attribution under budgets with complexity results; not about practical scheduling or optimisation methods the researcher would use.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.40264",
+   "title": "From Netlist to Schematic: A CDK with AI Reasoning and AI-Native Tools",
+   "url": "https://arxiv.org/abs/2612.40264",
+   "venue": "arXiv cs.AI",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Nova-Silicon Team"
+   ],
+   "abstract": "A netlist specifies which terminals connect, but leaves the drawing to the engineer. GUARD is a circuit design kit (CDK) [1] that turns analog netlists into verified schematics. A deterministic engine places devices, routes wires, and reconstructs connectivity from the drawing. When several layouts are plausible, a foundation model acts as a policy over a constrained set of structural choices. The engine redraws the circuit and checks the result against the input netlist and the verified draft. GUARD passed connectivity and geometry checks on all 152 circuits. On the 85 circuits where both GUARD and Weave passed and drew all eligible connections explicitly, GUARD produced 80.7% fewer crossings and 77.8% fewer bends in total. GPT-6.2-Sol passed on 89.5% of circuits when drawing directly. With deterministic routing, all three models tested in both modes exceeded 91%. On 113 circuits with unresolved choices, the gate prevented 26 regressions and yielded improvements on 23 circuits with GPT-6.3-Astra. GUARD exports interactive SVG and generates editable OpenAccess schematics in Cadence Virtuoso via SKILL given the target PDK symbols.",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 2,
+   "score": 3,
+   "topic": "llm",
+   "reason": "LLM policy choosing among structural options in a deterministic circuit-layout engine; an AI-plus-deterministic-solver hybrid but in analog design.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.40657",
+   "title": "Mean-field feedback optimization for leader-follower swarms",
+   "url": "https://arxiv.org/abs/2612.40657",
+   "venue": "arXiv eess.SY",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Gian Carlo Maffettone",
+    "Guido Carnevale",
+    "Giuseppe Notarstefano",
+    "Mario di Bernardo"
+   ],
+   "abstract": "We propose a mean-field feedback optimization approach to leader-follower scenarios in large-scale stochastic multi-agent systems. As customary in feedback optimization, our approach integrates control and optimization tasks within a single closed-loop system. To address the large-scale and stochastic nature of the system, we adopt a density-based approach via continuification and model the dynamics via Fokker-Planck equations. We thus formulate an infinite-dimensional optimization problem encoding the leader-follower objective and implement an approximate gradient flow driven by direct measurements of the evolving follower density. Using timescale separation analysis, we characterize the convergence and stability properties of the resulting closed-loop system. Numerical simulations illustrate our theoretical findings.",
+   "topics": [
+    "llm",
+    "ai4opt"
+   ],
+   "keyword_hits": 2,
+   "score": 3,
+   "topic": "ai4opt",
+   "reason": "Mean-field feedback optimisation for leader-follower swarms; control and optimisation but continuous-density, not related to bus scheduling or ML-guided solving.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.40344",
+   "title": "Mission-Time-Constrained SC3 Co-Design for the Internet of Embodied AI Agents",
+   "url": "https://arxiv.org/abs/2612.40344",
+   "venue": "arXiv cs.IT",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Yueshan Lin",
+    "Jia Zhang",
+    "Wei Feng",
+    "Yongxu Zhu",
+    "Yunfei Chen",
+    "Ning Ge",
+    "Tony Q. S. Quek"
+   ],
+   "abstract": "In future emergency-response scenarios, embodied artificial intelligence (AI) agents are envisioned to perform rescue tasks. Given their limited individual capabilities, these agents need to form an Internet of Embodied AI Agents (IoA) to exchange information and cooperate. To establish such an IoA, an edge information hub (EIH) integrating communication and computing modules can connect the agents and perform mission-oriented inference, with an autonomous aerial vehicle (AAV) serving as a viable deployment platform in disaster areas. The agents and the EIH work synergistically to accomplish complex tasks, which can typically be modeled as the orchestration of multiple coupled sensing-communication-computing-control (SC3) closed loops. In practice, the limited time available for rescue imposes a finite control horizon, while the loops must share limited communication and computing resources. We therefore propose a mission-time-constrained SC3 co-design framework for the IoA. Specifically, we jointly optimize the cycle-time allocation, bandwidth allocation, EIH transmit power, computing frequency, and control estimation error covariances to minimize the mean finite-horizon linear quadratic regulator (LQR) cost. For fixed resource allocations, we derive a closed-form expression for the optimal cycle-time allocation and adopt a deterministic approximation of the ergodic rate. The resulting problem admits an equivalent inequality-based reformulation, which we solve using successive convex approximation (SCA). Simulation results under resource constraints demonstrate that the proposed co-design reduces the mean LQR cost by 24% on average compared with four benchmarks.",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 1,
+   "score": 3,
+   "topic": "grid",
+   "reason": "Co-design of communication, computing and control resources for embodied agents in emergency response; resource allocation loosely adjacent.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.40052",
+   "title": "Non-Conservative Sinkhorn: Optimal Transport with Dissipation",
+   "url": "https://arxiv.org/abs/2612.40052",
+   "venue": "arXiv cs.LG",
+   "publisher": "arXiv",
+   "date": "2026-12-23",
+   "authors": [
+    "Atithi Acharya",
+    "Yue Sun",
+    "Rudy Raymond",
+    "Javier Lopez-Piqueres",
+    "Brandon Augustino",
+    "Shouvanik Chakrabarti",
+    "Junhyung Lyle Kim",
+    "Charlie Che"
+   ],
+   "abstract": "Optimal transport (OT) assumes mass is conserved, yet in many settings, including portfolio rebalancing with transaction costs, Mixture-of-Experts routing, and logistics with spoilage, mass dissipates in transit. We develop NC-Sinkhorn, the first scalable Sinkhorn-type solver for discrete non-conservative OT (NC-OT), where an edge-dependent preservation map $m_{ij} \\le 1$ encodes edge-dependent mass loss while hard marginal constraints are maintained. Edge-dependent mass loss breaks the rank-one factorization that makes classical Sinkhorn efficient; we identify a dual consistency condition unique to NC-OT and enforce it via a coupled Newton step that preserves $O(NM)$ per-iteration cost. We establish convergence for exact column projections and a safeguarded finite-Newton variant, and give a separate $O(δ^{-2})$ feasibility bound for a sequential variant. Structured preservation maps admit progressively cheaper updates, including an $O(N+M)$ closed form in the separable cost-aligned case $c = 1 - m$. On benchmarks up to $N = 5000$, NC-Sinkhorn achieves over 600x speedup versus LP solvers. We demonstrate two applications: portfolio rebalancing with transaction costs and taxes, where the separable bid-ask structure yields real-time solves for large portfolios; and Mixture-of-Experts routing, where the converged NC-OT transport plan is exactly quality-weighted balanced, without auxiliary losses or token dropping, while matching or exceeding standard baselines.",
+   "topics": [
+    "ai4opt"
+   ],
+   "keyword_hits": 1,
+   "score": 3,
+   "topic": "ai4opt",
+   "reason": "Sinkhorn-type solver for non-conservative optimal transport; generic optimisation solver with no transport-operations application.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.41316",
+   "title": "Scalable Deterministic and Agentic Investigation of FAERS Pharmacovigilance Safety Signals in Hematologic Cancers",
+   "url": "https://arxiv.org/abs/2612.41316",
+   "venue": "arXiv q-bio.QM",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Hossein Sholehrasa",
+    "Xuan Xu",
+    "Shahzad Raza",
+    "Doina Caragea",
+    "Muhammad Talha Shaukat",
+    "Faiz Anwer",
+    "Majid Jaberi-Douraki"
+   ],
+   "abstract": "The FDA Adverse Event Reporting System (FAERS) supports large-scale post-marketing safety surveillance, but conventional disproportionality methods produce thousands of drug-event associations requiring further investigation. We present a scalable framework that combines deterministic signal detection, multidimensional evidence profiling, and agentic investigation with external scientific evidence. We processed approximately 20.7 million FAERS reports using a Parquet-DuckDB architecture. Stage 1 detects candidate associations using the reporting odds ratio (ROR), proportional reporting ratio (PRR), and empirical Bayes geometric mean (EBGM). Stage 2 evaluates six dimensions: temporal reporting, therapeutic-class consistency, disease context, comedications, patient severity, and FDA labeling. Stage 3 uses two coordinated large language model agents to integrate these findings and assess evidence from PubMed and ClinicalTrials.gov, with deterministic validation and targeted self-correction. Across myeloma, leukemia, and lymphoma, the framework investigated 5,223 candidate signals; 5,220 (99.9%) completed investigation and passed automated validation. External evidence supported 41.3-43.5% of core drug-event associations, and 42.4-46.2% of signals had at least one supported contextual component. External support was negligibly correlated with disproportionality strength. Cross-model comparison showed greater consistency in core association assessments than in individual evidence components. These results demonstrate the feasibility of scalable, reproducible, evidence-grounded agentic investigation that complements statistical signal detection. Code: https://github.com/hosseinsholehrasa/FAERS-Agentic-Investigation",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 3,
+   "score": 3,
+   "topic": "llm",
+   "reason": "Agentic LLM pipeline for pharmacovigilance signal investigation; agentic evidence gathering in a medical domain, not optimisation.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.40061",
+   "title": "Share First, Specialize Later: Temporal Parameter Sharing in Multi-Agent Reinforcement Learning",
+   "url": "https://arxiv.org/abs/2612.40061",
+   "venue": "arXiv cs.MA",
+   "publisher": "arXiv",
+   "date": "2026-12-23",
+   "authors": [
+    "Wen Xing",
+    "Shuai Li",
+    "Ebasa Temesgen",
+    "Mingyi Hong",
+    "Maria Gini"
+   ],
+   "abstract": "In multi-agent reinforcement learning (MARL), behavioral diversity among agents is crucial when a task requires them to pursue distinct goals, cover different areas, or take on asymmetric roles. Existing methods induce this diversity by modifying the training objective or the policy architecture, often at the cost of extra structural and hyperparameter complexity. We instead induce diversity through training dynamics alone, via temporal parameter sharing: agents first pre-train a single shared, homogeneous policy, then split into independently trained, heterogeneous policies initialized from it. We formalize the choice of how long to pre-train homogeneously as a bilevel optimization problem. Since its non-convex lower level cannot be differentiated through, we solve it with Bayesian optimization over the switch point, an approach we call BOSS (Bayesian Optimization for Shared-to-Split training). Across three multi-agent tasks (dispersion, navigation, and predator-prey) with two MARL algorithms (IPPO and MADDPG), BOSS matches or even exceeds DiCo, a state-of-the-art diversity-control baseline evaluated at its own best published configuration, without any change to the policy architecture. The variation in the switch point found by BOSS tracks how symmetric each task's underlying coordination problem is, positioning the duration of homogeneous pre-training as an interpretable, previously underappreciated diagnostic of task structure rather than a hyperparameter to tune away.",
+   "topics": [
+    "sim",
+    "llm",
+    "ai4opt"
+   ],
+   "keyword_hits": 3,
+   "score": 3,
+   "topic": "llm",
+   "reason": "Multi-agent RL diversity via parameter sharing with Bayesian optimisation; touches BO and MARL but not transport, LLM agents, or combinatorial optimisation.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.40806",
+   "title": "Thinking with Metacognition: Rebalanced Exploration-Exploitation in LLMs",
+   "url": "https://arxiv.org/abs/2612.40806",
+   "venue": "arXiv cs.AI",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Guilong Li",
+    "Qionghua Liao",
+    "Yihong Tang",
+    "Junlin He",
+    "Binyu Yang",
+    "Chunyu Wei",
+    "Yuhuan Lu",
+    "Lijun Sun",
+    "Wei Ma"
+   ],
+   "abstract": "Even with recent advances in reasoning capabilities, large language models (LLMs) often exhibit greedy behavior when faced with the exploration$\\unicode{x2013}$exploitation (EE) dilemma, prematurely committing to the option with the highest estimated value despite substantial remaining uncertainty. To investigate the underlying mechanisms, we adapt a computational model to quantify LLM choice behavior across three bandit settings with human reference. Across ten LLMs, we find that markedly greater sensitivity to value is what most distinguishes LLMs from humans, who engage in exploration more frequently. Moreover, native reasoning (i.e., Thinking mode) is generally found to give rise to or exacerbate this difference, suggesting that humans and LLMs differ substantially in their cognitive and decision-making processes. We therefore conduct further analysis of reasoning traces, revealing that LLMs frequently translate value comparisons directly into choices. This ``value-to-action'' shortcut suggests insufficient engagement in metacognition$\\unicode{x2014}$evaluating the reliability of one's own judgments and regulating the extent to which they guide choice$\\unicode{x2014}$which has been linked to exploration in humans. Motivated by this finding, we introduce lightweight prompts to scaffold metacognitive monitoring (e.g., assessing confidence) and control within LLMs' own reasoning. Experiments show that these prompts trigger metacognitive processes and systematically reshape LLMs' EE behavior. Specifically, LLMs engage in early uncertainty-directed exploration and adaptively shift to better-informed exploitation as uncertainty declines and the potential gains from further exploration diminish. This adaptive strategy persists in the tested four- and five-arm tasks and, over these longer horizons, yields substantial gains in optimal-arm selection rates and cumulative reward.",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 3,
+   "score": 3,
+   "topic": "llm",
+   "reason": "Metacognitive prompting to rebalance exploration-exploitation in LLMs; decision-making behaviour study, adjacent to bandit-style decisions.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.40453",
+   "title": "Titrate: Evaluating LLM agents with fewer executions",
+   "url": "https://arxiv.org/abs/2612.40453",
+   "venue": "arXiv cs.AI · ICLR 2027",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Junda He",
+    "Zhensu Sun",
+    "Yuling Shi",
+    "Zhou Yang",
+    "David Lo"
+   ],
+   "abstract": "How many more tasks we ought to run in evaluating a large language model agent depends, among other things, on what we mean by an accurate score. On SWE-bench Verified one can be off by twenty successes and still be within four percentage points of the full score. On CORE-bench Hard an error of two successes is already too large. We give the evaluator a choice of tolerance, in points, and let the number of tasks vary. Our procedure, \\method, selects tasks successively. To decide when to stop we replay the procedure on earlier agents for which we know the answers to all the tasks, and use the errors we made on these agents to calibrate our predictions. There are relatively few such agents. We regularize the task parameters and give an alternative, randomized procedure which can dispense with the historical records altogether. A separate conformal version gives a formal risk bound. In comparisons with six baselines on six benchmarks, the largest reduction in mean absolute error over an adaptive baseline at equal budget was 30\\%. At a tolerance of four points we aimed for 95\\% coverage and obtained 91--97\\% across benchmarks on random splits, compared with as little as 73\\% for the strongest adaptive baseline. Where the benchmark calls for several attempts per task, we make one complete pass and decide which tasks warrant another attempt. This took about 20\\% fewer runs than repeating the tasks uniformly for much the same error.",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 4,
+   "score": 3,
+   "topic": "llm",
+   "reason": "Statistical method for evaluating LLM agents with fewer task runs; evaluation methodology with no optimisation or transport content.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "doi:10.1109/tits.2026.3742831",
+   "title": "A Novel Event-Driven Scheme for Road Adhesion Coefficient Estimation With Measurement Loss Under Complex Driving Scenarios",
+   "url": "https://doi.org/10.1109/tits.2026.3742831",
+   "venue": "IEEE Trans. Intelligent Transportation Systems",
+   "publisher": "IEEE",
+   "date": "2026-12-24",
+   "authors": [
+    "Shuo Bai",
+    "Lilin Shen",
+    "Xin Bai",
+    "Zhaoyu Qiu",
+    "Ruiqi Fang",
+    "Guodong Yin"
+   ],
+   "abstract": "",
+   "topics": [],
+   "keyword_hits": 0,
+   "score": 2,
+   "topic": "grid",
+   "reason": "Road adhesion estimation via event-driven estimation is vehicle dynamics and control, with no electrification or scheduling link.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "doi:10.1109/tits.2026.3761795",
+   "title": "A Workflow-Oriented Survey of V2X Cooperative Perception: From Information Prioritization to Perception Fusion",
+   "url": "https://doi.org/10.1109/tits.2026.3761795",
+   "venue": "IEEE Trans. Intelligent Transportation Systems",
+   "publisher": "IEEE",
+   "date": "2026-12-24",
+   "authors": [
+    "Chunshen Li",
+    "Shengpeng Wang",
+    "Jianhua He",
+    "Wei Wang"
+   ],
+   "abstract": "",
+   "topics": [],
+   "keyword_hits": 0,
+   "score": 2,
+   "topic": "llm",
+   "reason": "A survey of V2X cooperative perception covers sensing and fusion, which is far from the researcher's work on scheduling and optimisation.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "doi:10.1109/tits.2026.3758064",
+   "title": "Analytical Dynamics Modeling and Longitudinal-Lateral Integrated Control for Mixed Platoon Systems",
+   "url": "https://doi.org/10.1109/tits.2026.3758064",
+   "venue": "IEEE Trans. Intelligent Transportation Systems",
+   "publisher": "IEEE",
+   "date": "2026-12-25",
+   "authors": [
+    "Xiaomin Zhao",
+    "Chang Pan",
+    "Xueyun Li",
+    "Ye-Hwa Chen",
+    "Fangfang Dong",
+    "Jin Huang",
+    "Xinhua Gao"
+   ],
+   "abstract": "",
+   "topics": [],
+   "keyword_hits": 0,
+   "score": 2,
+   "topic": "grid",
+   "reason": "Analytical dynamics modelling and longitudinal-lateral control of mixed platoons is vehicle control, only loosely related to the researcher's fleet work.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "doi:10.1109/tits.2026.3762383",
+   "title": "Distributed Scheduling Scheme for Sub-6 GHz V2X-Assisted mmWave Communication Under Long Highway Traffic",
+   "url": "https://doi.org/10.1109/tits.2026.3762383",
+   "venue": "IEEE Trans. Intelligent Transportation Systems",
+   "publisher": "IEEE",
+   "date": "2026-12-24",
+   "authors": [
+    "Lu Zhao",
+    "Chenyuan He",
+    "Yan Wan",
+    "Hongsheng Lu",
+    "Takayuki Shimizu"
+   ],
+   "abstract": "",
+   "topics": [],
+   "keyword_hits": 0,
+   "score": 2,
+   "topic": "grid",
+   "reason": "Scheduling for sub-6 GHz V2X and mmWave communication on highways is communications-focused, only loosely touching transport operations.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "doi:10.1109/tits.2026.3759276",
+   "title": "ISFusion-Attack: Instance-Scene Fusion Adversarial Attacks on Vision–Language Models for Autonomous Driving in Mixed Traffic Scenarios",
+   "url": "https://doi.org/10.1109/tits.2026.3759276",
+   "venue": "IEEE Trans. Intelligent Transportation Systems",
+   "publisher": "IEEE",
+   "date": "2026-12-24",
+   "authors": [
+    "Hongda Chen",
+    "Qi Wang",
+    "Shen Shen",
+    "Yongquan Zhang",
+    "Changmiao Wang",
+    "Hai Wang"
+   ],
+   "abstract": "",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 1,
+   "score": 2,
+   "topic": "sim",
+   "reason": "Adversarial attacks on vision-language models for driving perception; largely outside the researcher's optimisation and scheduling interests.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "doi:10.1109/tte.2026.3767702",
+   "title": "Six-Switch DAB Converter Based on Modulated Coupled Inductor with Extended-Phase-Shift Control for EV Charger Applications",
+   "url": "https://doi.org/10.1109/tte.2026.3767702",
+   "venue": "IEEE Trans. Transportation Electrification",
+   "publisher": "IEEE",
+   "date": "2026-12-25",
+   "authors": [
+    "Xiaoying Chen",
+    "Xiaobing Zhang",
+    "Jun Zhang",
+    "Yizhan Zhuang",
+    "Xiangpeng Cheng",
+    "Yiming Zhang"
+   ],
+   "abstract": "",
+   "topics": [],
+   "keyword_hits": 0,
+   "score": 2,
+   "topic": "grid",
+   "reason": "A six-switch DAB converter for EV chargers is power electronics hardware, far from the researcher's optimisation and scheduling focus.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.40465",
+   "title": "Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory",
+   "url": "https://arxiv.org/abs/2612.40465",
+   "venue": "arXiv cs.CR",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Haotian Chen"
+   ],
+   "abstract": "Memory benchmarks for LLM agents test whether an assistant can remember what a user said, but rarely whether it may, and for how long. This authorization is personal and changes over time: users stop categories, delete facts and narrow consent, and time-limited memories expire. We introduce Auth2State (60 synthetic personas, 491 facts, 72 lifecycle events), which derives for every fact and day the memory state each user's evolving authorization permits, and audits the model's decisions, the memory store and later answers against it. To locate where authorization is lost, we hold the model fixed and vary the write path: explicit decisions, the same decisions replayed through a memory system's API, or the system's default ingestion. Across nine models, three findings emerge. Models follow authorizations they are given but struggle to infer and sustain them, and make divergent default choices without user-specific evidence. Correct decisions do not guarantee compliant states: replay reproduces the explicit decisions almost exactly, yet default ingestion leaves Mem0 stores 37-57 points less privacy-compliant for every model, whatever its adherence, and the gap persists when the simulated-default facts are excluded (27-63 points); privacy instructions and deletion capability narrow it, at a cost in authorized retention. Lifecycle failures cascade: expired memories escape later deletion requests while remaining readable by id. Auth2State extends memory evaluation from what agents can remember to what they are allowed to keep.",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 2,
+   "score": 2,
+   "topic": "llm",
+   "reason": "Benchmark for personalised privacy in LLM agent memory; agent memory evaluation without optimisation or transport relevance.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.41338",
+   "title": "CDLM-Solver: Continuous Diffusion Language Models Can Generate One Thousand Tokens in 16 Steps",
+   "url": "https://arxiv.org/abs/2612.41338",
+   "venue": "arXiv cs.LG",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Mingzhi Zhang",
+    "Weijian Luo",
+    "Tianyang Hu",
+    "Jun S. Liu"
+   ],
+   "abstract": "Continuous diffusion language models (CDLMs) offer a promising approach to parallel text generation through iterative denoising. At inference time, a sampler turns the model's predictions into text, typically by simulating a probability-flow ODE. However, even accurate integration can produce incompatible combinations of individually plausible tokens when the model underestimates their dependence. We introduce CDLM-Solver, a training-free sampler that produces significantly better text from the same pretrained models with far fewer function evaluations (NFEs). By extrapolating changes in the model's predictions, CDLM-Solver strengthens feedback between positions. In a simple two-token model, we show how this feedback exploits learned dependencies. When the model is still undecided, feedback can strengthen a preference for a compatible pair while weakening one for a mismatched pair. By measuring how strongly positions influence one another, we identify a narrow range of noise levels in which to concentrate network evaluations for few-step generation. On LangFlow-OpenWebText, CDLM-Solver generates 1024-token passages in just 16 NFEs, running 45 times faster than 1024-step native sampling while more than halving generative perplexity at higher within-sample entropy. Blind LLM evaluations also favor CDLM-Solver over native sampling on both OpenWebText and LM1B. CDLM-Solver further transfers to FLM and two additional in-house CDLMs.",
+   "topics": [
+    "llm",
+    "ai4opt"
+   ],
+   "keyword_hits": 3,
+   "score": 2,
+   "topic": "llm",
+   "reason": "Few-step sampler for continuous diffusion language models; generic text generation with no agentic or optimisation relevance.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.40753",
+   "title": "Calibrated Refusal Optimization for Multimodal Tool-Use Agents",
+   "url": "https://arxiv.org/abs/2612.40753",
+   "venue": "arXiv cs.CV · AAAI 2027",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Hyemin Boo",
+    "Yeongeun Byeon",
+    "Jiyoung Lee"
+   ],
+   "abstract": "Multimodal tool-use agents have solved complex multimodal reasoning tasks beyond their initial perceptual capabilities. However, this work shows that agentic fine-tuning can sharply degrade their ability to recognize unanswerable questions, a phenomenon we term refusal collapse. We present Rotus, a post-training calibration stage that equips existing agents, including CoF, DeepEyesV2, and Metis, with more reliable refusal behavior. Our calibration and reason rewards jointly assign credit to valid refusals that identify the specific missing evidence. We further introduce a complementary tool-use reward that penalizes extra interaction steps relative to the shortest successful tool-using rollout for each query. We also build HARD and HARD-X, tool-demanding benchmarks to train and evaluate refusal behavior. Extensive experiments show that Rotus surprisingly lifts refusal reliability and accuracy on answerable questions across HARD-X, MoHoBench, VizWiz, POPE, and MM-SafetyBench in zero-shot settings.",
+   "topics": [
+    "sim",
+    "llm"
+   ],
+   "keyword_hits": 3,
+   "score": 2,
+   "topic": "llm",
+   "reason": "Post-training calibration of multimodal tool-use agents to refuse unanswerable questions; agentic but vision-focused and not operational.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.40254",
+   "title": "Closing the Quantization Gap at Runtime: Online Error Compensation and Dynamic Precision for MoE Speculative Decoding",
+   "url": "https://arxiv.org/abs/2612.40254",
+   "venue": "arXiv cs.AI",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Youhuizi Li",
+    "Jiapeng Zhou",
+    "Yuyu Yin",
+    "Yichen Li"
+   ],
+   "abstract": "Quantized self-speculative decoding accelerates Mixture-of-Experts (MoE) language models by drafting with low-bit routed experts and verifying in parallel with full-precision weights, yet low-bit quantization sharply degrades mean accepted length $E[τ]$. Through a layer- and component-level diagnostic study on Granite-3.1-3B-A800M-Instruct, we show that after sharing target KV caches, roughly 90% of the remaining acceptance gap comes from numerical expert output error rather than routing mismatch, while severe cross-prompt expert shift (Top-12 Jaccard 0.46) limits static offline mixed-precision allocation. We introduce two calibration-free runtime mechanisms exploiting structure native to MoE self-speculative decoding: (i) VECD-MoE (and its inversion-free orthogonal variant VECD-GS), which uses verified target observations inside each expert's routing cone to maintain an ephemeral dual-linear low-rank compensator over SwiGLU gate_up and down projections with zero permanent extra bits; and (ii) Dynamic Tiered Precision, reallocating equal 4.0-bit budgets across routing ranks or draft steps without calibration. Under lossless verification ($γ=6$), VECD-MoE cuts draft-target KL divergence by 48%-50%, beats out-of-sample static mixed-precision baselines across greedy ($T=0.0$) and stochastic ($T=0.6$) decoding, stacks orthogonally onto ProQuant and Hadamard-Clip (4-bit exceeding uniform 5-bit; 3-bit exceeding uniform 4-bit), and passes held-out blind evaluation (+0.51 to +0.53 $E[τ]$ at $T=0.6$, 13/16 wins). A fused dual-output Triton verify kernel emits BF16 outputs and exact quantization residuals from one weight load at $0.987\\times$ standard BF16 latency ($1.84\\times$ faster than two-pass).",
+   "topics": [
+    "sim",
+    "llm"
+   ],
+   "keyword_hits": 2,
+   "score": 2,
+   "topic": "llm",
+   "reason": "Quantized MoE speculative decoding for inference efficiency; generic LLM systems work without agentic or optimisation focus.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.41038",
+   "title": "Explaining Large Entities in Entity Matching",
+   "url": "https://arxiv.org/abs/2612.41038",
+   "venue": "arXiv cs.AI",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Muhammed Abdul Majeed Ameen",
+    "Balaji Ganesan",
+    "Abhishek Seth",
+    "Devbrat Sharma",
+    "Avirup Saha",
+    "Somashekar Naganna"
+   ],
+   "abstract": "Entity matching decides which records describe the same real-world entity. Matchers link records transitively, so one wrong link can merge two organisations into one large entity that a data steward must explain. We cast this as a counterfactual question, namely which small set of shared values would have to be absent for the entity to fall apart into consistent parts, and we check each explanation by hiding those values from the matcher. Our explainer, LEX-CF, reports the values on the weakest cut of the matcher's links, weighed by counting the fields two records agree on, by querying the matcher or by a graph neural network. On seeded copy errors, chained over-merges and the matcher's own over-merges, with a rule matcher and a learned matcher on synthetic and public data, counting is the most robust choice, querying costs far more without gains, and the graph neural network is the most accurate on synthetic data but transfers poorly. A strong LLM groups records better than either explainer but cites only part of the evidence, and our check makes the values it cites reproduce its split, at some cost in accuracy. The matcher's own over-merges, which mostly hide a single record, remain hard for every method we test.",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 1,
+   "score": 2,
+   "topic": "llm",
+   "reason": "Explaining over-merged entities in entity matching; data management with no agentic or optimisation core.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.40277",
+   "title": "Improving Attacks on Agents with Adversarial Decision Support",
+   "url": "https://arxiv.org/abs/2612.40277",
+   "venue": "arXiv cs.AI",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Roman Belaire",
+    "Ramayya Krishnan"
+   ],
+   "abstract": "LLM-powered agents interact autonomously with the world by using software tools to understand and complete long-running tasks. To evaluate such agents and understand how they can be led to fail (for example, execute unsafe code or leak private information), a red team attacker must coordinate adversarial prompts with environment information to create prompt injections; for example, a target agent may be vulnerable to manipulation via an email inbox. Contemporary approaches to this problem, including open-ended generation and heuristic search, rely on well-defined heuristics or tuned agent priors. The proposed Adversarial Decision Support Harness (ADSH) provides a reusable, learnable abstraction for LLM agents to construct prompt injections using sets of adversarial tools. By constraining each attack to a series of decisions with fixed sets of tools, ADSH-supported agents demonstrate state-of-the-art adversarial performance against frontier reasoning models on popular prompt injection benchmarks, increasing the attack success rate of GPT-4o against large models (e.g. GPT-6-Luna, Gemini-2.5-Pro) from under 30\\% to over 95\\% with the harness in AgentDojo and MCPTox environments. Further, we demonstrate that after ADSH critics are trained, the harness can be applied to other attacker LLMs and against new target agents with similar success.",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 3,
+   "score": 2,
+   "topic": "llm",
+   "reason": "Red-team prompt injection attacks on tool-using agents; agent security with no planning, optimisation or transport relevance.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.39962",
+   "title": "Look It Up: A Static Token Table Carries Most of a Routed FFN's Gain",
+   "url": "https://arxiv.org/abs/2612.39962",
+   "venue": "arXiv cs.CL",
+   "publisher": "arXiv",
+   "date": "2026-12-23",
+   "authors": [
+    "Daniel Zhang",
+    "Zheng Ma",
+    "Jiazhen Chen",
+    "Jiacheng Chen",
+    "Ali Ghodsi"
+   ],
+   "abstract": "A language model can use context to choose how many and which groups of feed-forward units process each token. How much of the benefit can a new model recover if it knows only which groups each token type usually uses? We extract a lookup table from a trained router, discard the model weights and train a new model with the table fixed. On OpenWebText, the table recovers 85% of the router's reduction in validation loss over a 124M-parameter GPT-2 at comparable compute. When we exchange rows among tokens of equal width and similar frequency, recovery falls to 60%. Each group runs almost as often as before, yet, at our default learning rate, loss rises in all eight paired comparisons at 51M and 124M. At 51M, tables also transfer across seeds and corpora. These default-rate results suggest that a router learns a reusable pattern of parameter sharing, which a new model can use without contextual routing. Whether its value lies in sharing within layers or alignment across layers remains open.",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 2,
+   "score": 2,
+   "topic": "ai4opt",
+   "reason": "Static token routing tables in feed-forward layers of language models; generic deep learning architecture work with no optimisation or transport relevance.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.39913",
+   "title": "MCMC-Guided Remasking for Discrete Diffusion: Bias-Controlled Parallel Inference",
+   "url": "https://arxiv.org/abs/2612.39913",
+   "venue": "arXiv cs.LG · ICLR 2027",
+   "publisher": "arXiv",
+   "date": "2026-12-23",
+   "authors": [
+    "Yuchen Lou",
+    "Xiaotian Wang",
+    "Minshuo Chen",
+    "Chang-Han Rhee"
+   ],
+   "abstract": "Masked diffusion models (MDMs) offer a promising alternative to autoregressive language models by enabling parallel token generation. Recent self-correction techniques, such as remasking, can improve generation quality, but their behavior under parallel token updates still remains poorly understood. In particular, the induced transition kernels can deviate from the desired sampling dynamics, undermining the motivation of diffusion-based generation. In this work, we introduce BReSC (Balanced Remasking with Staleness Control), a training-free remasking sampler grounded in a principled Markov chain Monte Carlo (MCMC) viewpoint. We identify two fundamental biases in parallel remasking: drift bias caused by unbalanced transitions, and a staleness bias caused by simultaneously updating coupled tokens from stale contexts. BReSC addresses these biases through an entropy-balanced remasking policy satisfying coordinate-wise detailed balance, together with an online optimization routine that reduces a staleness proxy by suppressing high-interference parallel updates. We theoretically characterize both biases under idealized assumptions, guiding the design of our practical sampler. We benchmark BReSC on OpenWebText unconditional generation and downstream LLaDA tasks against existing baselines.",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 1,
+   "score": 2,
+   "topic": "llm",
+   "reason": "Training-free remasking sampler for masked diffusion language models; generic generative modelling outside the researcher's interests.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.41057",
+   "title": "Nesterov Policy Optimization",
+   "url": "https://arxiv.org/abs/2612.41057",
+   "venue": "arXiv cs.LG",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Yuzhong Zhao",
+    "Lingjie Jiang",
+    "Yilin Jia",
+    "Xun Wu",
+    "Daixuan Cheng",
+    "Tengchao Lv",
+    "Zhiliang Peng",
+    "Shaohan Huang",
+    "Li Dong",
+    "Lei Cui",
+    "Furu Wei"
+   ],
+   "abstract": "Reinforcement learning (RL) with verifiable rewards substantially improves the reasoning ability of large language models (LLMs), yet realistic off-policy training, characterized by asynchronous rollouts, policy staleness, and training-inference mismatch, exposes a sharp trade-off between advancing task-specific capability and preserving general capability (measured by perplexity on general pre-training text). In this regime, widely used algorithms such as GRPO and Score Centering variants suffer severe instability: task accuracy collapses while general-text perplexity drifts substantially. To maximize task-specific gains while keeping general capability intact, we propose Nesterov Policy Optimization (NPO), an off-policy RL algorithm derived from Policy Mirror Descent with a Nesterov-updated anchor policy. This anchor uses slow parameter averaging to damp short-term drift and lookahead to track the current policy. By regularizing updates toward this moving anchor, our ratio-free mirror-descent objective stabilizes learning from stale, mismatched rollouts. Across reasoning and multi-environment agentic RL benchmarks under FP4 asynchronous training, NPO prevents collapse, substantially improves task accuracy over strong off-policy baselines, and keeps general-text perplexity close to the base model, offering a simple, principled path to high-reward, low-forgetting LLM RL in realistic off-policy settings. Code is available at https://github.com/callsys/NPO.",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 4,
+   "score": 2,
+   "topic": "llm",
+   "reason": "Off-policy RL stabilisation for LLM reasoning and perplexity retention; generic LLM training with no agentic optimisation or transport link.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.40984",
+   "title": "OneCritic: Unified Video Generation Evaluation via Self-Evolving Harnesses and Verifiable RL",
+   "url": "https://arxiv.org/abs/2612.40984",
+   "venue": "arXiv cs.AI",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Hongyi Fu",
+    "Bin Wen",
+    "Kai Cheng",
+    "Haonan Fan",
+    "Changyi Liu",
+    "Zeyu Wang",
+    "Xuanyu Zheng"
+   ],
+   "abstract": "Building a unified critic for omni-modal video generation (multi-shot clips synthesized from text, reference images, reference videos, and audio) faces a dual non-stationarity: evolving diffusion generators shift defect modes, while downstream applications change evaluation rules. Prompt-driven workflows stay bounded by frozen multimodal LLM (MLLM) perception and bloat into scaffolds. Per-criterion reward models incur steep labeling costs and turn obsolete as label systems change. We present OneCritic, a self-evolving evaluation system built around a bidirectional harness-RL flywheel. On the harness side, OneCritic replaces monolithic judging with agentic context extraction, partition routing, global temporal recall, tool-augmented verification, and policy-decoupled adjudication over one auditable evidence format. Separating runtime-enforced orchestration from editable knowledge enables dual-sandbox controlled recursive self-improvement (RSI) to evolve topology, tools, and boundaries via first-failing-step attribution. On the RL side, unified verifiable RL via evidence-set matching counters reward hacking and long-horizon gradient noise: joint semantic and spatio-temporal verification rejects right verdicts backed by drifted evidence, and group-relative optimization from frozen shared-anchor prefixes focuses gradients on recall and verification. Co-evolution is asymmetric: Cycle 1 RSI adds defensive clauses, tools, and few-shot scaffolds under frozen backbones, whereas once RL internalizes defect perception and decision boundaries, Cycle 2 reverses RSI to streamline prompts, prune calls, and cut token usage. Across 21 production visual and audio criteria, OneCritic narrows cross-backbone gaps without training, lifts our foundation model past closed frontier backbones on seven RL-trained visual criteria, and runs at scale in KlingAI's data and evaluation pipelines.",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 4,
+   "score": 2,
+   "topic": "llm",
+   "reason": "Agentic evaluation system for video generation with self-evolving harness; agentic but applied to video critique, not optimisation or operations.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.40886",
+   "title": "Predicting Chain-of-Thought Correctness from Trajectory Geometry",
+   "url": "https://arxiv.org/abs/2612.40886",
+   "venue": "arXiv cs.CL",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Arjun Balaji"
+   ],
+   "abstract": "We ask whether the geometry of a chain-of-thought (CoT) trace, meaning how it moves through semantic space beyond its raw length, predicts whether its final answer is correct, and whether that prediction is useful in practice. Across 2,800 traces from five language models on FOLIO, GSM8K, and PrOntoQA, we extract interpretable trajectory features (transition energy, path entropy, semantic drift, loopiness, discourse-graph spectra, and direction-sensitive drift) and predict per-trace correctness. Under problem-grouped cross-validation, these features reach 0.754 balanced accuracy (95% CI [0.735, 0.767]), against 0.589 for length alone, 0.711 for a sentence-embedding classifier, and 0.677 for model identity alone, with margins over length and embedding significant under a clustered paired bootstrap (p < 0.001). Our central finding is what carries the signal. In a within-model ablation that shuffles only sentence order, a sequence model loses 0.081 balanced accuracy, while matched extra capacity over an order-free summary adds about 0.005. The predictive content is therefore the order in which a trace moves through semantic space, isolated from length, capacity, and model identity. Cheap geometric features recover a zero-training-cost share of this signal (0.715 for a geometric subset versus 0.592 for a lexical baseline), while an order-aware recurrent model recovers more (0.83) at the cost of interpretability, and the ranking over baselines holds on a second embedding backbone. As a verifier, it reranks each problem's traces to a correct answer 88.8% of the time in distribution, against 83.5% for majority voting, though always trusting the strongest model reaches 0.910. Out of distribution, the verifier and majority voting are within a few points on all three held-out benchmarks, and on synthetic PrOntoQA a generic embedding baseline slightly exceeds the engineered features.",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 1,
+   "score": 2,
+   "topic": "llm",
+   "reason": "Predicts chain-of-thought correctness from trace geometry; generic LLM reasoning analysis without agentic or optimisation focus.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.40648",
+   "title": "Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth",
+   "url": "https://arxiv.org/abs/2612.40648",
+   "venue": "arXiv cs.CR",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Li Shi",
+    "Shipei Qu",
+    "Xuangan Xiao",
+    "Chen Lu"
+   ],
+   "abstract": "System-level AI agents shipped on mainstream smartphones in 2026. These agents read the screen, inspect notifications, access the clipboard, and inject touch and text input across apps. Unlike standalone chatbots, they wire probabilistic language and vision-language models directly to privileged OS actuators on devices that hold personal messages, authentication codes, and financial accounts. We evaluate mainstream commercial deployments, including Huawei Celia (Xiaoyi), Doubao Phone Assistant, Step Amoo, Apple Siri AI, Google Gemini Screen Automation and other mainstream products, through reverse engineering and device testing. Prompt injection is only one piece of a wider systems problem. Exposed local components, unauthenticated inter-process communication (IPC), plaintext shadow logs, UI race windows (GUI-TOCTOU), and broken multi-tenant cloud isolation all create practical attack paths. When an attacker hijacks the natural-language control loop, the agent executes privileged cross-app actions on their behalf (Remote AI Execution, or RAIE) instead of chaining multiple bugs to achieve code exploit. We abstract a reference architecture with four trust boundaries (B1-B4) and five security objectives (T1-T5), organize seven attack scenarios from our evaluations, prior studies, and architectural analysis, and distill seven engineering defenses spanning least-privilege authorization, randomized provenance delimiters, hardware isolation, and anonymous cloud metering.",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 2,
+   "score": 2,
+   "topic": "llm",
+   "reason": "Security analysis of smartphone AI agents; agents act on the OS but the work is a threat model with no planning or optimisation content.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.41259",
+   "title": "SocietyFold: Adaptive Multi-Scale Simulation with a Social World Model",
+   "url": "https://arxiv.org/abs/2612.41259",
+   "venue": "arXiv cs.CL",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Yuqi Chen",
+    "Sixuan Li",
+    "Qinglin He",
+    "Xueai Li",
+    "Henry Hengyuan Zhao",
+    "Arden Sun",
+    "Sijie Hu",
+    "Zhan Lin",
+    "Yunfeng Cai",
+    "Bin Zhu",
+    "Zhiwu Chen",
+    "Ying Li"
+   ],
+   "abstract": "Must a large language model (LLM) reason about every individual to simulate a society accurately? We find that learning to predict individual actions can improve collective forecasts, yet accurate social simulation does not require reasoning about every individual. We introduce SocietyFold, which preserves individual interactions while adapting the scale of prediction. We train a unified social world model using Cross-Scale Social Reasoning (CSSR), a bottom-up approach that aggregates individual actions into group and population counts. During top-down inference, collective forecasts guide selective reasoning about who acts. We build TRACE-TREE from public social media records, linking 10,000 information cascades to a network of 22.1 million accounts. Joint fine-tuning outperforms single-scale training at all three scales. Under individual inference, our trained model, SocietyFold-4B, reduces mean absolute error (MAE) in next-generation share counts by 29.4% relative to the best zero-shot result among nine general-purpose LLMs. Across all 11 topics and five language groups, SocietyFold achieves lower prediction error than two efficient simulation baselines using the same model. By switching from individual to adaptive inference, we reduce MAE in final cascade size by 61% and token consumption by 93.4%.",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 3,
+   "score": 2,
+   "topic": "llm",
+   "reason": "LLM social simulation of cascade forecasting on social media; simulation-related but unrelated to transport or optimisation.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.39876",
+   "title": "TENANT: Tenant-specific Evolution of Nomenclature for Accurate Network Triggering in Agentic Enterprise Search",
+   "url": "https://arxiv.org/abs/2612.39876",
+   "venue": "arXiv cs.IR",
+   "publisher": "arXiv",
+   "date": "2026-12-23",
+   "authors": [
+    "Subhadip Maji"
+   ],
+   "abstract": "Enterprise search intent detection suffers from a \"vernacular gap\" where static admin-defined metadata fails to capture tenant-specific aliases, and privacy constraints prohibit manually tuned per-tenant models. We propose TENANT (Tenant-specific Evolution of Nomenclature for Accurate Network Triggering), a self-evolving metadata framework. TENANT utilizes diversity-preserving clustering for semantic bootstrapping and a dissatisfaction-driven (DSAT) feedback loop to learn organizational vernacular. The resulting metadata descriptors are ranked using a UCB1-based rule that shares click feedback across descriptors in each routed profile and enforces a 300-token budget per connector. Offline, TENANT improved macro-F1 by 21.54% relative to the production baseline. We ran two sequential four-week, user-randomized A/B tests across five tenants. In the second test, updating profiles rather than keeping the initial LLM extraction fixed increased click-through rate (CTR) by 23.8% and reduced DSAT by 34.4%. Compounding the two phases yields estimated changes of +58.7% in CTR and -50.5% in DSAT relative to production, rather than a direct comparison with the original baseline.",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 2,
+   "score": 2,
+   "topic": "llm",
+   "reason": "Enterprise search intent detection and metadata tuning for tenants; no agentic planning, optimisation or transport relevance.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.40834",
+   "title": "WorldPACE: Physically Aligned Post-Training for Reliable World Modeling",
+   "url": "https://arxiv.org/abs/2612.40834",
+   "venue": "arXiv cs.RO",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Yuquan Xue",
+    "Chuanrui Zhang",
+    "Zhiliang Zhu",
+    "Zhirui Fang",
+    "Jinwei Liu",
+    "Baorui Ma",
+    "Ziwei Wang"
+   ],
+   "abstract": "World models are rapidly emerging as a foundation for embodied intelligence, enabling candidate robot behaviors to be simulated and evaluated. However, perceptually realistic prediction do not guarantee physically fidelity: current models frequently hallucinate contact dynamics, object state transitions, and task execution boundaries. Existing methods provide limited supervision of how real dynamics evolve and insufficiently constrain physical consistency. Therefore, we present WorldPACE, a post-training framework for reliable world models to align future prediction with consistent and physically feasible dynamics. Specifically, to ensure effective enhancement on physical consistency, WorldPACE perform value-guided calibration, which steers a frozen policy toward different interactions to calibrate corresponding physical outcomes. Furthermore, we train the world model via aligned self-forcing to eliminate prediction bias, while grounded feature alignment anchors spatial structure and movement to real observations. By coupling guided physical experiences with grounded self-forcing training, WorldPACE preserves physical fidelity across long-horizon predictions effectively. Evaluations on WorldArena 2.0 and real-world manipulation scenarios demonstrate superior physical and perceptual prediction quality, achieving a 38% higher score overall and 50% in out-of-distribution settings.",
+   "topics": [
+    "sim"
+   ],
+   "keyword_hits": 1,
+   "score": 2,
+   "topic": "llm",
+   "reason": "World-model post-training for robot physical fidelity; generic embodied AI with no agentic optimisation or transport relevance.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "doi:10.1109/tte.2026.3768301",
+   "title": "A Compact SiC/Si Hybrid Three-Level SNPC Traction Inverter Module With Low-Inductance Cu-Bridge Interconnect",
+   "url": "https://doi.org/10.1109/tte.2026.3768301",
+   "venue": "IEEE Trans. Transportation Electrification",
+   "publisher": "IEEE",
+   "date": "2026-12-25",
+   "authors": [
+    "Siqi Dai",
+    "Shuangxi Zhu",
+    "Jianwei Lv",
+    "Cai Chen",
+    "Yong Kang"
+   ],
+   "abstract": "",
+   "topics": [],
+   "keyword_hits": 0,
+   "score": 1,
+   "topic": "grid",
+   "reason": "A SiC/Si traction inverter module is power-semiconductor packaging, outside the researcher's scheduling and transport-grid interests.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "doi:10.1109/tits.2026.3759263",
+   "title": "DiffBF-Net: Diffusion-Based Object Detection With Multi-Step Weighted Box Fusion in Low-Altitude Transportation Scenes",
+   "url": "https://doi.org/10.1109/tits.2026.3759263",
+   "venue": "IEEE Trans. Intelligent Transportation Systems",
+   "publisher": "IEEE",
+   "date": "2026-12-24",
+   "authors": [
+    "Peishu Wu",
+    "Zidong Wang",
+    "Zerui Cheng",
+    "Xiao Wang",
+    "Zeyu Li",
+    "Nianyin Zeng"
+   ],
+   "abstract": "",
+   "topics": [],
+   "keyword_hits": 0,
+   "score": 1,
+   "topic": "llm",
+   "reason": "Diffusion-based object detection for low-altitude scenes is a vision method outside the researcher's core areas.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "doi:10.1109/tits.2026.3755172",
+   "title": "PolarBEVDet: Exploring Polar Representation for Multi-View 3-D Object Detection in Bird’s-Eye-View",
+   "url": "https://doi.org/10.1109/tits.2026.3755172",
+   "venue": "IEEE Trans. Intelligent Transportation Systems",
+   "publisher": "IEEE",
+   "date": "2026-12-25",
+   "authors": [
+    "Zichen Yu",
+    "Quanli Liu",
+    "Wei Wang",
+    "Liyong Zhang",
+    "Xiaoguang Zhao"
+   ],
+   "abstract": "",
+   "topics": [],
+   "keyword_hits": 0,
+   "score": 1,
+   "topic": "llm",
+   "reason": "Bird's-eye-view 3D object detection is perception work with no link to the researcher's optimisation or agent interests.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "doi:10.1016/j.etran.2026.100675",
+   "title": "Pressure-Dynamics-Guided Prevention of Thermal Runaway in Commercial Electric Vehicle Battery Modules",
+   "url": "https://doi.org/10.1016/j.etran.2026.100675",
+   "venue": "eTransportation",
+   "publisher": "Elsevier",
+   "date": "2026-12-24",
+   "authors": [
+    "Donghyun Lee",
+    "Seongbeom Heo",
+    "Gyeongwan Lee",
+    "Janghyeon Lee",
+    "Dong Gu Kim",
+    "Deok Woo Yun",
+    "In Yong Seo",
+    "Seung Hoon Lee",
+    "Yun Mi So",
+    "Geun Young Jang",
+    "Jungwook Choi"
+   ],
+   "abstract": "",
+   "topics": [],
+   "keyword_hits": 0,
+   "score": 1,
+   "topic": "ebus",
+   "reason": "Battery thermal runaway prevention via pressure dynamics is battery safety engineering, outside the researcher's scheduling, simulation, and optimisation interests.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "doi:10.1109/tits.2026.3765714",
+   "title": "Unsupervised Edge Detection for Enhanced Target Boundary Perception in End-to-End Autonomous Driving",
+   "url": "https://doi.org/10.1109/tits.2026.3765714",
+   "venue": "IEEE Trans. Intelligent Transportation Systems",
+   "publisher": "IEEE",
+   "date": "2026-12-25",
+   "authors": [
+    "Runhu Wang",
+    "Jie Liu",
+    "Fei Ding",
+    "Fei Lei",
+    "Haiyang Qu"
+   ],
+   "abstract": "",
+   "topics": [],
+   "keyword_hits": 0,
+   "score": 1,
+   "topic": "llm",
+   "reason": "Edge detection for end-to-end autonomous driving perception is outside the researcher's interests in optimisation, simulation, and agentic AI.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.40764",
+   "title": "Can Data Flows Be Tracked and Governed Across Systems? Towards an Interoperable Data Flow Protocol for Digital Public Infrastructures, Distributed Systems and AI Agents",
+   "url": "https://arxiv.org/abs/2612.40764",
+   "venue": "arXiv cs.CY · WWW 2027",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Chethana Prasad Kabgere",
+    "Srinath Srinivasa"
+   ],
+   "abstract": "Personal data is shared across organisations, borders, and increasingly, AI agents and models, under laws that differ by jurisdiction and sector but share a common foundation: a stated purpose, a lawful basis, rights of withdrawal, and accountability. Protocols such as HTTP and India's Unified Payments Interface (UPI) demonstrate how shared specifications enable interoperability across independently developed systems and applications.We propose a similar approach for consent-bound data exchange, enabling interoperable data exchange platforms, data controllers, processors and recipients to implement a common Data Flow Protocol across Digital Public Infrastructure (DPI) ecosystems, including systems involved in AI-driven data processing and derivation.We view consent as a privilege associated with the data we own, and granting consent for data sharing as extending the privilege attached to that data. Consent is commonly treated as a checklist maintained by the data collector. Machine-readable representation of data-flow semantics, encompassing exchange conditions, jurisdictional constraints, obligations, artifact metadata and security requirements, is rarely supported across independently operating systems. This limitation becomes particularly significant in an agentic Web, where agents request and transfer data, and models may subsequently be trained on it.In this paper, we demonstrate how AnumatiDPI, a consent-bound data exchange protocol built on the X-node architecture, can be formalised as an interoperable protocol, and how different stakeholders and agentic systems can be built on top of it. SaRaDE, a web application built around the protocol's operations, together with a reference simulation of the specification, demonstrates aspects of the protocol in operation and illustrates how informed data sharing and consent-related privileges can be managed.",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 2,
+   "score": 1,
+   "topic": "llm",
+   "reason": "Data-flow consent protocol for digital public infrastructure; no link to optimisation, simulation, or agent planning relevant to this researcher.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.40380",
+   "title": "Do Embeddings Know the Physical States? A Benchmark for Representations of Environmental Ecosystems",
+   "url": "https://arxiv.org/abs/2612.40380",
+   "venue": "arXiv cs.LG",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Yingda Fan",
+    "Chonghao Qiu",
+    "Rongchao Dong",
+    "Yuan Zhang",
+    "Dajun Zhang",
+    "Runlong Yu",
+    "Yiqun Xie",
+    "Xiaowei Jia"
+   ],
+   "abstract": "Deep learning-based approaches in scientific modeling, including end-to-end models, self-supervised encoders, and time-series foundation models, use embeddings as compact representations intended to capture the underlying state of a physical system. Yet, whether these embeddings actually preserve the information needed to characterize that state remains largely untested. We present a benchmark for frozen embeddings across three environmental systems, including 509 U.S. river basins from CAMELSH (daily, 1985-2024), the ocean from a 3,000-year iCESM climate-model simulation, and soil methane uptake measured at 793 chamber sites worldwide, with most variability occurring across sites. Each embedding is tested on (a) predicting the current and future target, (b) the physics of its decoded state and the predictability of its latent dynamics, (c) corruption of the embedding or the inputs, and (d) training constraints on the decoded physics or the latent dynamics. We compare 13 methods, including reconstruction, contrastive (TS2Vec, CEBRA, CoST), and joint-embedding (JEPA) models and frozen foundation models (Time-MoE, Chronos-2). Our results reveal substantial differences in how well different methods capture the physical states of environmental systems. Our findings highlight the importance of evaluating scientific embeddings not only by their predictive performance, but also by the physical information they preserve, their robustness, and the consistency of their decoded states.",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 1,
+   "score": 1,
+   "topic": "llm",
+   "reason": "Benchmark of embeddings for environmental systems; unrelated to transport, optimisation, or agentic AI.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.40436",
+   "title": "Domo: Scaffolding Routine Management for Children with ADHD through AI-mediated Child-Parent Collaboration on Planning, Tracking, and Reflection",
+   "url": "https://arxiv.org/abs/2612.40436",
+   "venue": "arXiv cs.HC",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Yoon Jeong Cha",
+    "Sang Won Lee",
+    "Sun Young Park",
+    "Kyungah Lee",
+    "Young-Ho Kim"
+   ],
+   "abstract": "Developing and maintaining routines can be challenging for children with ADHD and their parents because of difficulties organizing and keeping track of tasks. However, routine-tracking apps offer limited support for children and parents to jointly identify challenges and revise routines and parental support. We present Domo, an AI-mediated system that supports children with ADHD and their parents in planning, tracking, and reflecting by scaffolding collaborative routine management. Our three-week deployment study with 16 child-parent dyads showed that Domo supported improvements in children's self-efficacy, independence, and commitment to routines, as well as reductions in ADHD symptoms. Joint routine reflection helped parents become more aware of their children's challenges and align their expectations with their children's current capabilities. Children perceived the AI character as a friend, whereas parents perceived it as a mediator. Based on these findings, we offer design implications for how AI agents can support family co-regulation of routines.",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 1,
+   "score": 1,
+   "topic": "llm",
+   "reason": "Child-parent AI-mediated routine planning for ADHD; human-computer interaction with no relevance to optimisation or transport.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.41408",
+   "title": "Finite Groups have no Nontrivial Periodic Automorphism Towers",
+   "url": "https://arxiv.org/abs/2612.41408",
+   "venue": "arXiv math.GR",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Hazel Mak"
+   ],
+   "abstract": "We show that, up to isomorphism, the automorphism tower $\\mathrm{Aut}^n(G)$ of a finite group $G$ cannot be periodic unless it is constant. This answers a question of Simon Thomas in the negative. In other words, if the $n$-fold iterated automorphism group $\\mathrm{Aut}^n(G)$ is isomorphic to $G$ for some $n\\ge 1$, then already $\\mathrm{Aut}(G)\\cong G$. The core of the proof is a pair of inequalities for finite $p$-groups that may be of separate interest. First, the elementary abelian rank never drops: $a(P)\\le a(\\mathrm{Aut}\\,P)$ for every finite nonabelian $p$-group $P$. Second, when $\\mathrm{Aut}\\,P$ is a $p$-group and the rank does not grow, a natural measure of how far $P$ is from having a normal elementary abelian subgroup of largest order strictly decreases, unless it is already zero. In a periodic tower both quantities are constant, and what remains is a short analysis of $p$-groups with a normal elementary abelian subgroup of largest order. The argument was found by a system of AI agents, which also produced a complete formal proof of the theorem in Lean; an appendix describes how.",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 1,
+   "score": 1,
+   "topic": "ai4opt",
+   "reason": "Pure group theory result on automorphism towers; the AI-agent discovery is incidental to the researcher's interests.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.40391",
+   "title": "From Model Performance to Clinical Value in Medical Artificial Intelligence",
+   "url": "https://arxiv.org/abs/2612.40391",
+   "venue": "arXiv cs.AI",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Yaowei Guo",
+    "Wen Jun Lee",
+    "Ziyang Zhang",
+    "Raye Chen-Hua Yeow"
+   ],
+   "abstract": "Medical artificial intelligence encompasses predictive, generative, agentic, embodied, and drug-discovery systems with distinct outputs and clinical implications. We propose a claim-matched evaluation framework linking AI outputs and intended uses to five evidence dimensions: technical validity, external validity, workflow validity, clinical or experimental utility, and lifecycle validity. By distinguishing benchmark performance from real-world value, this framework provides a unified approach to evaluating clinical translation across diverse medical AI systems.",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 1,
+   "score": 1,
+   "topic": "llm",
+   "reason": "Conceptual evaluation framework for clinical medical AI; no connection to the researcher's technical interests.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.41230",
+   "title": "Machine learning for analog IC design: a label-free neural operator trained on electrostatic energy",
+   "url": "https://arxiv.org/abs/2612.41230",
+   "venue": "arXiv cs.CE",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Chengcheng Qian",
+    "Gang Wang",
+    "Lutianze Xu",
+    "Xue Feng"
+   ],
+   "abstract": "In analog integrated-circuit design, post-layout simulation decides whether a tape-out succeeds, and its credibility depends on how accurately the parasitics of the layout are captured. Especially at critical nodes storing and transferring charge, parasitic capacitance severely degrades electrical performance. Accurate extraction of parasitic capacitance relies on precise but slow field solvers, while learning-based extractors need laborious labels, give no error guarantee and lack physical constraints. When the simulation falls short, designers still revise the layout by experience, caught in a trial-and-error loop. The loop is slow not only because each step is expensive but above all because of the cross-language translation within it: the same 3D structure is described in turn by geometry, rules, electrical quantities and the engineer's experience, and every crossing costs time and information. Our idea is to remove this translation rather than speed up a single stage. We express geometry, materials and the equations of electrostatics in one language, the electrostatic energy, whose minimum gives the capacitance, and let a neural operator learn this minimization without labels, so that one energy functional serves as the training loss, the capacitance readout and the layout gradient. On the CapBench benchmark (SkyWater 130 nm, NanGate 45 nm), the operator's total-capacitance error is about 0.9%, lower than the 1.75% to 3.86% of supervised models trained on all labels and comparable to the disagreement between field solvers. Applied unchanged to unlabeled real layouts, its readout on held-out designs is only 1.3% above the same-mesh finite-element solution. Following the operator's energy gradient, the method adjusts the routing of the capacitor array in an open-source analog-to-digital converter and reduces the ratio deviation of the most significant capacitor from 0.34% to 0.08%.",
+   "topics": [
+    "ai4opt"
+   ],
+   "keyword_hits": 1,
+   "score": 1,
+   "topic": "ai4opt",
+   "reason": "Neural operator for analog IC parasitic capacitance extraction; electronics design with no link to the researcher's domain.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.41022",
+   "title": "Self Decision Distillation: From Token Prediction to Jev-Like Typed Decision Making",
+   "url": "https://arxiv.org/abs/2612.41022",
+   "venue": "arXiv cs.AI",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Haobo Fu",
+    "Weiming Liu",
+    "Zhengcheng Wang",
+    "Hanlin Yang",
+    "Xinzhe Ni",
+    "Liang Zhu",
+    "Zhe Ni",
+    "Wentao Zhou",
+    "Baofeng Zhang",
+    "Liwen Zhu",
+    "Wenkai Fang",
+    "Yingsha Xie",
+    "Xiliang Zhang",
+    "Xianliang Wang",
+    "Jiahao Wu",
+    "Zihang Ma",
+    "Xincheng Yao",
+    "Haitong Ma",
+    "Stefano V. Albrecht",
+    "Shumin Deng",
+    "Li Shen",
+    "Shuai Li",
+    "Jialin Liu",
+    "Kai Li",
+    "Junliang Xing",
+    "Fangyun Zhou",
+    "Minwen Deng",
+    "Qiang Fu",
+    "Wei Yang"
+   ],
+   "abstract": "TypeSafe's System-1 model, Jev, matches frontier large language models (LLMs) on System-1 decision tasks at much lower cost and latency. We study LLM2Jev -- how to adapt a pretrained LLM on labeled tasks into a single-pass Jev model to maximize typed decision quality without autoregressive decoding. Since an LLM's accuracy often relies on autoregressive token-by-token reasoning, we ask whether such reasoning can be distilled into fast intuition, i.e., how Jev makes decisions. To this end, we propose Self Decision Distillation (SDD), where an LLM distills its own reasoning into a Jev student initialized from itself with minimal and effective architectural changes. SDD trains the student with (i) a cross-entropy loss over options via a lightweight scoring head and (ii) an auxiliary, option-conditioned next-token prediction loss supervised by self-generated reasoning rationales via the original pretrained language modeling head (discarded at inference). Moreover, an information bottleneck via an attention mask couples rationale supervision with decision readout, leading to better representations for decision making than label-only supervision. Across multiple System-1 benchmarks, SDD improves data efficiency and final performance over label-only fine-tuning and alternative reasoning distillation baselines. Notably, our SDD-fine-tuned Qwen3-4B-Jev surpasses much larger zero-shot frontier LLMs on the LLM game benchmark Orak, while being on average $\\sim 40\\times$ faster and $\\sim 284\\times$ cheaper in end-to-end serving than the second-best, GPT-6.2 Sol.",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 4,
+   "score": 1,
+   "topic": "llm",
+   "reason": "Distillation of LLM reasoning into a single-pass decision model; generic LLM training rather than agentic planning or optimisation.",
+   "scored_by": "llm"
+  },
+  {
+   "id": "arxiv:2612.40502",
+   "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
+   "url": "https://arxiv.org/abs/2612.40502",
+   "venue": "arXiv cs.LG",
+   "publisher": "arXiv",
+   "date": "2026-12-24",
+   "authors": [
+    "Lucian Bicsi"
+   ],
+   "abstract": "Long-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token sequences (and at two on Llama-3.1-8B). We compress all layers' keys and values of a token 64-72x into a single shared 2 KB int4 code and attend to it directly in a fused Triton kernel, never unpacking keys or values back to bf16. Each layer reads only a depth-local cyclic slice of the code, cutting per-layer memory traffic 2.67x below bf16 with zero approximation. Keeping all model weights frozen, we train the lightweight linear encoder and decoder offline in a few hours on one GPU by self-distilled KL healing. Across Qwen3-4B and Llama-3.1-8B-Instruct, our 2 KB token retains 98.8-99.3% of exact bf16 on 8-task LongBench, matches bf16 on 32k RULER needle retrieval, and composes with SnapKV to reach 1 KB/token (144x) with zero accuracy drop. On one 24 GB L4, decoding is faster than FlashDecoding bf16 at matched batch sizes (7.9-9.0x faster than reconstructing K/V per layer) and unlocks 21-32x larger batches: up to 64 concurrent 32k sequences (over 2M cached tokens) and 2.0-5.25x higher peak throughput.",
+   "topics": [
+    "llm"
+   ],
+   "keyword_hits": 1,
+   "score": 1,
+   "topic": "llm",
+   "reason": "KV cache compression for long-context LLM inference; generic systems work with no agentic or optimisation link.",
+   "scored_by": "llm"
+  }
+ ]
+}
