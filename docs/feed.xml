@@ -620,21 +620,5 @@
     <category>Transport-grid integration</category>
     <description>Transportation Research Part D · Lu Dong, Scott Hardman, David S. Bunch, Stefan Mabit et al. — Willingness-to-pay for fast charging on long-distance EV trips; relevant charging infrastructure context but consumer-choice oriented rather than scheduling.</description>
   </item>
-  <item>
-    <title>[7] Competitive and Learned Online Algorithms for HVAC Demand Management in Thermal Networks</title>
-    <link>https://doi.org/10.1145/3744255.3811734</link>
-    <guid isPermaLink="false">doi:10.1145/3744255.3811734</guid>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-    <category>Transport-grid integration</category>
-    <description>ACM e-Energy 2026 · Adam Lechowicz, Nicolas H. Christianson, Mohammad Hassan Hajiesmaili, Adam Wierman et al. — Online optimisation with competitive guarantees and learned algorithms for flexible heat-pump demand under volatile electricity prices, close to grid-flexibility and learning-augmented methods.</description>
-  </item>
-  <item>
-    <title>[6] A Large Language Model-based Agent for Automated Machine Learning Workflow Construction</title>
-    <link>https://doi.org/10.1145/3774905.3793115</link>
-    <guid isPermaLink="false">doi:10.1145/3774905.3793115</guid>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-    <category>LLM &amp; agentic AI</category>
-    <description>ACM WWW 2026 · Yutian Xu, Yanhao Wang, Hui Li, Shengjie Xia et al. — LLM agent that plans tasks and constructs ML workflows via function calls and tool retrieval; agentic planning relevant, though not optimisation or transport.</description>
-  </item>
 </channel>
 </rss>
