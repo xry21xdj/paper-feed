@@ -5,6 +5,22 @@
   <link>https://xry21xdj.github.io/paper-feed/</link>
   <description>Daily papers on electric-bus operations, traffic simulation, agentic AI, AI for optimisation and grid integration</description>
   <item>
+    <title>[9] Federated Multi-Agent Reinforcement Learning for Grid-Aware Electric Vehicle Charging Coordination</title>
+    <link>https://doi.org/10.1109/tsg.2026.3768873</link>
+    <guid isPermaLink="false">doi:10.1109/tsg.2026.3768873</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Transport-grid integration</category>
+    <description>IEEE Trans. Smart Grid · Abdul Malik, Saeed Mian Qaisar, Usman Haider, Fatima Khalid — Multi-agent RL for grid-aware EV charging coordination directly addresses charging flexibility and transport-grid integration, a core interest.</description>
+  </item>
+  <item>
+    <title>[7] Optimal Multi-Field Operation Scheduling of Electric Agricultural Machinery Considering On-Field Energy-Material Dynamic Couplings</title>
+    <link>https://doi.org/10.1109/tte.2026.3768937</link>
+    <guid isPermaLink="false">doi:10.1109/tte.2026.3768937</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+    <category>E-bus scheduling &amp; charging</category>
+    <description>IEEE Trans. Transportation Electrification · Yan Wang, Quan Sui, Jing Liang — Scheduling electric agricultural machinery across fields with energy dynamics is a clearly relevant electrified fleet scheduling method.</description>
+  </item>
+  <item>
     <title>[9] The Operational Value of Learned Traffic Information in Electric Vehicle Routing and Recharging</title>
     <link>https://arxiv.org/abs/2612.41342</link>
     <guid isPermaLink="false">arxiv:2612.41342</guid>
@@ -587,38 +603,6 @@
     <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
     <category>LLM &amp; agentic AI</category>
     <description>arXiv cs.AI · Zhengtao Yao, Qishi Zhan, Liang He, Minxuan Hu et al. — Risk-calibrated escalation for tool-using agents making irreversible actions; relevant to agentic operational decision-making and reliability.</description>
-  </item>
-  <item>
-    <title>[8] From Operator Rationales to Dispatch Policy: LLM-Enabled Semantic Reward Learning for V2G Scheduling</title>
-    <link>https://doi.org/10.1109/tsg.2026.3765968</link>
-    <guid isPermaLink="false">doi:10.1109/tsg.2026.3765968</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-    <category>Transport-grid integration</category>
-    <description>IEEE Trans. Smart Grid · Zeyu Liang, Tao Qian, Qinran Hu, Zaijun Wu — LLM-derived semantic rewards for V2G dispatch scheduling combines LLM agents with charging/grid scheduling, directly matching interests in V2G and LLM-enabled optimisation.</description>
-  </item>
-  <item>
-    <title>[7] BESS Siting and Sizing to Mitigate EV Charging-Induced Voltage Violations: A Planning Space Reduction Approach</title>
-    <link>https://doi.org/10.1109/tte.2026.3765449</link>
-    <guid isPermaLink="false">doi:10.1109/tte.2026.3765449</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-    <category>Transport-grid integration</category>
-    <description>IEEE Trans. Transportation Electrification · Linhan Fang, Xingpeng Li — Siting and sizing BESS to mitigate EV charging voltage violations in distribution networks is close to transport-grid integration and charging impact on networks.</description>
-  </item>
-  <item>
-    <title>[6] A structured reinforcement learning approach for dynamic surplus-deficit matching problem</title>
-    <link>https://doi.org/10.1016/j.tre.2026.105456</link>
-    <guid isPermaLink="false">doi:10.1016/j.tre.2026.105456</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-    <category>AI for optimisation</category>
-    <description>Transportation Research Part E · Wenxiang Peng, Xiangsheng Chen, Zhaojie Xue, Xintong Dai et al. — Structured reinforcement learning for dynamic matching under stochastic conditions; relevant RL-for-operations method, not transport electrification.</description>
-  </item>
-  <item>
-    <title>[6] Willingness to pay for fast charging attributes on long-distance electric vehicle trips</title>
-    <link>https://doi.org/10.1016/j.trd.2026.105790</link>
-    <guid isPermaLink="false">doi:10.1016/j.trd.2026.105790</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-    <category>Transport-grid integration</category>
-    <description>Transportation Research Part D · Lu Dong, Scott Hardman, David S. Bunch, Stefan Mabit et al. — Willingness-to-pay for fast charging on long-distance EV trips; relevant charging infrastructure context but consumer-choice oriented rather than scheduling.</description>
   </item>
 </channel>
 </rss>
