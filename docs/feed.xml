@@ -5,6 +5,94 @@
   <link>https://xry21xdj.github.io/paper-feed/</link>
   <description>Daily papers on electric-bus operations, traffic simulation, agentic AI, AI for optimisation and grid integration</description>
   <item>
+    <title>[9] Preference-adaptive eco-driving for electric buses under transit-priority adaptive signals</title>
+    <link>https://doi.org/10.1016/j.trc.2026.106245</link>
+    <guid isPermaLink="false">doi:10.1016/j.trc.2026.106245</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+    <category>E-bus scheduling &amp; charging</category>
+    <description>Transportation Research Part C · Dingshan Sun, Kun An, Chaopeng Tan, Zicheng Su et al. — Eco-driving for electric buses under transit-priority signals directly addresses e-bus operations and energy use, a core interest.</description>
+  </item>
+  <item>
+    <title>[8] Concentration Beyond Low-Price Opportunities: Evidence and Mitigation of LLM Agent-Induced EV Charging Co-Starting</title>
+    <link>https://arxiv.org/abs/2612.46279</link>
+    <guid isPermaLink="false">arxiv:2612.46279</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Transport-grid integration</category>
+    <description>arXiv cs.AI · Yulin Song, Chenxi Sun, Jianwei Huang — Studies LLM agent-induced EV charging co-starting and a coordinator using min-cost flow to disperse charging starts, directly matching charging scheduling and tariff interests.</description>
+  </item>
+  <item>
+    <title>[8] Zone-Tariff Multi-Trip Vehicle Routing with a Heterogeneous Fleet and Type-Dependent Access Charges</title>
+    <link>https://arxiv.org/abs/2612.45541</link>
+    <guid isPermaLink="false">arxiv:2612.45541</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+    <category>E-bus scheduling &amp; charging</category>
+    <description>arXiv math.OC · Eduardo Salazar-Treviño, José Emmanuel Gómez-Rocha — Multi-trip vehicle routing with zone tariffs, access charges, and column generation; close to the researcher&#39;s routing and branch-and-price methods, though not electric buses.</description>
+  </item>
+  <item>
+    <title>[7] Benchmarking Neural Combinatorial Optimisation against Evolutionary and Local Search Methods for Multi-Objective Optimisation</title>
+    <link>https://arxiv.org/abs/2612.46726</link>
+    <guid isPermaLink="false">arxiv:2612.46726</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+    <category>AI for optimisation</category>
+    <description>arXiv cs.NE · Yinchu Feng, Qiuyue Liu, Zimin Liang, Chengrui Gao et al. — Systematic benchmark of neural combinatorial optimisation against evolutionary and local search on routing and scheduling, directly informing learning-to-optimise choices.</description>
+  </item>
+  <item>
+    <title>[7] ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation</title>
+    <link>https://arxiv.org/abs/2612.45556</link>
+    <guid isPermaLink="false">arxiv:2612.45556</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+    <category>AI for optimisation</category>
+    <description>arXiv cs.AI · Guangrui Xie — LLM agent system that formulates operations research models with solution validation and RAG; directly relevant to LLM-based optimisation modelling.</description>
+  </item>
+  <item>
+    <title>[7] Step-Opt++: Evolutionary Data Synthesis and Solver-Verified Learning for LLM-Based Optimization Modeling</title>
+    <link>https://arxiv.org/abs/2612.46786</link>
+    <guid isPermaLink="false">arxiv:2612.46786</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+    <category>AI for optimisation</category>
+    <description>arXiv cs.AI · Junran Pan, Yang Wu, Yifan Zhang, Yang Huang et al. — LLMs formulating optimisation models with solver-verified learning and RL refinement; a clear AI-for-optimisation method the researcher would read.</description>
+  </item>
+  <item>
+    <title>[6] HYPER-MACNET: Task-Aware Hypergraphs for Collective Intelligence in Multi-Agent LLMs</title>
+    <link>https://arxiv.org/abs/2612.46302</link>
+    <guid isPermaLink="false">arxiv:2612.46302</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+    <category>LLM &amp; agentic AI</category>
+    <description>arXiv cs.MA · Qihao Huang, Shuo Wang, Yang Zhang, Zian Liu et al. — Multi-agent LLM framework coordinating planning subtasks under shared constraints; relevant to multi-agent planning for operational decisions.</description>
+  </item>
+  <item>
+    <title>[6] Online Learning of Reliable Shortest Paths: A Combinatorial Bandit Approach</title>
+    <link>https://arxiv.org/abs/2612.46123</link>
+    <guid isPermaLink="false">arxiv:2612.46123</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+    <category>AI for optimisation</category>
+    <description>arXiv cs.LG · Hins Hu, Samitha Samaranayake, Hongyi Jiang — Online bandit learning of risk-aware shortest paths with CVaR surrogate; routing under uncertainty is adjacent to the researcher&#39;s stochastic optimisation interests.</description>
+  </item>
+  <item>
+    <title>[6] PhotonBench: One LLM Call Is Worth a Thousand Simulations in Photonic Design</title>
+    <link>https://arxiv.org/abs/2612.46612</link>
+    <guid isPermaLink="false">arxiv:2612.46612</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+    <category>AI for optimisation</category>
+    <description>arXiv cs.AI · Peixuan Yang, Haoran Wang, Zichen Yang, Ziyue Zeng et al. — One LLM call before search improves simulation-based design optimisation for photonics; transferable idea of LLM-guided optimiser setup.</description>
+  </item>
+  <item>
+    <title>[6] RelShield: Maximally Permissive Shields for Tool-Using Agents over Relational Data</title>
+    <link>https://arxiv.org/abs/2612.45692</link>
+    <guid isPermaLink="false">arxiv:2612.45692</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+    <category>LLM &amp; agentic AI</category>
+    <description>arXiv cs.AI · ICLR 2027 · Alejandro J. Mercado, Alessio Lomuscio — Synthesises safety shields for tool-using agents over relational state; agent operational-safety reasoning is relevant to deployed decision-making agents.</description>
+  </item>
+  <item>
+    <title>[6] World Models as Version Spaces: Safe Tool Use under Hidden Rules</title>
+    <link>https://arxiv.org/abs/2612.45800</link>
+    <guid isPermaLink="false">arxiv:2612.45800</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+    <category>LLM &amp; agentic AI</category>
+    <description>arXiv cs.AI · ICLR 2027 · Yi Xu, Qiang Chen, Jian Yang, Sijin Wang et al. — Proposes a risk-constrained world model for tool-using agents that decides plans and when to acquire information, relevant to agent planning under ambiguity.</description>
+  </item>
+  <item>
     <title>[9] A Two-Stage Origin-Destination Network Framework for Electric Bus Charging Station Siting with Leiden Community Detection</title>
     <link>https://doi.org/10.1109/tte.2026.3769066</link>
     <guid isPermaLink="false">doi:10.1109/tte.2026.3769066</guid>
@@ -491,38 +579,6 @@
     <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
     <category>AI for optimisation</category>
     <description>arXiv cs.AI · Ramy Atawia — LLM translates rules into MILP constraints for exact solver; a close LLM plus solver pattern, applied to legal budget allocation.</description>
-  </item>
-  <item>
-    <title>[8] SimMOF: AI agent for automated MOF simulations</title>
-    <link>https://doi.org/10.1038/s41467-026-80768-2</link>
-    <guid isPermaLink="false">doi:10.1038/s41467-026-80768-2</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-    <category>LLM &amp; agentic AI</category>
-    <description>Nature Communications · Jaewoong Lee, Taeun Bae, Jihan Kim — LLM multi-agent framework that plans, generates inputs, and runs simulation workflows end-to-end, directly matching agentic simulation pipelines the researcher works on.</description>
-  </item>
-  <item>
-    <title>[6] Dispatch-Aware Deep Neural Network for Optimal Transmission Switching</title>
-    <link>https://doi.org/10.1109/tpwrs.2026.3766524</link>
-    <guid isPermaLink="false">doi:10.1109/tpwrs.2026.3766524</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-    <category>Transport-grid integration</category>
-    <description>IEEE Trans. Power Systems · Minsoo Kim, Matthew Brun, Andy Sun, Jip Kim — Accelerates DC optimal transmission switching with a differentiable OPF layer; relevant to learning-based optimisation and power-system scheduling, though not transport-specific.</description>
-  </item>
-  <item>
-    <title>[6] Physics-Guided Data-Driven Scheduling for Distribution Networks under Varying Topology and DG Availability</title>
-    <link>https://doi.org/10.1109/tsg.2026.3766408</link>
-    <guid isPermaLink="false">doi:10.1109/tsg.2026.3766408</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-    <category>Transport-grid integration</category>
-    <description>IEEE Trans. Smart Grid · Yuguang Song, Shutong Pu, Haiwang Zhong, Chongqing Kang — Safe RL with GNN surrogate power flow for distribution network scheduling under topology and DG variation; useful adjacent method for learning-based scheduling.</description>
-  </item>
-  <item>
-    <title>[6] Truck–unmanned ground vehicle collaborative multi-trip replenishment routing with handover synchronization</title>
-    <link>https://doi.org/10.1016/j.tre.2026.105454</link>
-    <guid isPermaLink="false">doi:10.1016/j.tre.2026.105454</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-    <category>AI for optimisation</category>
-    <description>Transportation Research Part E · Minfang Huang, Yangyang Zhan, Yuankai Zhang, Xinghao Zhang — Truck and UGV multi-trip routing with synchronisation is a routing optimisation problem; relevant method family though not electrified or bus-based.</description>
   </item>
 </channel>
 </rss>
