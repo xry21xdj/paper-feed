@@ -5,6 +5,126 @@
   <link>https://xry21xdj.github.io/paper-feed/</link>
   <description>Daily papers on electric-bus operations, traffic simulation, agentic AI, AI for optimisation and grid integration</description>
   <item>
+    <title>[8] From One Request to a Planning Report: A Multi-Agent LLM Workflow for Large-Load Interconnection Studies across Steady-State, Phasor and EMT Tools</title>
+    <link>https://arxiv.org/abs/2612.49457</link>
+    <guid isPermaLink="false">arxiv:2612.49457</guid>
+    <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+    <category>LLM &amp; agentic AI</category>
+    <description>arXiv eess.SY · Tianqi Hong — Multi-agent LLM workflow that runs steady-state, phasor and EMT simulations autonomously for planning studies; close to agentic simulation pipelines and power-system applications the researcher cares about.</description>
+  </item>
+  <item>
+    <title>[7] Free a Few, Lock the Rest: Fast Rescheduling under Dense Plant Rules with LLM-Written Selectors</title>
+    <link>https://arxiv.org/abs/2612.50905</link>
+    <guid isPermaLink="false">arxiv:2612.50905</guid>
+    <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+    <category>AI for optimisation</category>
+    <description>arXiv cs.AI · Marius Dragic, Alexandre Rio, Ruben Ifrah — LLM-written selectors within large neighbourhood search for rescheduling under disruptions and plant rules; closely aligned with LLM-designed optimisation and repair.</description>
+  </item>
+  <item>
+    <title>[7] Orch2Act: Is There Anything to Orchestrate? Bounding the Value of Expert Orchestration</title>
+    <link>https://arxiv.org/abs/2612.49512</link>
+    <guid isPermaLink="false">arxiv:2612.49512</guid>
+    <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+    <category>LLM &amp; agentic AI</category>
+    <description>arXiv cs.MA · AAMAS 2027 · Reza Barati, Qinmin Vivian Hu — Bounds the value of expert orchestration for agent managers, a useful conceptual check for multi-agent LLM decision making in operations settings.</description>
+  </item>
+  <item>
+    <title>[7] Performance-Guaranteed Dimension Reduction for Vehicle Scheduling at a Shared Conflict Area</title>
+    <link>https://arxiv.org/abs/2612.49516</link>
+    <guid isPermaLink="false">arxiv:2612.49516</guid>
+    <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+    <category>E-bus scheduling &amp; charging</category>
+    <description>arXiv eess.SY · Keke Long, Hang Zhou, Shixiao Liang, Xiaopeng Li — Dimension reduction via platooning for vehicle scheduling at a conflict area with solver time and delay bounds; closely matches scheduling aggregation methods and RL comparison.</description>
+  </item>
+  <item>
+    <title>[7] Robustness from Execution Structure in Learning-Augmented Non-Clairvoyant Scheduling</title>
+    <link>https://arxiv.org/abs/2612.50772</link>
+    <guid isPermaLink="false">arxiv:2612.50772</guid>
+    <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+    <category>AI for optimisation</category>
+    <description>arXiv cs.LG · Meiqi Tu, Anbang Liu, Max Z. J. Shen — Learning-augmented non-clairvoyant scheduling with robustness and consistency guarantees; directly relevant to ML-augmented scheduling theory.</description>
+  </item>
+  <item>
+    <title>[6] Differentiable Integer Linear Programming</title>
+    <link>https://arxiv.org/abs/2612.50582</link>
+    <guid isPermaLink="false">arxiv:2612.50582</guid>
+    <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+    <category>AI for optimisation</category>
+    <description>arXiv cs.LG · ICLR 2025 · Zijie Geng, Jie Wang, Xijun Li, Fangzhou Zhu et al. — Unsupervised differentiable learning to solve ILPs without solver labels; relevant to learning-based MILP heuristics, though not transport-specific.</description>
+  </item>
+  <item>
+    <title>[6] EvoCost: Cost-Effective Agents via Harness Self-Evolution</title>
+    <link>https://arxiv.org/abs/2612.50163</link>
+    <guid isPermaLink="false">arxiv:2612.50163</guid>
+    <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+    <category>LLM &amp; agentic AI</category>
+    <description>arXiv cs.LG · Meihao Fan, Yuxin Zhang, Ju Fan, Shaolei Zhang et al. — Self-evolving agent harnesses that cut inference cost by removing unnecessary interactions; an operational cost-efficiency approach for agents.</description>
+  </item>
+  <item>
+    <title>[6] Information-Constrained Memory Evolution for Self-Improving Language Agents</title>
+    <link>https://arxiv.org/abs/2612.49604</link>
+    <guid isPermaLink="false">arxiv:2612.49604</guid>
+    <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+    <category>LLM &amp; agentic AI</category>
+    <description>arXiv cs.LG · ICLR 2027 · Yiyi Lu, Jiayi Qiu, Wanru Shao, Ruihan Zhu et al. — Learns memory edits for self-improving language agents with an information-constrained feedback channel; agentic but not about planning or optimisation directly.</description>
+  </item>
+  <item>
+    <title>[6] LLM Reasoning within Hierarchical Task Planning for UAV Teams under Unreliable Communication</title>
+    <link>https://arxiv.org/abs/2612.50345</link>
+    <guid isPermaLink="false">arxiv:2612.50345</guid>
+    <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+    <category>LLM &amp; agentic AI</category>
+    <description>arXiv cs.MA · Jonah McFadden, Lianqi Yuan, Stanislav Ponomarev, Bishal Thapa et al. — LLM reasoning inside hierarchical task planning for UAV teams under unreliable communication; multi-agent planning with coordination under outages.</description>
+  </item>
+  <item>
+    <title>[6] Optimal Consistency, Robustness, and Smoothness for Learning-Augmented Caching</title>
+    <link>https://arxiv.org/abs/2612.49603</link>
+    <guid isPermaLink="false">arxiv:2612.49603</guid>
+    <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+    <category>AI for optimisation</category>
+    <description>arXiv cs.LG · Daniel Skachkov, Denis Ponomaryov, Yuriy Dorn, Alexander Demin — Optimal learning-augmented caching with consistency and robustness bounds; relevant theory for prediction-augmented online decision making.</description>
+  </item>
+  <item>
+    <title>[6] Pareto Optimization with Agents: A Comparison of Reward Representations in Two Materials Design Tasks</title>
+    <link>https://arxiv.org/abs/2612.50677</link>
+    <guid isPermaLink="false">arxiv:2612.50677</guid>
+    <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+    <category>AI for optimisation</category>
+    <description>arXiv cs.LG · Satanu Ghosh, Collin Holgate, Neal R. Brodnik, Doug Downey et al. — LLM generator-evaluator agents explore Pareto frontiers for materials and molecules; relevant to LLM-guided multiobjective optimisation compared against NSGA-II baselines.</description>
+  </item>
+  <item>
+    <title>[6] Reasoning in Motion: A Hypothesis-Evidence-Decision Harness for LLM-Guided Recovery from Driving Disruptions</title>
+    <link>https://arxiv.org/abs/2612.49521</link>
+    <guid isPermaLink="false">arxiv:2612.49521</guid>
+    <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+    <category>LLM &amp; agentic AI</category>
+    <description>arXiv cs.RO · Xianyue Peng, Shenyang Chen, Michael Zhang — LLM interprets traffic disruptions and a harness monitors hypotheses without model calls; relevant to LLM decisions for transit-like disruption recovery in simulation.</description>
+  </item>
+  <item>
+    <title>[6] SAGEflex: A Platform for Scalable Agent-based Grid-Edge Flexibility</title>
+    <link>https://arxiv.org/abs/2612.49421</link>
+    <guid isPermaLink="false">arxiv:2612.49421</guid>
+    <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+    <category>Transport-grid integration</category>
+    <description>arXiv cs.AI · Yihong Zhou, Dylan Cope, Hongtai Zeng, Abhishek Dasgupta et al. — Scalable multi-agent learning platform for grid-edge flexibility with AC power flow; touches grid coordination and RL-based scheduling, but not transport.</description>
+  </item>
+  <item>
+    <title>[6] SCOPE: Answer-Space-Guided Information Acquisition for LLM Agents</title>
+    <link>https://arxiv.org/abs/2612.50002</link>
+    <guid isPermaLink="false">arxiv:2612.50002</guid>
+    <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+    <category>LLM &amp; agentic AI</category>
+    <description>arXiv cs.AI · Jinchen Guan, Kangcheng Deng — LLM agent uses a solver to decide which questions to ask and when to stop; combines LLM and symbolic search in an agentic decision loop.</description>
+  </item>
+  <item>
+    <title>[6] Timetable: Serving LLM Agents with Efficiency Contexts</title>
+    <link>https://arxiv.org/abs/2612.49771</link>
+    <guid isPermaLink="false">arxiv:2612.49771</guid>
+    <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+    <category>LLM &amp; agentic AI</category>
+    <description>arXiv cs.OS · Yi Chen, Kaiming Wang, Mengze Tang, Youshan Miao et al. — LLM agent serving system that uses the model&#39;s own foresight of action durations to schedule KV caches; relevant to agent systems infrastructure, though not optimisation-focused.</description>
+  </item>
+  <item>
     <title>[8] Automating Planning Research with AI Agents</title>
     <link>https://arxiv.org/abs/2612.48240</link>
     <guid isPermaLink="false">arxiv:2612.48240</guid>
@@ -395,118 +515,6 @@
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
     <category>E-bus scheduling &amp; charging</category>
     <description>IEEE Trans. Transportation Electrification · Yan Wang, Quan Sui, Jing Liang — Scheduling electric agricultural machinery across fields with energy dynamics is a clearly relevant electrified fleet scheduling method.</description>
-  </item>
-  <item>
-    <title>[9] The Operational Value of Learned Traffic Information in Electric Vehicle Routing and Recharging</title>
-    <link>https://arxiv.org/abs/2612.41342</link>
-    <guid isPermaLink="false">arxiv:2612.41342</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-    <category>E-bus scheduling &amp; charging</category>
-    <description>arXiv math.OC · Golman Rahmanifar, Mostafa Mohammadi, Tom Van Woensel, Magnus Stalhane et al. — Learned traffic uncertainty in EV routing with charging stops and ALNS over real floating-car data, directly matching the researcher&#39;s EV scheduling and charging interests.</description>
-  </item>
-  <item>
-    <title>[8] Spatiotemporal Accessibility–Based Low-Carbon Coordinated Scheduling for Fast and Slow Electric Vehicle Charging</title>
-    <link>https://doi.org/10.1109/tte.2026.3767631</link>
-    <guid isPermaLink="false">doi:10.1109/tte.2026.3767631</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-    <category>E-bus scheduling &amp; charging</category>
-    <description>IEEE Trans. Transportation Electrification · Zhixin Yuan, Li Han, Xiaojing Wang, Huitian Jing et al. — Low-carbon coordinated scheduling of fast and slow EV charging with spatiotemporal accessibility directly matches the researcher&#39;s charging scheduling and grid-aware optimisation interests.</description>
-  </item>
-  <item>
-    <title>[8] Speed Planning in Uncertain Traffic: Joint Energy Efficiency and Headway Stability for Connected Electric Buses</title>
-    <link>https://doi.org/10.1109/tte.2026.3768263</link>
-    <guid isPermaLink="false">doi:10.1109/tte.2026.3768263</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-    <category>E-bus scheduling &amp; charging</category>
-    <description>IEEE Trans. Transportation Electrification · Yu Han, Huilong Liu, Wenhao Wang, Yuan Zhu et al. — Speed planning for connected electric buses jointly optimising energy efficiency and headway stability; closely matches e-bus operations work.</description>
-  </item>
-  <item>
-    <title>[7] Graph RAG as Human Choice Model: Building a Data-Driven Mobility Agent With Preference Chain</title>
-    <link>https://doi.org/10.1109/tits.2026.3761557</link>
-    <guid isPermaLink="false">doi:10.1109/tits.2026.3761557</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-    <category>LLM &amp; agentic AI</category>
-    <description>IEEE Trans. Intelligent Transportation Systems · Kai Hu, Carlo Adornetto, Parfait Atchade-Adelomou, Adrian Mora-Carrero et al. — A Graph RAG mobility agent that models human choices with a preference chain is an LLM agent for transport, relevant to agentic AI and mobility simulation.</description>
-  </item>
-  <item>
-    <title>[7] Residual Safe Reinforcement Learning for Constrained Microgrid Energy Management with EV Charging Scheduling</title>
-    <link>https://doi.org/10.1109/tte.2026.3768389</link>
-    <guid isPermaLink="false">doi:10.1109/tte.2026.3768389</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-    <category>Transport-grid integration</category>
-    <description>IEEE Trans. Transportation Electrification · Dongbo Peng, Kanok Boriboonsomsin — Safe RL for microgrid energy management with EV charging scheduling; directly touches charging scheduling and grid integration.</description>
-  </item>
-  <item>
-    <title>[7] CARGO: Capacity-Aligned Routing via Generated Orders for the k-Delivery Traveling Salesman Problem</title>
-    <link>https://arxiv.org/abs/2612.40635</link>
-    <guid isPermaLink="false">arxiv:2612.40635</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-    <category>AI for optimisation</category>
-    <description>arXiv cs.LG · AAMAS 2027 · Jiajun He — Neural combinatorial optimisation for bike-sharing routing with capacity constraints; close to vehicle routing and scheduling methods the researcher uses.</description>
-  </item>
-  <item>
-    <title>[7] SUMO-MP: An Open, Unified, and Extensible Framework for Max-Pressure Traffic Signal Control</title>
-    <link>https://arxiv.org/abs/2612.40555</link>
-    <guid isPermaLink="false">arxiv:2612.40555</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-    <category>Traffic simulation &amp; calibration</category>
-    <description>arXiv math.OC · Chaopeng Tan, Qiongdan Hu, Meng Wang — SUMO-based open framework for max-pressure signal control including bus delays; relevant to SUMO simulation infrastructure and transit priority.</description>
-  </item>
-  <item>
-    <title>[7] What Makes an LLM Swarm Police Itself?</title>
-    <link>https://arxiv.org/abs/2612.39946</link>
-    <guid isPermaLink="false">arxiv:2612.39946</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-    <category>LLM &amp; agentic AI</category>
-    <description>arXiv cs.MA · Sai Hari Krishnan Gopikrishnan — Studies enforcement and policing behaviour among LLM agent swarms in a controlled multi-agent lab setting, relevant to agentic multi-agent decision making and reliability.</description>
-  </item>
-  <item>
-    <title>[6] Coordinated Operation of Electric Urban Air Mobility and Logistics Energy Systems: A Multi-Agent Reinforcement Learning Approach</title>
-    <link>https://doi.org/10.1109/tits.2026.3753842</link>
-    <guid isPermaLink="false">doi:10.1109/tits.2026.3753842</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-    <category>Transport-grid integration</category>
-    <description>IEEE Trans. Intelligent Transportation Systems · Bozheng Li, Jinning Zhang, Xin Zhang — Multi-agent RL coordinating electric urban air mobility with logistics energy systems; adjacent to transport electrification and energy coordination.</description>
-  </item>
-  <item>
-    <title>[6] Real-time trajectory optimization of train platoons in urban rail networks</title>
-    <link>https://doi.org/10.1016/j.trc.2026.106237</link>
-    <guid isPermaLink="false">doi:10.1016/j.trc.2026.106237</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-    <category>E-bus scheduling &amp; charging</category>
-    <description>Transportation Research Part C · Runhan Yu, Jiateng Yin, Wei Zheng, Nikola Bešinović — Real-time trajectory optimisation for train platoons in urban rail; transit operations optimisation with a title-only view that is adjacent to bus scheduling.</description>
-  </item>
-  <item>
-    <title>[6] Beyond target-score optimization: safety-gated recursive self-improvement of clinical AI agents</title>
-    <link>https://arxiv.org/abs/2612.41292</link>
-    <guid isPermaLink="false">arxiv:2612.41292</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-    <category>LLM &amp; agentic AI</category>
-    <description>arXiv cs.AI · Suyang Xi, Songtao Hu, Shansong Wang, Mojtaba Safari et al. — Safety-gated recursive self-improvement of LLM agents that rewrite their own repair programs; relevant to agent evaluation and reliability.</description>
-  </item>
-  <item>
-    <title>[6] Closed-Loop Decision-Focused Learning for Model Predictive Control of Hybrid Energy Storage in AI Data Centers</title>
-    <link>https://arxiv.org/abs/2612.40849</link>
-    <guid isPermaLink="false">arxiv:2612.40849</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-    <category>Transport-grid integration</category>
-    <description>arXiv math.OC · Qichao Cao, Lidong Guo, Zongnan Jiang, Changqing Wang et al. — Decision-focused learning for MPC of storage serving AI data centers under grid constraints; relevant to energy-grid integration and dispatch cost.</description>
-  </item>
-  <item>
-    <title>[6] LLM-Assisted Adaptive MILP for Load Restoration with Heterogeneous Operational Information</title>
-    <link>https://arxiv.org/abs/2612.40459</link>
-    <guid isPermaLink="false">arxiv:2612.40459</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-    <category>AI for optimisation</category>
-    <description>arXiv eess.SY · Sadman Sakib, Shamsun Nahar Edib, Md Zahidul Islam — LLM formulates and adapts MILP load restoration models from operator messages; relevant to LLM-driven optimisation model formulation and grid operations.</description>
-  </item>
-  <item>
-    <title>[6] Recursive Self-Improvement of Agentic Systems for Spacecraft Rendezvous Trajectory Design</title>
-    <link>https://arxiv.org/abs/2612.40340</link>
-    <guid isPermaLink="false">arxiv:2612.40340</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-    <category>LLM &amp; agentic AI</category>
-    <description>arXiv cs.AI · Eleanor Brosius, Leonardo Liparulo, Daniele Gammelli, Marco Pavone — Agentic LLM system that refines its own engineering knowledge for spacecraft trajectory design; agentic and optimisation-adjacent but in a different domain.</description>
   </item>
 </channel>
 </rss>
